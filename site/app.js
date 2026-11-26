@@ -1,5 +1,6 @@
 import { normalizeCode, prefill, validateRecords, validateRequest } from "./core.js";
 import { countries } from "./countries.js";
+import { downloadApplicationForm } from "./application-form.js";
 import { linkedValue, websiteShortcut } from "./links.js";
 import { DemoStore, submitRequest, WORKSPACE_KEY } from "./workflow.js";
 
@@ -19,20 +20,20 @@ const store = new DemoStore();
 const updateWebsiteShortcut = websiteShortcut(field("website"));
 
 function demoCopy() {
-  field("preview-notice").hidden = demo;
-  field("workflow-notice").hidden = !demo;
   field("refresh-demo-list").hidden = !demo;
   field("contact-help").textContent = demo
-    ? "Use fictional details only. Name and email are saved in this browser for request handling, never included in the demo public code list. No email is sent."
-    : "Information will not be saved and will be used only for contact purposes. This preview does not send it.";
-  field("submission-help").textContent = demo ? "Saves a test request in this browser only" : "No submission or saving";
+    ? "Use fictional details only. Name and email are written into the downloaded application form and saved in this browser for request handling, never included in the demo public code list. No email is sent."
+    : "Name and email are written into the downloaded application form and used only for contact purposes.";
+  field("submission-help").textContent = demo
+    ? "Submit downloads the application form and saves a test request in this browser"
+    : "Submit downloads the application form";
   field("summary-help").textContent = demo
-    ? "Check the details. Submit saves this test request and fictional contacts in this browser for review, not to SMDG."
-    : "Check the details below. Submitting this preview will not send or save anything.";
+    ? "Check the details. Submit downloads the Excel application form and saves this test request in this browser for review, not to SMDG."
+    : "Check the details below. Submit downloads the Excel application form to send to linercodes@smdg.org.";
   field("summary-submit").textContent = "Submit";
   field("delete-help").textContent = demo
-    ? "Submitting creates a local deletion request. Only demo reviewer publication removes it from the local demo list; official data never changes."
-    : "This is a deletion-request preview only. No record will be removed or marked for deletion.";
+    ? "Submitting downloads a DELETE application form and creates a local deletion request. Only demo reviewer publication removes it from the local demo list; official data never changes."
+    : "Submitting downloads a DELETE application form. No record is removed until SMDG processes the request.";
 }
 
 for (const country of countries) {
@@ -146,7 +147,7 @@ function renderSummary(requestValues) {
     term.textContent = labels[name];
     const description = document.createElement("dd");
     description.textContent = name === "mode"
-      ? { add: "Add a code", update: "Update a code", delete: "Delete a code" }[mode]
+      ? { add: "Request code", update: "Update code", delete: "Delete code" }[mode]
       : requestValues[name] || "Not provided";
     if (["website", "contactEmail"].includes(name)) linkedValue(description, name, requestValues[name], requestValues);
     if (Object.hasOwn(original, name) && String(original[name]).trim() !== requestValues[name]) {
@@ -301,33 +302,37 @@ field("back-to-form").addEventListener("click", () => {
 });
 field("summary-submit").addEventListener("click", async () => {
   const message = field("submit-result");
-  if (demo) {
-    field("summary-submit").disabled = true;
-    field("back-to-form").disabled = true;
-    field("refresh-demo-list").disabled = true;
+  message.hidden = true;
+  field("summary-submit").disabled = true;
+  field("back-to-form").disabled = true;
+  field("refresh-demo-list").disabled = true;
+  try {
+    if (!pendingRequest) throw new Error("Return to the form and review your request again.");
+    const pending = pendingRequest;
     try {
-      if (!pendingRequest) throw new Error("Return to the form and review your request again.");
-      const pending = pendingRequest;
-      let saved;
-      workspace = await store.update(pending.workspaceId, current => {
-        saved = submitRequest(current, pending.mode, pending.values, pending.baseline);
-      });
-      form.hidden = true;
-      field("demo-confirmation").hidden = false;
-      field("confirmation-reference").textContent = `Reference: ${saved.reference} | ${saved.mode.toUpperCase()} ${saved.submitted.code}`;
-      field("demo-confirmation").focus();
+      await downloadApplicationForm(pending.mode, pending.values, pending.baseline);
     } catch (error) {
-      message.textContent = `Test request was not saved: ${error.message} Your entries are retained. Go Back and refresh the demo list if needed, then review again.`;
-      message.hidden = false;
-    } finally {
-      field("summary-submit").disabled = false;
-      field("back-to-form").disabled = false;
-      field("refresh-demo-list").disabled = false;
+      throw new Error(`The application form could not be generated: ${error.message}`);
     }
-    return;
+    if (!demo) return;
+    let saved;
+    workspace = await store.update(pending.workspaceId, current => {
+      saved = submitRequest(current, pending.mode, pending.values, pending.baseline);
+    });
+    form.hidden = true;
+    field("demo-confirmation").hidden = false;
+    field("confirmation-reference").textContent = `Reference: ${saved.reference} | ${saved.mode.toUpperCase()} ${saved.submitted.code}`;
+    field("demo-confirmation").focus();
+  } catch (error) {
+    message.textContent = demo
+      ? `Test request was not saved: ${error.message} Your entries are retained. Go Back and refresh the demo list if needed, then review again.`
+      : `${error.message} Your entries are retained. Please try again.`;
+    message.hidden = false;
+  } finally {
+    field("summary-submit").disabled = false;
+    field("back-to-form").disabled = false;
+    field("refresh-demo-list").disabled = false;
   }
-  message.textContent = "This preview did not submit, send or save your request.";
-  message.hidden = false;
 });
 field("clear").addEventListener("click", renderMode);
 field("retry").addEventListener("click", load);

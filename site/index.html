@@ -34,21 +34,66 @@
   </div>
   <main id="main" class="container">
     <p><a href="liner-codes.html">Browse and search the liner code list</a></p>
-    <aside id="preview-notice" class="notice" aria-label="Preview limitations">
-      <strong>Demonstration only. Nothing will be submitted.</strong>
-      <p>Explore the form and validate your entries. No codes are added, updated or deleted.
-        No issues, pull requests, files or downloads are created, and entered data is not saved or sent.
-        Contact fields are required to preview the flow; use test details only. Refreshing or changing request type clears your entries.</p>
-    </aside>
-    <section id="workflow-notice" class="notice" aria-label="Workflow demo limitations">
-      <strong>Demonstration only. Use fictional details.</strong>
-      <p id="workflow-disclosure">Complete the form, click Review request, then Submit on the summary to save your request for review.
-        Requests, including contact details, are saved in this browser only.
-        They are not sent to SMDG or shared across devices. No email, API, GitHub issue or pull request is created.
-        Review and publication change a local demo list only. Never enter real personal details.</p>
-      <button id="refresh-demo-list" type="button" class="secondary" hidden>Refresh demo list without clearing entries</button>
-    </section>
+    <details id="lcl-description" class="code-row description-panel">
+      <summary>
+        <span>Description of the SMDG Liner Code List (LCL)</span>
+        <span class="code-row__chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="code-row__body description-body">
+        <p class="description-lead">The SMDG Liner Code List consists of unique codes for shipping companies in the container liner business.</p>
+        <section>
+          <h3>1. Purpose and Scope of the LCL</h3>
+          <dl class="description-list">
+            <dt>a)</dt><dd>The codes in this list identify vessel operators, VSA partner lines, slot charterers or container operators in maritime transport. This includes Vessel Operating Common Carriers (VOCC) and Non-Vessel Operating Common Carriers (NVOCC). Container leasing companies are not included in this list.</dd>
+            <dt>b)</dt><dd>Wherever subsidiary branches are listed, their parent company is also indicated (if part of the list).</dd>
+            <dt>c)</dt><dd>The codes in SMDG Liner Codes List are intended primarily for use in Electronic Data Interchange (EDI) messages to unambiguously identify a liner shipping company wherever this information is needed in the transport chain. EDI is to be understood in a broad sense and includes (but is not limited to) formats/technologies such as EDIFACT, ANSI X12, XML and Web API).</dd>
+          </dl>
+        </section>
+        <section>
+          <h3>2. Liner codes</h3>
+          <dl class="description-list">
+            <dt>a)</dt><dd>A liner code is a unique 3-letter code</dd>
+            <dt>b)</dt><dd>The liner code resembles the logo of the company or its container prefixes as far as possible.</dd>
+          </dl>
+        </section>
+        <section>
+          <h3>3. Information provided in the LCL</h3>
+          <dl class="description-list description-list--terms">
+            <dt>Code:</dt><dd>unique code for a shipping line.</dd>
+            <dt>Company Name:</dt><dd>name of the shipping line company</dd>
+            <dt>Parent company:</dt><dd>Parent company name of a subsidiary company. The parent company is only listed if the inclusion rules for this list apply and it is also listed here.</dd>
+            <dt>NVOCC:</dt><dd>identification of a non-vessel operating common carrier, if known</dd>
+            <dt>Company website:</dt><dd>usually the website of the company itself or of its parent company.</dd>
+            <dt>Company address:</dt><dd>the postal address of the shipping lines’ headquarter</dd>
+            <dt>Remarks:</dt><dd>additional information about the company</dd>
+          </dl>
+        </section>
+        <section>
+          <h3>4. Liner Codes in EDIFACT messages</h3>
+          <p>The Liner Code is typically used in NAD and TDT segments of EDIFACT messages.</p>
+          <p>These are:</p>
+          <ul>
+            <li>e3039 (party identification) in the NAD segment</li>
+            <li>e3127 (carrier identification) in the TDT segment</li>
+          </ul>
+          <p>The use of SMDG-related codes in elements 1131 and 3055 is explained in SMDG Recommendation #07 ("Usage of Code Lists in EDIFACT Messages maintained by SMDG").</p>
+          <p>For example, the identification of the container operator Hapag Lloyd would be conveyed as:</p>
+          <pre class="description-code">NAD+CF+HLC:LINES:306' (versions D.00B and later)
+NAD+CF+HLC:LIN:306' (versions prior to D.00B, where element 1131 is limited to three characters)</pre>
+          <p>The identification of the carrier of a Hapag Lloyd vessel would be conveyed as:</p>
+          <pre class="description-code">TDT+20+022E+1++HLC:LINES:306+++9525857::54:UMM SALAL' (versions D.00B and later)
+TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre>
+        </section>
+        <section>
+          <h3>5. Maintenance and Publication</h3>
+          <p>The LCL is maintained and published by the SMDG. Requests for a new terminal code as well as requests for liner code entry changes, corrections and deletions shall be addressed to <a href="mailto:linercodes@smdg.org">linercodes@smdg.org</a> using the application form on www.smdg.org.</p>
+          <p>Changes in codes should be avoided and are only accepted by justified reasons.</p>
+          <p>The latest version of the SMDG Terminal Code List is published on www.smdg.org for free download (several updates per year).</p>
+        </section>
+      </div>
+    </details>
     <p id="data-status" role="status">Loading the public code-list snapshot...</p>
+    <button id="refresh-demo-list" type="button" class="secondary" hidden>Refresh demo list without clearing entries</button>
     <button id="retry" type="button" hidden>Retry loading code list</button>
     <noscript><p class="notice">JavaScript is required for code lookup and validation. There is no submission fallback.</p></noscript>
     <form id="request-form" novalidate autocomplete="off">
@@ -58,9 +103,9 @@
         <fieldset class="request-type">
           <legend>1. What would you like to do?</legend>
           <div class="mode-options">
-            <label><input type="radio" name="mode" value="add" checked><span><strong>Add a code</strong><small>Prepare a new liner entry</small></span></label>
-            <label><input type="radio" name="mode" value="update"><span><strong>Update a code</strong><small>Amend an existing entry</small></span></label>
-            <label><input type="radio" name="mode" value="delete"><span><strong>Delete a code</strong><small>Preview a deletion request</small></span></label>
+            <label><input type="radio" name="mode" value="add" checked><span><strong>Request code</strong><small>Prepare a new liner entry</small></span></label>
+            <label><input type="radio" name="mode" value="update"><span><strong>Update code</strong><small>Amend an existing entry</small></span></label>
+            <label><input type="radio" name="mode" value="delete"><span><strong>Delete code</strong><small>Request a deletion</small></span></label>
           </div>
         </fieldset>
         <section id="existing-section" class="panel" hidden>
@@ -99,7 +144,7 @@
             <div class="grid">
               <div class="field"><label for="unCountryCode">UN Country Code</label><input id="unCountryCode" name="unCountryCode" minlength="2" maxlength="2" placeholder="US" aria-describedby="country-code-help"><p id="country-code-help" class="hint">2 characters only.</p></div>
               <div class="field"><label for="unLocode">UN/LOCODE location part</label><input id="unLocode" name="unLocode" minlength="3" maxlength="3" placeholder="NYC" aria-describedby="locode-help"><p id="locode-help" class="hint">3 characters only; enter the country separately.</p></div>
-              <div class="field"><label for="street">Street</label><input id="street" name="street" required></div>
+              <div class="field"><label for="street">Street</label><input id="street" name="street"></div>
               <div class="field"><label for="streetNumber">Street Number</label><input id="streetNumber" name="streetNumber"></div>
               <div class="field"><label for="floor">Building / Floor</label><input id="floor" name="floor"></div>
               <div class="field"><label for="postCode">Postal Code</label><input id="postCode" name="postCode" required></div>
@@ -157,6 +202,7 @@
     <section id="demo-confirmation" class="panel" tabindex="-1" aria-labelledby="confirmation-title" hidden>
       <h2 id="confirmation-title">Test request saved</h2>
       <p id="confirmation-reference"></p>
+      <p>The application form (Excel) for this request was downloaded. Send it to <a href="mailto:linercodes@smdg.org">linercodes@smdg.org</a>.</p>
       <p>Status: Pending review. Unassigned. No email was sent and no official data changed.
         The request and fictional contact details are saved in this browser only.</p>
       <div class="actions"><button id="submit-another" type="button">Submit another test request</button></div>

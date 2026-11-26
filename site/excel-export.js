@@ -4,6 +4,9 @@ import { validateRecords } from "./core.js";
 const spreadsheet = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
 const relationships = "http://schemas.openxmlformats.org/package/2006/relationships";
 const officeRelationships = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+// Cell style indexes in liner-codes-template.xlsx (shared with liner-code-application-form.xlsx).
+const styles = { header: 22, code: 23, text: 24, date: 25, link: 26 };
+const versionCell = "D2";
 export const excelHeaders = [
   "Code", "Liner Name", "Parent Company", "Carrier Type", "Valid From", "Valid To",
   "Website", "Street", "Street Number", "Building/Floor", "ZP Code", "City",
@@ -75,8 +78,8 @@ function worksheet(bytes, records, date) {
   const root = doc.documentElement;
   const data = first(root, "sheetData");
   if (!data) throw new Error("The Excel template has no worksheet data.");
-  const version = [...data.getElementsByTagNameNS(spreadsheet, "c")].find(node => node.getAttribute("r") === "D4");
-  if (!version) throw new Error("The Excel template version cell D4 is missing.");
+  const version = [...data.getElementsByTagNameNS(spreadsheet, "c")].find(node => node.getAttribute("r") === versionCell);
+  if (!version) throw new Error(`The Excel template version cell ${versionCell} is missing.`);
   const versionText = element(doc, "is");
   versionText.append(element(doc, "t", {}, `v${date.replaceAll("-", "")}`));
   version.setAttribute("t", "inlineStr");
@@ -86,15 +89,16 @@ function worksheet(bytes, records, date) {
   }
   const lastColumn = String.fromCharCode(64 + excelHeaders.length);
   const spans = `1:${excelHeaders.length}`;
-  const header = element(doc, "row", { r: 9, ht: 40, customHeight: 1, spans });
-  excelHeaders.forEach((value, i) => header.append(cell(doc, `${String.fromCharCode(65 + i)}9`, value, i === 0 ? 20 : 21)));
+  const header = element(doc, "row", { r: 9, ht: 42, customHeight: 1, spans });
+  excelHeaders.forEach((value, i) => header.append(cell(doc, `${String.fromCharCode(65 + i)}9`, value, styles.header)));
   data.append(header);
   records.forEach((record, index) => {
     const number = index + 10;
     const row = element(doc, "row", { r: number, spans });
     excelValues(record).forEach((value, i) => {
       const date = [4, 5, 16].includes(i);
-      row.append(cell(doc, `${String.fromCharCode(65 + i)}${number}`, value, date ? 29 : i === 0 ? 25 : 26, date));
+      const style = date ? styles.date : i === 0 ? styles.code : i === 6 ? styles.link : styles.text;
+      row.append(cell(doc, `${String.fromCharCode(65 + i)}${number}`, value, style, date));
     });
     data.append(row);
   });

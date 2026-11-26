@@ -56,7 +56,8 @@ has a fixed layout: headers in row 9 and one liner code in row 10 of the
 The single-line `address` is generated from the structured fields. The command checks the
 row 9 headers, the fields marked mandatory in the template and that the code in the issue
 matches A10, comments the result on the issue and, when valid, writes the liner-code file and
-rebuilds `_combined.json`. Only Add and Update are supported.
+rebuilds `_combined.json`. Add, Update and Delete are supported. A Delete request keeps the
+published data and marks the code as `MarkedForDeletion`; the V2 field rules are not applied to it.
 
 Dates must be Excel date cells or text in `YYYY-MM-DD` format. The country (N10) must be one
 of the names in the form dropdown, and the first 2 characters of the UNLOCODE (O10) must be

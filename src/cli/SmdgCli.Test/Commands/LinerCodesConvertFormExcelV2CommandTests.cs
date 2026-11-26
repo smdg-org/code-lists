@@ -38,7 +38,7 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
     public async Task ExcelV2_ShouldAddLinerCode_FromTemplateCells()
     {
         await WriteExisting("ZZZ");
-        // The template ships with the Hapag-Lloyd example in row 10; only the code and country are changed.
+        // The template ships with the Hapag-Lloyd example in row 10; only the code and remarks are changed.
         PrepareForm(new() { ["A10"] = "abc", ["N10"] = "Germany", ["R10"] = "Example remark" });
 
         var result = await Run("Add", "ABC");
@@ -54,7 +54,7 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
         added.ValidTo.Should().BeNull();
         added.Website.Should().Be("https://www.hapag-lloyd.com/");
         added.Remarks.Should().Be("Example remark");
-        added.UnstructuredAddress.Should().Be("Ballindamm 25, 20095 Hamburg, Hamburg, Germany");
+        added.UnstructuredAddress.Should().Be("Ballindamm 25, 20095 Hamburg, Germany");
         added.AddressLocation.UnCountryCode.Should().Be("DE");
         added.AddressLocation.UnLocode.Should().Be("HAM");
         added.AddressLocation.Address.Should().BeEquivalentTo(new Address
@@ -64,7 +64,7 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
             Floor = null,
             PostCode = "20095",
             City = "Hamburg",
-            State = "Hamburg",
+            State = null,
             Country = "Germany",
         });
         added.ChangeLogs.Should().ContainSingle(x => x.ActionCode == ActionCodeEnum.Added && x.UpdateRequestedBy == "Test requester");
@@ -84,7 +84,7 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
         updated!.LinerName.Should().Be("Hapag-Lloyd AG");
         updated.LinerCodeVersion.Should().Be("V2");
         updated.Remarks.Should().Be(existing.Remarks);
-        updated.UnstructuredAddress.Should().Be("Ballindamm 25, 3rd floor, 20095 Hamburg, Hamburg, Germany");
+        updated.UnstructuredAddress.Should().Be("Ballindamm 25, 3rd floor, 20095 Hamburg, Germany");
         updated.AddressLocation.UnCountryCode.Should().Be("DE");
         updated.AddressLocation.UnLocode.Should().Be("HAM");
         updated.AddressLocation.Address!.Floor.Should().Be("3rd floor");
@@ -156,8 +156,7 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
     public async Task ExcelV2_ShouldRejectForm_AndCommentOnIssue_WhenMandatoryFieldsAreMissing()
     {
         await WriteExisting("ZZZ");
-        // The template example leaves the mandatory Country (N10) empty.
-        PrepareForm(new() { ["A10"] = "ABC", ["O10"] = "DEHAMX", ["D10"] = "Shipping line" });
+        PrepareForm(new() { ["A10"] = "ABC", ["N10"] = "", ["O10"] = "DEHAMX", ["D10"] = "Shipping line" });
 
         var result = await Run("Add", "ABC");
 
@@ -220,6 +219,41 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
         result.Should().Be(1);
         await _git.Issue.Comment.Received(1).Create("test", "repo", 1, Arg.Is<string>(comment =>
             comment.Contains("a liner code with the same value already exists")));
+    }
+
+    [Fact]
+    public async Task ExcelV2_ShouldMarkForDeletion_AndKeepPublishedData()
+    {
+        var existing = await WriteExisting("HLC");
+        // Published values may predate the V2 rules, so missing mandatory fields do not block a deletion.
+        PrepareForm(new() { ["D10"] = "", ["O10"] = "" });
+
+        var result = await Run("Delete", "HLC");
+
+        result.Should().Be(0);
+        var deleted = await _fileStore.TryReadAsync<LinerCode>("HLC", _outputDirectory);
+        deleted!.CodeStatus.Should().Be(CodeStatusEnum.MarkedForDeletion);
+        deleted.IsActive.Should().BeFalse();
+        deleted.LinerName.Should().Be(existing.LinerName);
+        deleted.Remarks.Should().Be(existing.Remarks);
+        deleted.AddressLocation.Should().BeEquivalentTo(existing.AddressLocation);
+        deleted.ChangeLogs.Should().HaveCount(existing.ChangeLogs.Count + 1);
+        deleted.ChangeLogs.Last().ActionCode.Should().Be(ActionCodeEnum.MarkedForDelete);
+        await AssertCombinedMatchesIndividuals(1);
+    }
+
+    [Fact]
+    public async Task ExcelV2_ShouldRejectDelete_WhenCodeDoesNotExist()
+    {
+        await WriteExisting("ZZZ");
+        PrepareForm(new() { ["A10"] = "ABC" });
+
+        var result = await Run("Delete", "ABC");
+
+        result.Should().Be(1);
+        await _git.Issue.Comment.Received(1).Create("test", "repo", 1, Arg.Is<string>(comment =>
+            comment.Contains("Existing Data is required")));
+        (await _fileStore.TryReadAsync<LinerCode>("ABC", _outputDirectory)).Should().BeNull();
     }
 
     [Fact]

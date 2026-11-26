@@ -66,16 +66,35 @@ public class LinerCodeFormMapperTests
     }
 
     [Fact]
-    public void MapDelete_ShouldThrowNotImplementedException()
+    public void MapDelete_ShouldKeepDataAndMarkForDeletion()
     {
         // Arrange
-        var formData = _fixture.Create<LinerCodeForm>();
-        var existing = _fixture.Create<LinerCode>();
+        var formData = _fixture.Build<LinerCodeForm>()
+            .With(x => x.ChangeType, "delete")
+            .With(x => x.ChangeReason, "Company merged")
+            .Create();
+        var existing = _fixture.Build<LinerCode>()
+            .With(x => x.LinerCodeVersion, VersionUtils.FirstVersion())
+            .With(x => x.CodeStatus, CodeStatusEnum.Active)
+            .With(x => x.IsActive, true)
+            .Create();
 
         // Act
-        Action act = () => _mapper.MapDelete(formData, existing);
+        var result = _mapper.MapDelete(formData, existing);
 
         // Assert
-        act.Should().Throw<NotImplementedException>();
+        result.Should().BeEquivalentTo(existing, options => options
+            .Excluding(x => x.CodeStatus)
+            .Excluding(x => x.IsActive)
+            .Excluding(x => x.LinerCodeVersion)
+            .Excluding(x => x.ChangeLogs));
+        result.CodeStatus.Should().Be(CodeStatusEnum.MarkedForDeletion);
+        result.IsActive.Should().BeFalse();
+        result.ChangeLogs.Should().HaveCount(existing.ChangeLogs.Count + 1);
+        result.ChangeLogs.Last().Should().Match<ChangeLog>(log =>
+            log.ActionCode == ActionCodeEnum.MarkedForDelete
+            && log.Reason == "Company merged"
+            && log.LinerCodeVersion == result.LinerCodeVersion);
+        result.LinerCodeVersion.Should().Be(VersionUtils.NextVersion(existing.LinerCodeVersion));
     }
 }

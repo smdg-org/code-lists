@@ -12,10 +12,16 @@ public class LinerCodeFormV2Validator : AbstractValidator<LinerCodeForm>
     public LinerCodeFormV2Validator()
     {
         RuleFor(x => x.ChangeType)
-            .Must(x => x is "Add" or "Update")
+            .Must(x => x is "Add" or "Update" or "Delete")
             .When(x => !string.IsNullOrEmpty(x.ChangeType))
-            .WithMessage("Change Type must be Add or Update.");
+            .WithMessage("Change Type must be Add, Update or Delete.");
 
+        // A delete request carries the published values, which may predate the V2 rules.
+        When(x => x.ChangeType != "Delete", FieldRules);
+    }
+
+    private void FieldRules()
+    {
         RuleFor(x => x.LinerCode)
             .Matches("^[A-Z0-9]{3}$")
             .When(x => !string.IsNullOrEmpty(x.LinerCode))
