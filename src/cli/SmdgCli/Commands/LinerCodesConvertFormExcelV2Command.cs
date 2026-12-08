@@ -134,11 +134,12 @@ public class LinerCodesConvertFormExcelV2Command(
             var linerCode = linerCodeForm.ChangeType switch
             {
                 "Add" => mapper.MapAdd(linerCodeForm),
+                "Delete" => mapper.MapDelete(linerCodeForm, existingLinerCode!),
                 _ => mapper.MapUpdate(linerCodeForm, existingLinerCode!),
             };
 
             // MapUpdate takes the remarks from the change comments; the V2 form has a Remarks column (R10).
-            if (linerCodeForm.Remarks is not null)
+            if (linerCodeForm.ChangeType != "Delete" && linerCodeForm.Remarks is not null)
             {
                 linerCode = linerCode with { Remarks = linerCodeForm.Remarks };
             }

@@ -124,7 +124,32 @@ public class LinerCodeFormMapper
 
     public LinerCode MapDelete(LinerCodeForm formData, LinerCode existing)
     {
-        throw new NotImplementedException();
+        var changeLogs = existing.ChangeLogs
+            .OrderBy(c => c.LastUpdateDate)
+            .ToList();
+
+        changeLogs.Add(new ChangeLog
+        {
+            ActionCode = ActionCodeEnum.MarkedForDelete,
+            LinerCodeVersion = VersionUtils.NextVersion(existing.LinerCodeVersion),
+            LastUpdateDate = DateOnly.FromDateTime(DateTime.Now),
+            UpdateRequestedBy = formData.Requester,
+            Reason = string.IsNullOrWhiteSpace(formData.ChangeReason)
+                ? "delete request via application form"
+                : formData.ChangeReason,
+            ChangedFields = [],
+            LinkedLinerCode = formData.LinkedLinerCode,
+            Comments = formData.ChangeComments,
+        });
+
+        // The published data is kept; the code is only marked for deletion.
+        return existing with
+        {
+            IsActive = false,
+            CodeStatus = CodeStatusEnum.MarkedForDeletion,
+            LinerCodeVersion = changeLogs.Last().LinerCodeVersion,
+            ChangeLogs = changeLogs,
+        };
     }
     
     private static CodeStatusEnum GetCodeStatus(string changeType, DateOnly? validTo)

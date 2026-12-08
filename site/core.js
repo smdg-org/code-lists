@@ -1,4 +1,19 @@
+import { countries } from "./countries.js";
+
 export const normalizeCode = value => String(value ?? "").trim().toUpperCase();
+
+// Names of earlier copies of the form, still accepted by the importer (CountryCodes.FormerNames).
+const formerNames = { "hong kong sar china": "HK", "macao sar china": "MO", "palestinian territories": "PS" };
+
+/** ISO country code of a name in the form's country list, or undefined; matched like CountryCodes.FromName. */
+export function countryCode(name) {
+  const key = String(name ?? "").trim().replaceAll("'", "’").toLowerCase();
+  return countries.find(country => country.name.toLowerCase() === key)?.code
+    ?? formerNames[String(name ?? "").trim().toLowerCase()];
+}
+
+/** The form's spelling of a country name (e.g. "SINGAPORE" -> "Singapore"), or undefined. */
+export const countryName = name => countries.find(country => country.code === countryCode(name))?.name;
 
 export function validateRecords(records) {
   if (!Array.isArray(records) || records.length === 0) {
@@ -85,9 +100,10 @@ export function validateRequest(mode, values, records, { requireContact = true }
   }
   if (mode === "delete") return errors;
 
+  // Required fields of the V2 application form; LinerCodeFormV2Validator.cs applies the same rules.
   for (const [field, label] of Object.entries({
-    linerName: "Liner name", postCode: "Postal code",
-    city: "City", state: "Area", country: "Country", website: "Website"
+    linerName: "Liner name", city: "City", country: "Country", website: "Website",
+    validFrom: "Valid From", unCountryCode: "UN Country Code", unLocode: "UN/LOCODE location part"
   })) {
     if (!values[field]?.trim()) errors[field] = `${label} is required.`;
   }
@@ -96,16 +112,21 @@ export function validateRequest(mode, values, records, { requireContact = true }
   }
   if (values.linerName?.length > 100) errors.linerName = "Use at most 100 characters.";
   if (values.parentCompany?.length > 100) errors.parentCompany = "Use at most 100 characters.";
-  if (values.unLocode && !/^[A-Z0-9]{3}$/.test(normalizeCode(values.unLocode))) {
-    errors.unLocode = "Use exactly 3 letters or numbers, without the country prefix.";
+  if (values.unLocode && !/^[A-Z2-9]{3}$/.test(normalizeCode(values.unLocode))) {
+    errors.unLocode = "Use exactly 3 letters or digits 2-9, without the country prefix.";
+  }
+  const selectedCountry = countryCode(values.country);
+  if (values.country && !selectedCountry) {
+    errors.country = "Select a country from the list.";
   }
   if (values.unCountryCode && !/^[A-Z]{2}$/.test(normalizeCode(values.unCountryCode))) {
     errors.unCountryCode = "Use exactly 2 letters.";
+  } else if (values.unCountryCode && selectedCountry && normalizeCode(values.unCountryCode) !== selectedCountry) {
+    errors.unCountryCode = `The country code of ${values.country} is ${selectedCountry}.`;
   }
   if (values.website && !websiteHref(values.website)) {
     errors.website = "Enter a website address starting with www., http:// or https://.";
   }
-  if (mode === "add" && !values.validFrom) errors.validFrom = "Valid From is required for a new code.";
   for (const field of ["validFrom", "validTo"]) {
     if (values[field] && !validDate(values[field])) errors[field] = "Enter a valid date (YYYY-MM-DD).";
   }

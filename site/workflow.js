@@ -1,4 +1,4 @@
-import { normalizeCode, prefill, validateRecords, validateRequest } from "./core.js";
+import { countryCode, normalizeCode, prefill, validateRecords, validateRequest } from "./core.js";
 
 export const WORKSPACE_KEY = "smdg-liner-workflow-demo-v1";
 export const ASSIGNEES = ["Javier Moral", "Thalke Diepenbrock", "Mark Lim", "Jasmin Dronner", "Anna Eder"];
@@ -7,7 +7,7 @@ export const LABELS = {
   code: "Liner code", linerName: "Liner name", carrierType: "Carrier type",
   parentCompany: "Parent company", website: "Website", unCountryCode: "UN Country Code",
   unLocode: "UN/LOCODE location part", street: "Street", streetNumber: "Street number",
-  floor: "Building / Floor", postCode: "Postal code", city: "City", state: "Area",
+  floor: "Building / Floor", postCode: "ZIP Code", city: "City", state: "State",
   country: "Country", validFrom: "Valid From", validTo: "Valid To", remarks: "Remarks",
   reason: "Request reason", comments: "Request comments", contactName: "Contact name", contactEmail: "Contact email",
   codeStatus: "Status"
@@ -218,7 +218,7 @@ export function createWorkspace(snapshot) {
     code, linerName: "Example Ocean Demo Ltd", carrierType: "NVOCC",
     website: "www.example.com", street: "Example Street", streetNumber: "10",
     postCode: "1000", city: "Example City", state: "Example Region", country: "Netherlands",
-    validFrom: "2026-01-01", contactName: "Demo Requester", contactEmail: "requester@example.com",
+    unCountryCode: "NL", unLocode: "RTM", validFrom: "2026-01-01", contactName: "Demo Requester", contactEmail: "requester@example.com",
     remarks: "Fictional request for testing only.", comments: "", reason: ""
   };
   submitRequest(workspace, "add", sample);
@@ -229,8 +229,11 @@ export function createWorkspace(snapshot) {
       contactName: "Demo Requester", contactEmail: "requester@example.com"
     };
     if (mode === "update") {
-      for (const key of ["carrierType", "postCode", "city", "state", "country", "website"]) {
+      for (const key of ["carrierType", "city", "website", "validFrom"]) {
         if (!values[key] || (key === "carrierType" && !["NVOCC", "VOCC"].includes(values[key]))) values[key] = sample[key];
+      }
+      if (!values.unLocode || countryCode(values.country) !== values.unCountryCode) {
+        for (const key of ["country", "unCountryCode", "unLocode"]) values[key] = sample[key];
       }
       values.remarks = "Proposed correction from a fictional requester.";
     }
