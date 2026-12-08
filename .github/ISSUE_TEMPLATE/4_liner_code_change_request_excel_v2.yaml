@@ -2,7 +2,7 @@ name: Liner code data change request (Excel V2)
 description: This template is used to request liner code data changes with the V2 excel application form (structured address)
 title: 'Liner code data change request: Code'
 labels: [ "data", "liner-code", "attachment-excel-v2" ]
-assignees: 'jasmindroenner-smdg'
+assignees: 'thalkediepenbrock'
 body:
   - type: markdown
     attributes:
