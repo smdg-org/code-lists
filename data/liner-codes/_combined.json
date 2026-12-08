@@ -9339,6 +9339,45 @@
     "isActive": true,
     "codeStatus": "Active",
     "linerCodeVersion": "V1",
+    "linerSMDGCode": "NOS",
+    "linerName": "NINGBO OCEAN SHIPPING CO.,LTD",
+    "carrierType": "VOCC",
+    "parentCompany": null,
+    "address": "Ningdong Road No. 269, Global Shipping Plaza, 38F, Ningbo, Zhejiang, China",
+    "addressLocation": {
+      "UnLocode": "NBG",
+      "UnCountryCode": "CN",
+      "address": {
+        "street": "Ningdong Road",
+        "streetNumber": "No. 269",
+        "floor": "Global Shipping Plaza, 38F",
+        "postCode": null,
+        "city": "Ningbo",
+        "state": "Zhejiang",
+        "country": "China"
+      }
+    },
+    "website": "https://www.nbosco.com",
+    "remarks": "",
+    "validFrom": "2026-12-02",
+    "validTo": null,
+    "changeLogs": [
+      {
+        "actionCode": "Added",
+        "linerCodeVersion": "V1",
+        "lastUpdateDate": "2026-12-08",
+        "updateRequestedBy": "NINGBO OCEAN SHIPPING CO.,LTD",
+        "reason": "initial request via application form",
+        "changedFields": [],
+        "linkedLinerCode": null,
+        "comments": null
+      }
+    ]
+  },
+  {
+    "isActive": true,
+    "codeStatus": "Active",
+    "linerCodeVersion": "V1",
     "linerSMDGCode": "NPD",
     "linerName": "Neptune Pacific Direct Line",
     "carrierType": "VOCC",
@@ -9644,6 +9683,45 @@
         "changedFields": [],
         "linkedLinerCode": "",
         "comments": "This change was not tracked in excel and it was added by GitHub workflow."
+      }
+    ]
+  },
+  {
+    "isActive": true,
+    "codeStatus": "Active",
+    "linerCodeVersion": "V1",
+    "linerSMDGCode": "OCL",
+    "linerName": "OCEANUS CONTAINER LINES PTE LTD",
+    "carrierType": "NVOCC",
+    "parentCompany": null,
+    "address": "33 UBI AVENUE 3 #08-68, VERTEX TOWER A, 408868 SINGAPORE, SINGAPORE",
+    "addressLocation": {
+      "UnLocode": "SIN",
+      "UnCountryCode": "SG",
+      "address": {
+        "street": "33 UBI AVENUE 3",
+        "streetNumber": "#08-68",
+        "floor": "VERTEX TOWER A",
+        "postCode": "408868",
+        "city": "SINGAPORE",
+        "state": null,
+        "country": "SINGAPORE"
+      }
+    },
+    "website": "https://oceanuslines.com/",
+    "remarks": "",
+    "validFrom": "2026-12-01",
+    "validTo": null,
+    "changeLogs": [
+      {
+        "actionCode": "Added",
+        "linerCodeVersion": "V1",
+        "lastUpdateDate": "2026-12-08",
+        "updateRequestedBy": "OCEANUS CONTAINER LINES PTE LTD",
+        "reason": "initial request via application form",
+        "changedFields": [],
+        "linkedLinerCode": null,
+        "comments": null
       }
     ]
   },
@@ -13284,12 +13362,12 @@
     "linerName": "Transmar International Shipping Company (Transmar)",
     "carrierType": "VOCC",
     "parentCompany": null,
-    "address": "Ring Road, Building No 10A06-5 / 3rd floor, 11385 Cairo, Egypt",
+    "address": "Building No 10A06-5 / 3rd floor, 11385 Cairo, Egypt",
     "addressLocation": {
       "UnLocode": "CAI",
       "UnCountryCode": "EG",
       "address": {
-        "street": "Ring Road",
+        "street": null,
         "streetNumber": null,
         "floor": "Building No 10A06-5 / 3rd floor",
         "postCode": "11385",
