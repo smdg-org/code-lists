@@ -179,7 +179,23 @@ public class LinerCodesConvertFormExcelV2CommandTests : IDisposable
         result.Should().Be(0);
         var added = await _fileStore.TryReadAsync<LinerCode>("ABC", _outputDirectory);
         added!.AddressLocation.Address!.Street.Should().BeNull();
-        added.UnstructuredAddress.Should().Be("20095 Hamburg, Hamburg, Germany");
+        added.UnstructuredAddress.Should().Be("20095 Hamburg, Germany");
+    }
+
+    [Theory]
+    [InlineData("Valid to")]
+    [InlineData("Valid until")]
+    public async Task ExcelV2_ShouldAcceptValidToHeader_OfCurrentAndEarlierForms(string header)
+    {
+        await WriteExisting("ZZZ");
+        PrepareForm(new() { ["A10"] = "ABC", ["N10"] = "Germany", ["F9"] = header, ["E10"] = "2026-03-15", ["F10"] = "2026-03-14" });
+
+        var result = await Run("Add", "ABC");
+
+        result.Should().Be(1);
+        await _git.Issue.Comment.Received(1).Create("test", "repo", 1, Arg.Is<string>(comment =>
+            comment.Contains("Valid to (F10) must not be before Valid from (E10).")
+            && !comment.Contains("Cell F9")));
     }
 
     [Fact]

@@ -22,7 +22,10 @@ public class CountryCodesTests
     [InlineData("Germany", "DE")]
     [InlineData(" spain ", "ES")]
     [InlineData("Côte d'Ivoire", "CI")]
+    [InlineData("Hong Kong", "HK")]
     [InlineData("Hong Kong SAR China", "HK")]
+    [InlineData("macao sar china", "MO")]
+    [InlineData("Palestinian Territories", "PS")]
     [InlineData("Narnia", null)]
     [InlineData(null, null)]
     public void FromName_ShouldReturnIsoAlpha2Code(string? name, string? expected)

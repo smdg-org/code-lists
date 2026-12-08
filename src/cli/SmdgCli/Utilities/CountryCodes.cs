@@ -108,7 +108,7 @@ public static class CountryCodes
         ["Haiti"] = "HT",
         ["Heard & McDonald Islands"] = "HM",
         ["Honduras"] = "HN",
-        ["Hong Kong SAR China"] = "HK",
+        ["Hong Kong"] = "HK",
         ["Hungary"] = "HU",
         ["Iceland"] = "IS",
         ["India"] = "IN",
@@ -137,7 +137,7 @@ public static class CountryCodes
         ["Liechtenstein"] = "LI",
         ["Lithuania"] = "LT",
         ["Luxembourg"] = "LU",
-        ["Macao SAR China"] = "MO",
+        ["Macao"] = "MO",
         ["Madagascar"] = "MG",
         ["Malawi"] = "MW",
         ["Malaysia"] = "MY",
@@ -177,7 +177,7 @@ public static class CountryCodes
         ["Oman"] = "OM",
         ["Pakistan"] = "PK",
         ["Palau"] = "PW",
-        ["Palestinian Territories"] = "PS",
+        ["Palestine"] = "PS",
         ["Panama"] = "PA",
         ["Papua New Guinea"] = "PG",
         ["Paraguay"] = "PY",
@@ -260,11 +260,23 @@ public static class CountryCodes
     };
 
     /// <summary>
+    /// Names used by earlier copies of the form, still accepted so those forms can be imported.
+    /// </summary>
+    private static readonly Dictionary<string, string> FormerNames = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["Hong Kong SAR China"] = "HK",
+        ["Macao SAR China"] = "MO",
+        ["Palestinian Territories"] = "PS",
+    };
+
+    /// <summary>
     /// Returns the ISO 3166-1 alpha-2 code of a country name from the list, or null when it is not in it.
     /// Straight and typographic apostrophes are treated alike (the template writes Côte d'Ivoire).
     /// </summary>
     public static string? FromName(string? name) =>
-        name is not null && ByName.TryGetValue(name.Trim().Replace('\'', '’'), out var code)
+        name is not null
+        && (ByName.TryGetValue(name.Trim().Replace('\'', '’'), out var code)
+            || FormerNames.TryGetValue(name.Trim(), out code))
             ? code
             : null;
 }

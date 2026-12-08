@@ -40,7 +40,7 @@
         <span class="code-row__chevron" aria-hidden="true"></span>
       </summary>
       <div class="code-row__body description-body">
-        <p class="description-lead">The SMDG Liner Code List consists of unique codes for shipping companies in the container liner business.</p>
+        <p class="description-lead">The SMDG Liner Code List consists of unique codes for shipping companies in the container liner business</p>
         <section>
           <h3>1. Purpose and Scope of the LCL</h3>
           <dl class="description-list">
@@ -53,19 +53,30 @@
           <h3>2. Liner codes</h3>
           <dl class="description-list">
             <dt>a)</dt><dd>A liner code is a unique 3-letter code</dd>
-            <dt>b)</dt><dd>The liner code resembles the logo of the company or its container prefixes as far as possible.</dd>
+            <dt>b)</dt><dd>The liner code resembles the name or logo of the company or its container prefixes as far as possible</dd>
           </dl>
         </section>
         <section>
           <h3>3. Information provided in the LCL</h3>
-          <dl class="description-list description-list--terms">
-            <dt>Code:</dt><dd>unique code for a shipping line.</dd>
-            <dt>Company Name:</dt><dd>name of the shipping line company</dd>
-            <dt>Parent company:</dt><dd>Parent company name of a subsidiary company. The parent company is only listed if the inclusion rules for this list apply and it is also listed here.</dd>
-            <dt>NVOCC:</dt><dd>identification of a non-vessel operating common carrier, if known</dd>
-            <dt>Company website:</dt><dd>usually the website of the company itself or of its parent company.</dd>
-            <dt>Company address:</dt><dd>the postal address of the shipping lines’ headquarter</dd>
-            <dt>Remarks:</dt><dd>additional information about the company</dd>
+          <dl class="description-list description-list--fields">
+            <dt>Code:</dt><dd class="description-required">Required</dd><dd>Unique three-character alphanumeric code identifying a shipping company. Only letters (A-Z) and digits (0-9) are permitted. Letters are converted to uppercase.</dd>
+            <dt>Liner Name:</dt><dd class="description-required">Required</dd><dd>Official name of the shipping company identified by the liner code.</dd>
+            <dt>Parent company:</dt><dd class="description-required"></dd><dd>Name of the parent company, if applicable.</dd>
+            <dt>Carrier type:</dt><dd class="description-required">Required</dd><dd>Classification of the shipping company as VOCC (Vessel Operating Common Carrier) or NVOCC (Non-Vessel Operating Common Carrier)</dd>
+            <dt>Valid from:</dt><dd class="description-required">Required</dd><dd>Date from which the liner code becomes valid. This does not represent the company's founding date. Format YYYY-MM-DD.</dd>
+            <dt>Valid to:</dt><dd class="description-required"></dd><dd>Date until which the liner code remains valid, if applicable. Format YYYY-MM-DD. Cannot be earlier than Valid From.</dd>
+            <dt>Website:</dt><dd class="description-required">Required</dd><dd>Official website of the shipping company or its parent company.</dd>
+            <dt>Street:</dt><dd class="description-required"></dd><dd>Name of the street where the shipping company's headquarters is located.</dd>
+            <dt>Street Number:</dt><dd class="description-required"></dd><dd>Street or building number corresponding to the headquarters address.</dd>
+            <dt>Building/Floor:</dt><dd class="description-required"></dd><dd>Additional address details, such as building name, floor, unit or office number.</dd>
+            <dt>ZIP Code:</dt><dd class="description-required"></dd><dd>Postal or ZIP code corresponding to the headquarters address.</dd>
+            <dt>City:</dt><dd class="description-required">Required</dd><dd>City where the shipping company's headquarters is located.</dd>
+            <dt>State:</dt><dd class="description-required"></dd><dd>State, province, region or equivalent administrative subdivision where the headquarters is located, if applicable.</dd>
+            <dt>Country:</dt><dd class="description-required">Required</dd><dd>Country where the shipping company's headquarters is located. Must be selected from the predefined country list in the application form.</dd>
+            <dt>UNLOCODE:</dt><dd class="description-required">Required</dd><dd>Five-character UN/LOCODE identifying the location of the shipping company's headquarters. The first two characters must be letters corresponding to the selected country's code.</dd>
+            <dt>Applicant Name:</dt><dd class="description-required">Required</dd><dd>Full name of the person submitting the liner code application. Used to identify the applicant and facilitate communication regarding the request.</dd>
+            <dt>Mail Address:</dt><dd class="description-required">Required</dd><dd>Email address of the applicant, used for correspondence, clarification requests and notifications concerning the application.</dd>
+            <dt>Remarks:</dt><dd class="description-required"></dd><dd>Additional information, explanations or relevant comments concerning the liner code application.</dd>
           </dl>
         </section>
         <section>
@@ -86,9 +97,9 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
         </section>
         <section>
           <h3>5. Maintenance and Publication</h3>
-          <p>The LCL is maintained and published by the SMDG. Requests for a new terminal code as well as requests for liner code entry changes, corrections and deletions shall be addressed to <a href="mailto:linercodes@smdg.org">linercodes@smdg.org</a> using the application form on www.smdg.org.</p>
+          <p>The LCL is maintained and published by the SMDG. Requests for a new SMDG Liner Code as well as requests for liner code entry changes, corrections and deletions shall be addressed to <a href="mailto:linercodes@smdg.org">linercodes@smdg.org</a> using the application form on www.smdg.org.</p>
           <p>Changes in codes should be avoided and are only accepted by justified reasons.</p>
-          <p>The latest version of the SMDG Terminal Code List is published on www.smdg.org for free download (several updates per year).</p>
+          <p>The latest version of the SMDG Liner Code List is published on www.smdg.org.</p>
         </section>
       </div>
     </details>
@@ -130,8 +141,7 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
         <div id="details">
           <section id="company-section" class="panel">
             <h2 id="details-title">2. Liner details</h2>
-            <p class="hint">Location codes are optional.</p>
-            <div class="grid">
+                        <div class="grid">
               <div class="field"><label for="code">Liner Code</label><input id="code" name="code" maxlength="3" minlength="3" required spellcheck="false" aria-describedby="new-code-error"><span id="new-code-error" class="error" aria-live="polite"></span></div>
               <div class="field"><label for="linerName">Liner Name</label><input id="linerName" name="linerName" maxlength="100" required></div>
               <div class="field"><label for="carrierType">Carrier Type</label><select id="carrierType" name="carrierType" required><option value="">----- Select a carrier type -----</option><option value="NVOCC">NVOCC</option><option value="VOCC">VOCC</option></select></div>
@@ -142,14 +152,14 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
           <section id="address-section" class="panel">
             <h2>Head-office address</h2>
             <div class="grid">
-              <div class="field"><label for="unCountryCode">UN Country Code</label><input id="unCountryCode" name="unCountryCode" minlength="2" maxlength="2" placeholder="US" aria-describedby="country-code-help"><p id="country-code-help" class="hint">2 characters only.</p></div>
-              <div class="field"><label for="unLocode">UN/LOCODE location part</label><input id="unLocode" name="unLocode" minlength="3" maxlength="3" placeholder="NYC" aria-describedby="locode-help"><p id="locode-help" class="hint">3 characters only; enter the country separately.</p></div>
+              <div class="field"><label for="unCountryCode">UN Country Code</label><input id="unCountryCode" name="unCountryCode" minlength="2" maxlength="2" placeholder="US" required aria-describedby="country-code-help"><p id="country-code-help" class="hint">2 letters; must match the selected country.</p></div>
+              <div class="field"><label for="unLocode">UN/LOCODE location part</label><input id="unLocode" name="unLocode" minlength="3" maxlength="3" placeholder="NYC" required aria-describedby="locode-help"><p id="locode-help" class="hint">3 characters only; enter the country code separately.</p></div>
               <div class="field"><label for="street">Street</label><input id="street" name="street"></div>
               <div class="field"><label for="streetNumber">Street Number</label><input id="streetNumber" name="streetNumber"></div>
               <div class="field"><label for="floor">Building / Floor</label><input id="floor" name="floor"></div>
-              <div class="field"><label for="postCode">Postal Code</label><input id="postCode" name="postCode" required></div>
+              <div class="field"><label for="postCode">ZIP Code</label><input id="postCode" name="postCode"></div>
               <div class="field"><label for="city">City</label><input id="city" name="city" required></div>
-              <div class="field"><label for="state">Area (state / region / province)</label><input id="state" name="state" required></div>
+              <div class="field"><label for="state">State (state / region / province)</label><input id="state" name="state"></div>
               <div class="field full"><label for="country">Country</label><select id="country" name="country" required><option value="">----- Select a country or territory -----</option></select></div>
             </div>
           </section>

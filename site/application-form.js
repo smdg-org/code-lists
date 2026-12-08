@@ -1,5 +1,5 @@
 import { unzipSync, zipSync, strFromU8, strToU8 } from "./vendor/fflate.js";
-import { prefill } from "./core.js";
+import { countryName, prefill } from "./core.js";
 
 const spreadsheet = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
 const SHEET = "xl/worksheets/sheet1.xml";
@@ -14,16 +14,28 @@ export const formColumns = [
 ];
 
 const banner = {
-  add: { type: "NEW CODE", label: "Please use 3 character codes!", note: "" },
-  update: { type: "UPDATE", label: "UPDATE: changed values are highlighted", note: "Highlighted cells contain the values to update" },
-  delete: { type: "DELETE", label: "DELETE: this liner code is to be deleted", note: "Current published values of the liner code to be deleted" }
+  add: {
+    type: "NEW CODE", label: "Please use 3 character codes!",
+    intro: "Application for a new Liner Code, prepared with the SMDG liner code request form. Row 10 contains the requested values."
+  },
+  update: {
+    type: "UPDATE", label: "UPDATE: changed values are highlighted",
+    intro: "Application to amend a Liner Code. Row 10 contains every value of the code; the highlighted cells contain the values to update."
+  },
+  delete: {
+    type: "DELETE", label: "DELETE: this liner code is to be deleted",
+    intro: "Application to delete a Liner Code. Row 10 contains the current published values of the code to be deleted."
+  }
 };
 const fills = { changed: "FFFFE699", delete: "FFF8CBCF" };
 const BOLD_FONT = 19;
 
+// The country is written as spelled in the form's dropdown, so the importer accepts it.
 const cellValue = (values, key) => key === "unLocode"
   ? `${values.unCountryCode ?? ""}${values.unLocode ?? ""}`.trim()
-  : String(values[key] ?? "").trim();
+  : key === "country"
+    ? countryName(values.country) ?? String(values.country ?? "").trim()
+    : String(values[key] ?? "").trim();
 
 /** Form columns whose requested value differs from the published record. */
 export function changedColumns(values, baseline) {
@@ -129,10 +141,10 @@ export function createApplicationForm(template, mode, values, baseline = null) {
     ? { ...prefill(baseline), contactName: values.contactName, contactEmail: values.contactEmail }
     : values;
 
-  const { type, label, note } = banner[mode];
-  setCell(sheet, "D1", `Application for Liner Codes - ${type}`);
+  const { type, label, intro } = banner[mode];
+  setCell(sheet, "D1", `Application for SMDG Liner Codes - ${type}`);
+  setCell(sheet, "B4", intro);
   setCell(sheet, "A7", label);
-  if (note) setCell(sheet, "D8", note);
   if (mode !== "add") {
     const reason = [values.reason && `Reason: ${values.reason}`, values.comments && `Comments: ${values.comments}`]
       .filter(Boolean).join(" | ");
@@ -148,7 +160,24 @@ export function createApplicationForm(template, mode, values, baseline = null) {
 
   files[SHEET] = serialize(sheet);
   files["xl/styles.xml"] = serialize(styles);
+  openOnFormSheet(files);
   return zipSync(files);
+}
+
+/** The template opens on the Description tab; a filled form opens on the application form. */
+function openOnFormSheet(files) {
+  const workbook = parse(files["xl/workbook.xml"]);
+  const view = workbook.getElementsByTagNameNS(spreadsheet, "workbookView")[0];
+  if (view) view.setAttribute("activeTab", "0");
+  files["xl/workbook.xml"] = serialize(workbook);
+  for (const path of Object.keys(files).filter(name => /^xl\/worksheets\/sheet\d+\.xml$/.test(name))) {
+    const doc = parse(files[path]);
+    const sheetView = doc.getElementsByTagNameNS(spreadsheet, "sheetView")[0];
+    if (!sheetView) continue;
+    if (path === SHEET) sheetView.setAttribute("tabSelected", "1");
+    else sheetView.removeAttribute("tabSelected");
+    files[path] = serialize(doc);
+  }
 }
 
 export function applicationFormName(mode, code) {

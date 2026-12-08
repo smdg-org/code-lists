@@ -29,7 +29,8 @@ public static partial class LinerCodeFormExcelV2
         ("C", "Parent"),
         ("D", "Carrier Type"),
         ("E", "Valid from"),
-        ("F", "Valid until"),
+        // "Valid to"; earlier copies of the form say "Valid until".
+        ("F", "Valid"),
         ("G", "Website"),
         ("H", "Street"),
         ("I", "Street Number"),
@@ -89,7 +90,7 @@ public static partial class LinerCodeFormExcelV2
             ParentCompany = Value(cells, "C"),
             CarrierType = Value(cells, "D")?.ToUpperInvariant(),
             ValidFrom = Date(cells, "E", "Valid from", failures),
-            ValidTo = Date(cells, "F", "Valid until", failures),
+            ValidTo = Date(cells, "F", "Valid to", failures),
             Website = Value(cells, "G"),
             Street = Value(cells, "H"),
             StreetNumber = Value(cells, "I"),

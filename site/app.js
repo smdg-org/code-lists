@@ -102,7 +102,7 @@ function renderMode() {
   field("reason-label").textContent = isDelete ? "Delete reason" : "Change reason";
   field("comments-label").textContent = isDelete ? "Delete comments (optional)" : "Change comments (optional)";
   field("reason").required = !isAdd;
-  field("validFrom").required = isAdd;
+  field("validFrom").required = !isDelete;
   field("details-title").textContent = isAdd ? "2. Liner details" : "3. Amend liner details";
 }
 
@@ -119,9 +119,9 @@ function renderSummary(requestValues) {
     street: "Street",
     streetNumber: "Street number",
     floor: "Building / Floor",
-    postCode: "Postal code",
+    postCode: "ZIP Code",
     city: "City",
-    state: "Area",
+    state: "State",
     country: "Country",
     validFrom: "Valid From",
     validTo: "Valid To",

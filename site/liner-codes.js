@@ -97,8 +97,8 @@ function detailList(record) {
     ]),
     detailGroup("Head-office address", [
       ["Street", values.street], ["Street number", values.streetNumber], ["Building / Floor", values.floor],
-      ["Postal code", values.postCode], ["City", values.city],
-      ["Area (state / region / province)", values.state], ["Country", values.country],
+      ["ZIP Code", values.postCode], ["City", values.city],
+      ["State", values.state], ["Country", values.country],
       ["UN/LOCODE", `${values.unCountryCode.trim()}${values.unLocode.trim()}`]
     ])
   );

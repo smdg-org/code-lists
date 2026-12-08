@@ -264,7 +264,8 @@ summary { cursor: pointer; font-weight: 500; color: var(--ink-navy); }
 .description-body ul { margin: 0 0 .5rem; padding-left: 1.2rem; }
 .description-lead { font-weight: 500; color: var(--ink-navy); }
 .description-list { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: .35rem .75rem; margin: 0; }
-.description-list--terms { grid-template-columns: minmax(8rem, max-content) minmax(0, 1fr); }
+.description-list--fields { grid-template-columns: minmax(8rem, max-content) 4.5rem minmax(0, 1fr); }
+.description-required { font-weight: 600; color: var(--red); }
 .description-list dt { font-weight: 500; color: var(--ink-navy); }
 .description-list dd { margin: 0; }
 .description-code { margin: 0 0 .75rem; padding: .75rem 1rem; overflow-x: auto; font-size: .85rem; color: var(--ink-navy); background: var(--page-alt); border: 1px solid var(--line); border-radius: var(--radius-sm); }
@@ -315,6 +316,8 @@ strong, b { font-weight: 600; }
   .title-band p:last-child { font-size: 16px; line-height: 1.6; }
   main { padding-top: 1.8rem; }
   .mode-options, .grid { grid-template-columns: minmax(0, 1fr); }
+  .description-list--fields { grid-template-columns: max-content minmax(0, 1fr); }
+  .description-list--fields dd:not(.description-required) { grid-column: 1 / -1; margin-bottom: .4rem; }
   .mode-options { gap: 10px; }
   .mode-options label { padding: 14px 18px; border-radius: 12px; }
   .mode-options strong { font-size: 15px; }

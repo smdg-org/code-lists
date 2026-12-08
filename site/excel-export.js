@@ -9,7 +9,7 @@ const styles = { header: 22, code: 23, text: 24, date: 25, link: 26 };
 const versionCell = "D2";
 export const excelHeaders = [
   "Code", "Liner Name", "Parent Company", "Carrier Type", "Valid From", "Valid To",
-  "Website", "Street", "Street Number", "Building/Floor", "ZP Code", "City",
+  "Website", "Street", "Street Number", "Building/Floor", "ZIP Code", "City",
   "State", "Country", "UNLOCODE", "Status", "Last update"
 ];
 
