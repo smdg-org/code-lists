@@ -9651,6 +9651,45 @@
     "isActive": true,
     "codeStatus": "Active",
     "linerCodeVersion": "V1",
+    "linerSMDGCode": "OCL",
+    "linerName": "OCEANUS CONTAINER LINES PTE LTD",
+    "carrierType": "NVOCC",
+    "parentCompany": null,
+    "address": "33 UBI AVENUE 3 #08-68, VERTEX TOWER A, 408868 SINGAPORE, SINGAPORE",
+    "addressLocation": {
+      "UnLocode": "SIN",
+      "UnCountryCode": "SG",
+      "address": {
+        "street": "33 UBI AVENUE 3",
+        "streetNumber": "#08-68",
+        "floor": "VERTEX TOWER A",
+        "postCode": "408868",
+        "city": "SINGAPORE",
+        "state": null,
+        "country": "SINGAPORE"
+      }
+    },
+    "website": "https://oceanuslines.com/",
+    "remarks": "",
+    "validFrom": "2026-12-01",
+    "validTo": null,
+    "changeLogs": [
+      {
+        "actionCode": "Added",
+        "linerCodeVersion": "V1",
+        "lastUpdateDate": "2026-12-08",
+        "updateRequestedBy": "OCEANUS CONTAINER LINES PTE LTD",
+        "reason": "initial request via application form",
+        "changedFields": [],
+        "linkedLinerCode": null,
+        "comments": null
+      }
+    ]
+  },
+  {
+    "isActive": true,
+    "codeStatus": "Active",
+    "linerCodeVersion": "V1",
     "linerSMDGCode": "OKL",
     "linerName": "SHANGHAI BISHENG LOGISTICS TECHNOLOGY CO., LTD",
     "carrierType": "NVOCC",
