@@ -9339,6 +9339,45 @@
     "isActive": true,
     "codeStatus": "Active",
     "linerCodeVersion": "V1",
+    "linerSMDGCode": "NOS",
+    "linerName": "NINGBO OCEAN SHIPPING CO.,LTD",
+    "carrierType": "VOCC",
+    "parentCompany": null,
+    "address": "Ningdong Road No. 269, Global Shipping Plaza, 38F, Ningbo, Zhejiang, China",
+    "addressLocation": {
+      "UnLocode": "NBG",
+      "UnCountryCode": "CN",
+      "address": {
+        "street": "Ningdong Road",
+        "streetNumber": "No. 269",
+        "floor": "Global Shipping Plaza, 38F",
+        "postCode": null,
+        "city": "Ningbo",
+        "state": "Zhejiang",
+        "country": "China"
+      }
+    },
+    "website": "https://www.nbosco.com",
+    "remarks": "",
+    "validFrom": "2026-12-02",
+    "validTo": null,
+    "changeLogs": [
+      {
+        "actionCode": "Added",
+        "linerCodeVersion": "V1",
+        "lastUpdateDate": "2026-12-08",
+        "updateRequestedBy": "NINGBO OCEAN SHIPPING CO.,LTD",
+        "reason": "initial request via application form",
+        "changedFields": [],
+        "linkedLinerCode": null,
+        "comments": null
+      }
+    ]
+  },
+  {
+    "isActive": true,
+    "codeStatus": "Active",
+    "linerCodeVersion": "V1",
     "linerSMDGCode": "NPD",
     "linerName": "Neptune Pacific Direct Line",
     "carrierType": "VOCC",
