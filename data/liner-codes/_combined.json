@@ -6,7 +6,7 @@
     "linerSMDGCode": "AAA",
     "linerName": "AWATAC  Singapore  Pte  Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "AWATAC Container  Line",
+    "parentCompany": "",
     "address": "105,CECIL STREET ,#16-01,( SUITE -1614 ),THE  OCTAGON ,SINGAPORE -069534",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -279,7 +279,7 @@
     "linerSMDGCode": "AEL",
     "linerName": "Africa Express Line",
     "carrierType": "VOCC",
-    "parentCompany": "AEL",
+    "parentCompany": "",
     "address": "30 Tower View, Kings Hill, West Malling, Kent, ME19 4UY, England",
     "addressLocation": {
       "UnLocode": null,
@@ -513,7 +513,7 @@
     "linerSMDGCode": "ALT",
     "linerName": "ALTUS ",
     "carrierType": "VOCC",
-    "parentCompany": "VIKISA",
+    "parentCompany": "",
     "address": "412, Sultan Business Centre, Oud Metha, Dubai - United Arab Emirates",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -835,7 +835,7 @@
     "linerSMDGCode": "ARK",
     "linerName": "Arkas Shipping",
     "carrierType": "VOCC",
-    "parentCompany": "ARK",
+    "parentCompany": "",
     "address": "ARKAS SHIPPING AND TRANSPORT SA, Address Esentepe Gazeteciler Mahallesi Matbuat Sokak n°5 Sisli, Zip Code , City Istanbul, State , Country Turkey",
     "addressLocation": {
       "UnLocode": "IST",
@@ -874,7 +874,7 @@
     "linerSMDGCode": "ARL",
     "linerName": "Arctic Container Line AS",
     "carrierType": "VOCC",
-    "parentCompany": "ARL",
+    "parentCompany": "",
     "address": "Fonnes 50, 5953 Fonnes",
     "addressLocation": {
       "UnLocode": "FNN",
@@ -1030,7 +1030,7 @@
     "linerSMDGCode": "AZS",
     "linerName": "AZON SHIPPING PTE LTE",
     "carrierType": "NVOCC",
-    "parentCompany": "AZS",
+    "parentCompany": "",
     "address": "71 Woodlands Industrial Park E9\u00A0#05-02 Wave9 S(757048) ",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -1186,7 +1186,7 @@
     "linerSMDGCode": "BAX",
     "linerName": "BAY LINES",
     "carrierType": "NVOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "",
     "addressLocation": {
       "UnLocode": "PLU",
@@ -1264,7 +1264,7 @@
     "linerSMDGCode": "BBM",
     "linerName": "Blue Bird Marine Services LLC",
     "carrierType": "NVOCC",
-    "parentCompany": "BBM",
+    "parentCompany": "",
     "address": "Al Nokhitha Building, Office No. 232, Al Hamriyah Port, Dubai",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -1420,7 +1420,7 @@
     "linerSMDGCode": "BFE",
     "linerName": "Baja Ferries SAPI DE C.V.",
     "carrierType": "VOCC",
-    "parentCompany": "n/a",
+    "parentCompany": "",
     "address": "IGNACIO ALLENDE 1025, COLONIA CENTRO, C.P. 23000  LA PAZ, BAJA CALIFORNIA SUR, MEXICO.",
     "addressLocation": {
       "UnLocode": "LAP",
@@ -2171,7 +2171,7 @@
     "linerSMDGCode": "BWS",
     "linerName": "Blue Wave Shipping & Logistic Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "BWS",
+    "parentCompany": "",
     "address": "33 UBI Avenue 3, #08-68, Vertex Tower A,Singapore\u00A0408868",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -2220,7 +2220,7 @@
     "linerSMDGCode": "CAE",
     "linerName": "Caerus Shipping FZCO",
     "carrierType": "VOCC",
-    "parentCompany": "CAE",
+    "parentCompany": "",
     "address": "Office 112, B1, Dubai CommerCity, Dubai, UAE",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -2415,7 +2415,7 @@
     "linerSMDGCode": "CCN",
     "linerName": "Compania Maritima Chilena",
     "carrierType": "VOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "14 Norte 976, Viña del Mar, Chile",
     "addressLocation": {
       "UnLocode": "KNA",
@@ -2815,7 +2815,7 @@
     "linerSMDGCode": "CMB",
     "linerName": "Company Maritim Belgique",
     "carrierType": "UNKNOWN",
-    "parentCompany": "CMB",
+    "parentCompany": "",
     "address": "De Gerlachekaai 20, BE 2000 Antwerpen, Belgium",
     "addressLocation": {
       "UnLocode": "ANR",
@@ -3059,7 +3059,7 @@
     "linerSMDGCode": "COE",
     "linerName": "Diamond Line GmbH",
     "carrierType": "VOCC",
-    "parentCompany": "COSCO SHIPPING Lines (Europe) GmbH",
+    "parentCompany": "COS",
     "address": "Logistics service, Am Sandtorkai 60 ·",
     "addressLocation": {
       "UnLocode": "HAM",
@@ -3108,7 +3108,7 @@
     "linerSMDGCode": "CON",
     "linerName": "Contcharters",
     "carrierType": "VOCC",
-    "parentCompany": "CON",
+    "parentCompany": "",
     "address": "Ajeltake Road, Ajeltake Island, Majure MH96960, Marshall Islands",
     "addressLocation": {
       "UnLocode": "MAJ",
@@ -3186,7 +3186,7 @@
     "linerSMDGCode": "COS",
     "linerName": "COSCO SHIPPING Lines Co. Ltd",
     "carrierType": "VOCC",
-    "parentCompany": "COS",
+    "parentCompany": "",
     "address": "5299 Binjiang Dadao, Pudong New District, Shanghai,     Postal Code: 200127, ",
     "addressLocation": {
       "UnLocode": "SGH",
@@ -3225,7 +3225,7 @@
     "linerSMDGCode": "CPJ",
     "linerName": "Chipolbrok",
     "carrierType": "VOCC",
-    "parentCompany": "Chipolbrok",
+    "parentCompany": "",
     "address": "No.55, Yan'an East Road, Shanghai",
     "addressLocation": {
       "UnLocode": "SGH",
@@ -3586,7 +3586,7 @@
     "linerSMDGCode": "CXL",
     "linerName": "Chenxin Comprehensive Shipping Co., Ltd.",
     "carrierType": "VOCC",
-    "parentCompany": "CXL",
+    "parentCompany": "",
     "address": "Room 12C, 21/F, Weida Commercial Building, 1A-1L Tung Choi Street, Kowloon, Hongkong",
     "addressLocation": {
       "UnLocode": "HKG",
@@ -3625,7 +3625,7 @@
     "linerSMDGCode": "DAH",
     "linerName": "DahNAY Lines PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "DAH",
+    "parentCompany": "",
     "address": "No 111, NORTH BRIDGE ROAD, #08 - 04 PENINSULA PLAZA, SINGAPORE - 179098",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -4191,7 +4191,7 @@
     "linerSMDGCode": "EKT",
     "linerName": "EkTrans Line",
     "carrierType": "NVOCC",
-    "parentCompany": "EkTrans LLC",
+    "parentCompany": "",
     "address": "44-11, Karla Marksa St., Novorossiysk, Krasnodar Krai, 353900, Russian Federation",
     "addressLocation": {
       "UnLocode": "NVS",
@@ -4308,7 +4308,7 @@
     "linerSMDGCode": "EMC",
     "linerName": "Evergreen Marine Corporation",
     "carrierType": "VOCC",
-    "parentCompany": "EMC",
+    "parentCompany": "",
     "address": "No 166, sec. 2, Mingsheng E. Road, 104, Taipei, Taiwan, R.O.C.",
     "addressLocation": {
       "UnLocode": "TPE",
@@ -4503,7 +4503,7 @@
     "linerSMDGCode": "ESL",
     "linerName": "Emirates Shipping Line",
     "carrierType": "UNKNOWN",
-    "parentCompany": "ESP",
+    "parentCompany": "",
     "address": "Emirates Shipping Line DMCEST, No.2401-2404, Liwa Heights Building, Jumeirah Lake Towers, P.O.Box 122115, Dubai, United Arab Emirates",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -4542,7 +4542,7 @@
     "linerSMDGCode": "ETL",
     "linerName": "Eastrans Lines (S) Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "ETL",
+    "parentCompany": "",
     "address": "100D Pasir Panjang Road #02-01 Singapore 118520",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -4893,7 +4893,7 @@
     "linerSMDGCode": "FLK",
     "linerName": "Folk Maritime",
     "carrierType": "VOCC",
-    "parentCompany": "Folk Maritime Services Company",
+    "parentCompany": "",
     "address": "Building No. 2217, Abdulwahid Bin Ahmad, Al Nakheel Dist. Riyadh 12385, Kingdom of Saudi Arabia",
     "addressLocation": {
       "UnLocode": "RUH",
@@ -5127,7 +5127,7 @@
     "linerSMDGCode": "G2O",
     "linerName": "G2 Ocean AS",
     "carrierType": "VOCC",
-    "parentCompany": "Grieg Star & Gearbulk",
+    "parentCompany": "",
     "address": "C. Sundtsgt 17,                                                                                                                         5004 Bergen, Norway",
     "addressLocation": {
       "UnLocode": "BGO",
@@ -5332,7 +5332,7 @@
     "linerSMDGCode": "GLO",
     "linerName": "GLO-SAIL MARINE LIMITED",
     "carrierType": "VOCC",
-    "parentCompany": "GLO",
+    "parentCompany": "",
     "address": "Room 1503, 15th Floor, Jiahui Commercial Building, 18 Zhahua Road, Hong Kong",
     "addressLocation": {
       "UnLocode": "HKG",
@@ -5410,7 +5410,7 @@
     "linerSMDGCode": "GNC",
     "linerName": "Grimaldi Lines",
     "carrierType": "VOCC",
-    "parentCompany": "GNC",
+    "parentCompany": "",
     "address": "via Marchese Campodisola, 13  - 80133 NAPOLI",
     "addressLocation": {
       "UnLocode": "NAP",
@@ -5498,7 +5498,7 @@
     "linerSMDGCode": "GSN",
     "linerName": "GS Lines",
     "carrierType": "VOCC",
-    "parentCompany": "Grupo Sousa",
+    "parentCompany": "",
     "address": "Rua Tomás Ribeiro, nº 412, 1º – Apartado 2121, 4450-901 Matosinhos, Portugal, ",
     "addressLocation": {
       "UnLocode": "MAT",
@@ -5537,7 +5537,7 @@
     "linerSMDGCode": "GTL",
     "linerName": "GT SHIPPING AGENCY L.L.C.SP",
     "carrierType": "VOCC",
-    "parentCompany": "Gulftainer",
+    "parentCompany": "",
     "address": "Gulftainer, Buhaira Corniche, SARH AL EMARAT, 43rd Floor, Sharjah, United Arab Emirates",
     "addressLocation": {
       "UnLocode": "SHJ",
@@ -5625,7 +5625,7 @@
     "linerSMDGCode": "GWF",
     "linerName": "Great White Fleet / Chiquita Bananas",
     "carrierType": "VOCC",
-    "parentCompany": "CBF",
+    "parentCompany": "",
     "address": "UNITED STATES, Great White Fleet Liner Services Ltd., 1855 Griffin Road, Suite C - 436, Dania Beach, FL",
     "addressLocation": {
       "UnLocode": "FLL",
@@ -5703,7 +5703,7 @@
     "linerSMDGCode": "HAO",
     "linerName": "Haio 56 Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "82, Lorong 23 Geylang, 06-01 Atrix, Singapore 388409",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -5957,7 +5957,7 @@
     "linerSMDGCode": "HLC",
     "linerName": "Hapag-Lloyd",
     "carrierType": "VOCC",
-    "parentCompany": "HLC",
+    "parentCompany": "",
     "address": "Ballindamm 25, D-20095 Hamburg, ",
     "addressLocation": {
       "UnLocode": "HAM",
@@ -6269,7 +6269,7 @@
     "linerSMDGCode": "HST",
     "linerName": "Hugo Stinnes Line (Rostock)",
     "carrierType": "UNKNOWN",
-    "parentCompany": "MOC",
+    "parentCompany": "",
     "address": "HUGO STINNES SCHIFFAHRT GmbH, Strandstraße 87, 18055 Rostock",
     "addressLocation": {
       "UnLocode": "RSK",
@@ -6308,7 +6308,7 @@
     "linerSMDGCode": "HTM",
     "linerName": "Evergreen Marine (UK) Ltd. (Hatsu Marine)",
     "carrierType": "UNKNOWN",
-    "parentCompany": "EMC",
+    "parentCompany": "",
     "address": "Evergreen House, 160 Euston road, London NW1 2DX, U.K.",
     "addressLocation": {
       "UnLocode": "LON",
@@ -6347,7 +6347,7 @@
     "linerSMDGCode": "HTN",
     "linerName": "Hastin Container Line Pte Ltd.",
     "carrierType": "NVOCC",
-    "parentCompany": "HTN",
+    "parentCompany": "",
     "address": "99 DUXTON ROAD, 089543, SINGAPORE",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -6386,7 +6386,7 @@
     "linerSMDGCode": "HXP",
     "linerName": "Horizon Xpress Shipping Limited",
     "carrierType": "NVOCC",
-    "parentCompany": "LAND UNION",
+    "parentCompany": "",
     "address": "Room D3, 11th Floor, Luk Hop Industrial Building, 8 Luk Hop Street, San Po Kong, Kowloon, Hong Kong China",
     "addressLocation": {
       "UnLocode": "HKG",
@@ -6425,7 +6425,7 @@
     "linerSMDGCode": "HXS",
     "linerName": "HUI XIN SHIPPING PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "HXS",
+    "parentCompany": "",
     "address": "22 Malacca Street #14-01A, RB Capital Building Singapore 048980",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -6503,7 +6503,7 @@
     "linerSMDGCode": "IBE",
     "linerName": "i-Be Shipping International Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "IBE",
+    "parentCompany": "",
     "address": "2S JALAN PAPAN SINGAPORE 619413",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -6581,7 +6581,7 @@
     "linerSMDGCode": "IML",
     "linerName": "Intermarine",
     "carrierType": "UNKNOWN",
-    "parentCompany": "ZEM",
+    "parentCompany": "",
     "address": "Ludwig-Erhard-Str. 22, 20459 Hamburg",
     "addressLocation": {
       "UnLocode": "HAM",
@@ -6698,7 +6698,7 @@
     "linerSMDGCode": "IPS",
     "linerName": "INSPIRE SHIPS AND PROJECTS (S) PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "IPS",
+    "parentCompany": "",
     "address": " 1 PAYA LBEAR LINK, #04-01 PAYA LEBAR QUARTERS, , SINGAPORE 408533",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -6864,7 +6864,7 @@
     "linerSMDGCode": "ISL",
     "linerName": "Islamic Republic of Iran Shipping Lines",
     "carrierType": "UNKNOWN",
-    "parentCompany": "ISL",
+    "parentCompany": "",
     "address": "ISLAMIC REPUBLIC OF IRAN SHIPPING LINES (IRISL), Address N°37, ASSEMAN TOWER, SHAHID SAYYAD SHIRAZEE SQ. PASDARAN, Zip Code 19395-1311, City TEHRAN, State , Country Iran, Islamic Republic of, ",
     "addressLocation": {
       "UnLocode": "THR",
@@ -6981,7 +6981,7 @@
     "linerSMDGCode": "IVT",
     "linerName": "InviCont OU",
     "carrierType": "VOCC",
-    "parentCompany": "IVT",
+    "parentCompany": "",
     "address": "Pärnu mnt 102-15, Tallinn, 11312, ",
     "addressLocation": {
       "UnLocode": "TLL",
@@ -7020,7 +7020,7 @@
     "linerSMDGCode": "JFH",
     "linerName": "J.F.Hillebrand Singapore Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "J.F. Hillebrand Group AG",
+    "parentCompany": "",
     "address": "Great World City 1  Kim Seng Promenade East Tower #11-01 to #11-06, Singapore 237994",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -7059,7 +7059,7 @@
     "linerSMDGCode": "JHS",
     "linerName": "JOIN HANDS SHIPPING LINE COMPANY LIMITED",
     "carrierType": "NVOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "WORK SHOP 60 3/F BLOCK A EAST SUN INDUSTRIAL CENTRE NO. 16 SHING YIP STREET KL,HONG KONG",
     "addressLocation": {
       "UnLocode": "HKG",
@@ -7176,7 +7176,7 @@
     "linerSMDGCode": "KLX",
     "linerName": "KARTEN INTERNATIONAL LOGISTICS PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "KARTEN",
+    "parentCompany": "",
     "address": "Room 1149, Guangfa Building, South Dongmen Road, Luohu District, Shenzhen (China)",
     "addressLocation": {
       "UnLocode": "SNZ",
@@ -7469,7 +7469,7 @@
     "linerSMDGCode": "LGD",
     "linerName": "Legend Container Line",
     "carrierType": "NVOCC",
-    "parentCompany": "LGD",
+    "parentCompany": "",
     "address": "531, Upper Cross Street, #03-71 Hong Lim Complex, Singapore 050531",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -7508,7 +7508,7 @@
     "linerSMDGCode": "LMX",
     "linerName": "Logistics Map Express",
     "carrierType": "NVOCC",
-    "parentCompany": "LMX",
+    "parentCompany": "",
     "address": "22 emtdad said zakaria st, sheraton< cairo, Egypt",
     "addressLocation": {
       "UnLocode": "CAI",
@@ -7703,7 +7703,7 @@
     "linerSMDGCode": "MAC",
     "linerName": "MACS Maritime Carrier Shipping GmbH & C",
     "carrierType": "UNKNOWN",
-    "parentCompany": "MOC",
+    "parentCompany": "",
     "address": "MACS MARITIME CARRIER SHIPPING GMBH & CO, Address GROSSE ELBSTRASSE 138, Zip Code D_22767, City HAMBURG, State , Country Germany, ",
     "addressLocation": {
       "UnLocode": "HAM",
@@ -7742,7 +7742,7 @@
     "linerSMDGCode": "MAR",
     "linerName": "Maruba Line",
     "carrierType": "VOCC",
-    "parentCompany": "MAR",
+    "parentCompany": "",
     "address": "MAIPU 535 1P [C1006ACE] CABA",
     "addressLocation": {
       "UnLocode": "BUE",
@@ -8386,7 +8386,7 @@
     "linerSMDGCode": "MLF",
     "linerName": "MARVEL LOGISTICS PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "MLPL",
+    "parentCompany": "",
     "address": "10 BUROH STREET. #08-19 WESTCONNECT BUILDING.SINGAPORE 627564",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -8591,7 +8591,7 @@
     "linerSMDGCode": "MOS",
     "linerName": "MARSA OCEAN SHIPPING LLC",
     "carrierType": "VOCC",
-    "parentCompany": "MOS",
+    "parentCompany": "",
     "address": "Office No. 1810,The Citadel Tower, Business Bay, Dubai, United Arab Emirates",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -8669,7 +8669,7 @@
     "linerSMDGCode": "MRT",
     "linerName": "Martrans Shipping LLC",
     "carrierType": "VOCC",
-    "parentCompany": "Martrans",
+    "parentCompany": "",
     "address": "PO Box 112362, Dubai, United Arab Emirates",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -8708,7 +8708,7 @@
     "linerSMDGCode": "MSC",
     "linerName": "Mediterranean Shipping Company",
     "carrierType": "UNKNOWN",
-    "parentCompany": "MSC",
+    "parentCompany": "",
     "address": "MSC Mediterranean Shipping Company S.A.Chemin Rieu 12-14,1208 Geneva Switzerland",
     "addressLocation": {
       "UnLocode": "GVA",
@@ -8747,7 +8747,7 @@
     "linerSMDGCode": "MSK",
     "linerName": "Maersk",
     "carrierType": "VOCC",
-    "parentCompany": "MSK",
+    "parentCompany": "",
     "address": "Esplanaden 50, 1098 København K, Denmark",
     "addressLocation": {
       "UnLocode": "CPH",
@@ -8903,7 +8903,7 @@
     "linerSMDGCode": "MXN",
     "linerName": "Maxicon Shipping Agencies Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "MXN",
+    "parentCompany": "",
     "address": "#14—01A, 200 Cantonment Road, South Point, Singapore 089763, ",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -9020,7 +9020,7 @@
     "linerSMDGCode": "NCL",
     "linerName": "North Sea Container Line",
     "carrierType": "VOCC",
-    "parentCompany": "NCL",
+    "parentCompany": "",
     "address": "Stoltenberggata 1, 5523 Haugesund, Norway",
     "addressLocation": {
       "UnLocode": "HAU",
@@ -9342,7 +9342,7 @@
     "linerSMDGCode": "NOS",
     "linerName": "NINGBO OCEAN SHIPPING CO.,LTD",
     "carrierType": "VOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "Ningdong Road No. 269, Global Shipping Plaza, 38F, Ningbo, Zhejiang, China",
     "addressLocation": {
       "UnLocode": "NBG",
@@ -9381,7 +9381,7 @@
     "linerSMDGCode": "NPD",
     "linerName": "Neptune Pacific Direct Line",
     "carrierType": "VOCC",
-    "parentCompany": "NPD",
+    "parentCompany": "",
     "address": "NEPTUNE PACIFIC DIRECT LINE\u00A0 PTE. LTD. 78 Shenton Way, #15-03 Singapore 079120",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -9498,7 +9498,7 @@
     "linerSMDGCode": "NZL",
     "linerName": "NEW ZEALAND SHIPPING",
     "carrierType": "VOCC",
-    "parentCompany": "NZL",
+    "parentCompany": "",
     "address": "Flat/rt 1105 lippo Centre Tower 1 89 Queensway Admiralty Hong Kong",
     "addressLocation": {
       "UnLocode": "HKG",
@@ -9576,7 +9576,7 @@
     "linerSMDGCode": "OAS",
     "linerName": "OCEAN AXIS SHIPPING SERVICES LLC",
     "carrierType": "NVOCC",
-    "parentCompany": "OAS",
+    "parentCompany": "",
     "address": "AL ATTAR GRAND BLDG, M18, KHALID BIN WALEED STREET, BUR DUBAI, P O BOX 121636, DUBAI",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -9615,7 +9615,7 @@
     "linerSMDGCode": "OBL",
     "linerName": "Oceanblu Shipping (S) PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "OBL",
+    "parentCompany": "",
     "address": "7B Keppel Road, PSA Tanjong Pagar Complex, #09-11 Tower Block Singapore 089055",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -9693,7 +9693,7 @@
     "linerSMDGCode": "OCL",
     "linerName": "OCEANUS CONTAINER LINES PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "33 UBI AVENUE 3 #08-68, VERTEX TOWER A, 408868 SINGAPORE, SINGAPORE",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -9810,7 +9810,7 @@
     "linerSMDGCode": "ONE",
     "linerName": "Ocean Network Express Pte. Ltd.",
     "carrierType": "VOCC",
-    "parentCompany": "ONE",
+    "parentCompany": "",
     "address": "7 Straits View, #16-01 Marina One East Tower, Singapore 018936",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -10522,7 +10522,7 @@
     "linerSMDGCode": "PLV",
     "linerName": "Penex Container Lines Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "Penex",
+    "parentCompany": "",
     "address": "237 Alexandra Road, #04-08 The Alexcier, Singapore 159929",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -10639,7 +10639,7 @@
     "linerSMDGCode": "PSF",
     "linerName": "PORTS SHIPPING FEEDER",
     "carrierType": "VOCC",
-    "parentCompany": "Ports Shipping LLC, UAE",
+    "parentCompany": "",
     "address": "Zaabeel Business Center, P O Box 47081, Dubai, UAE",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -10717,7 +10717,7 @@
     "linerSMDGCode": "PWL",
     "linerName": "Peter W. Lampke GmbH & Co. KG",
     "carrierType": "NVOCC",
-    "parentCompany": "PWL",
+    "parentCompany": "",
     "address": "Am Sandtorkai 60, 20457 Hamburg",
     "addressLocation": {
       "UnLocode": "HAM",
@@ -10795,7 +10795,7 @@
     "linerSMDGCode": "QYL",
     "linerName": "Qingyun Line",
     "carrierType": "VOCC",
-    "parentCompany": "STARWAY OCEAN PTE. LTD.",
+    "parentCompany": "",
     "address": "2 BATTERY ROAD, #27-01, MAYBANK TOWER, SINGAPORE 049907",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -10834,7 +10834,7 @@
     "linerSMDGCode": "RAL",
     "linerName": "Royal Arctic Line A/S",
     "carrierType": "VOCC",
-    "parentCompany": "RAL",
+    "parentCompany": "",
     "address": "Royal Arctic Line A/S, Aqqusinersuaq 52, Postboks 1580, 3900 Nuuk",
     "addressLocation": {
       "UnLocode": "GOH",
@@ -10912,7 +10912,7 @@
     "linerSMDGCode": "RHE",
     "linerName": "Rhenus Logistics",
     "carrierType": "NVOCC",
-    "parentCompany": "Rhenus Logistics",
+    "parentCompany": "",
     "address": "Headquarter: Rhenus SE & Co. KG, Rhenus-Platz 1, 59439 Holzwickede, Germany, Asia headquarter: 17 Changi Business Park Central 1, Honeywell Building #06-08, Singapore 486073",
     "addressLocation": {
       "UnLocode": "HZW",
@@ -10951,7 +10951,7 @@
     "linerSMDGCode": "RLS",
     "linerName": "Routes Logistics (S) Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "RLS",
+    "parentCompany": "",
     "address": "77,High Street,#08-06,High Street Plaza, Singapore 179433",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -11029,7 +11029,7 @@
     "linerSMDGCode": "RSL",
     "linerName": "RSL Shipping Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "MEGASTAR SHIPPING PTE LTD",
+    "parentCompany": "MGS",
     "address": "SIS Building, 4 Leng Kee Road #02-06/07, Singapore 159088",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -11068,7 +11068,7 @@
     "linerSMDGCode": "RTS",
     "linerName": "RTSB Line",
     "carrierType": "NVOCC",
-    "parentCompany": "RTSB",
+    "parentCompany": "",
     "address": "Industriestraße 24, 61381 Friedrichsdorf ",
     "addressLocation": {
       "UnLocode": "FRF",
@@ -11107,7 +11107,7 @@
     "linerSMDGCode": "RWL",
     "linerName": "Rways Container Line Sdn Bhd",
     "carrierType": "VOCC",
-    "parentCompany": "Rways Group",
+    "parentCompany": "",
     "address": "Suite # 707-709, 7th Floor Caesars Towers, Main Shahrah E Faisal Oppo. Ayesha Bawani College, Karachi – Pakistan",
     "addressLocation": {
       "UnLocode": "KHI",
@@ -11185,7 +11185,7 @@
     "linerSMDGCode": "SAL",
     "linerName": "SHAH AZIZ SHIPPING LINES L.L.C (Dubai)",
     "carrierType": "NVOCC",
-    "parentCompany": "SASL",
+    "parentCompany": "",
     "address": "Office #2308, 23rd Floor, Damac Smart Heights Building, Al Barsha Heights (TECOM)",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -11224,7 +11224,7 @@
     "linerSMDGCode": "SAM",
     "linerName": "Samskip",
     "carrierType": "VOCC",
-    "parentCompany": "SAM",
+    "parentCompany": "",
     "address": "Head office, Samskip Multimodal B.V, Waalhaven Oostzijde 81, 3087 BM Rotterdam - The Netherland",
     "addressLocation": {
       "UnLocode": "RTM",
@@ -11263,7 +11263,7 @@
     "linerSMDGCode": "SAS",
     "linerName": "Shahaziz Shipping (SASL) Private Limited",
     "carrierType": "NVOCC",
-    "parentCompany": "SAS",
+    "parentCompany": "",
     "address": "120 Robinson Road, #15-01, Singapore (068913)",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -11497,7 +11497,7 @@
     "linerSMDGCode": "SFN",
     "linerName": "SAFEEN FEEDER COMPANY - SOLE PROPRIETORSHIP L.L.C",
     "carrierType": "VOCC",
-    "parentCompany": "SFN",
+    "parentCompany": "",
     "address": "Abu Dhabi Island, The Port, Mina Zayed Building, Abu Dhabi Ports, UAE",
     "addressLocation": {
       "UnLocode": "AUH",
@@ -11536,7 +11536,7 @@
     "linerSMDGCode": "SFS",
     "linerName": "SWIFT FLOW SHIPPING SERVICES LLC",
     "carrierType": "NVOCC",
-    "parentCompany": "SFS",
+    "parentCompany": "",
     "address": "1805, Churchill Office Towers, Al Abraj Streetm Business Bay, Dubai, UAE",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -11575,7 +11575,7 @@
     "linerSMDGCode": "SFT",
     "linerName": "STRAITFORT SHIPPING LINE L.L.C",
     "carrierType": "NVOCC",
-    "parentCompany": "STRAITFORT SHIPPING LINE L.L.C",
+    "parentCompany": "",
     "address": "Building Name/No : P1 / BLOCK R - 01R-SH,\nPlot no: 176-0\nLand area: Saih Shuaib2, Dubai, UAE.\nDubai Industrial City, United Arab Emirates.",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -11712,7 +11712,7 @@
     "linerSMDGCode": "SHA",
     "linerName": "SHARVAA SHIPPING LINES PTE LTD",
     "carrierType": "NVOCC",
-    "parentCompany": "SHARVAA SHIPPING",
+    "parentCompany": "",
     "address": "10 ANSON ROAD , # 26-17 INTERNATIONAL PLAZA , SINGAPORE - 079903",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -11829,7 +11829,7 @@
     "linerSMDGCode": "SIL",
     "linerName": "Silmar-Shipping",
     "carrierType": "VOCC",
-    "parentCompany": "SIL",
+    "parentCompany": "",
     "address": "SILMAR SHIPPING FZCO,Dubai CommerCity,Business Cluster - Building BCB1 141,P.O.BOX 124365, Dubai,United Arab Emirates",
     "addressLocation": {
       "UnLocode": "DXB",
@@ -11956,7 +11956,7 @@
     "linerSMDGCode": "SJJ",
     "linerName": "Shanghai Jinjiang Shipping",
     "carrierType": "VOCC",
-    "parentCompany": "SJJ",
+    "parentCompany": "",
     "address": "Floor 15, Golden Bell Plaza, No.98. Huai Hai Road(Middle), Shanghai 200021, China",
     "addressLocation": {
       "UnLocode": "SGH",
@@ -12249,7 +12249,7 @@
     "linerSMDGCode": "SLG",
     "linerName": "Sea Legend Line Limited",
     "carrierType": "VOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "Centre street 18, UNIT 3A-8, 12/F, Hong Kong",
     "addressLocation": {
       "UnLocode": "HKG",
@@ -12366,7 +12366,7 @@
     "linerSMDGCode": "SMC",
     "linerName": "SHANDONG MARINE CORPORATION",
     "carrierType": "VOCC",
-    "parentCompany": "SMC",
+    "parentCompany": "",
     "address": "17th Floor, Building A, No. 6 Gangqing Road, Shibei District, Qingdao City, Shandong Province",
     "addressLocation": {
       "UnLocode": "TAO",
@@ -12678,7 +12678,7 @@
     "linerSMDGCode": "SSL",
     "linerName": "Samudera Shipping Line",
     "carrierType": "UNKNOWN",
-    "parentCompany": "SSL",
+    "parentCompany": "",
     "address": "6 Raffles Quay #25-01 Singapore, 048580 Singapore",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -12805,7 +12805,7 @@
     "linerSMDGCode": "STP",
     "linerName": "S&T PACIFIC PTE. LTD.",
     "carrierType": "NVOCC",
-    "parentCompany": "STP",
+    "parentCompany": "",
     "address": "16 Raffles Quay 19-03 (Hong Leong Building), Singapore 048581",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -12922,7 +12922,7 @@
     "linerSMDGCode": "SWI",
     "linerName": "Swire Shipping",
     "carrierType": "UNKNOWN",
-    "parentCompany": "SWI",
+    "parentCompany": "",
     "address": "The China Navigation Co, Pte. Ltd., 300 Beach Road, #27-01, The Concourse, Singapore 199555",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -13117,7 +13117,7 @@
     "linerSMDGCode": "TAS",
     "linerName": "Trans Asian Shipping Services PTE LTD.",
     "carrierType": "NVOCC",
-    "parentCompany": "TAS",
+    "parentCompany": "",
     "address": "HQ: Trans Asian Shipping Services Private Ltd, Trans Asia Corporate Park  XIV/396-C  SEAPORT AIRPORT ROAD, Chittethukara,  Cochin - 682037 , Branch Office: Trans Asian Shipping Services PTE LTD, 60 Albert Street  08-10 OG, Albert Complex  Singapore 189969",
     "addressLocation": {
       "UnLocode": "COC",
@@ -13156,7 +13156,7 @@
     "linerSMDGCode": "TFP",
     "linerName": "Transporte Fluvial Paraguayo SACI",
     "carrierType": "VOCC",
-    "parentCompany": "TFP",
+    "parentCompany": "",
     "address": "Avda. Mcal. López. Edificio Toyotoshi – Nivel 5. Asuncion, Paraguay",
     "addressLocation": {
       "UnLocode": "ASU",
@@ -13195,7 +13195,7 @@
     "linerSMDGCode": "TI2",
     "linerName": "Ti2 Container lines pte ltd",
     "carrierType": "NVOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "2 International Business Park, #11-06\nThe Strategy Tower 1, Singapore 609930",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -13234,7 +13234,7 @@
     "linerSMDGCode": "TIZ",
     "linerName": "Ti2 logistics pte ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "TIZ",
+    "parentCompany": "",
     "address": "2 International Business Park, #11-06, The Strategy Tower 1, Singapore 609930",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -13361,7 +13361,7 @@
     "linerSMDGCode": "TMR",
     "linerName": "Transmar International Shipping Company (Transmar)",
     "carrierType": "VOCC",
-    "parentCompany": null,
+    "parentCompany": "",
     "address": "Building No 10A06-5 / 3rd floor, 11385 Cairo, Egypt",
     "addressLocation": {
       "UnLocode": "CAI",
@@ -13917,7 +13917,7 @@
     "linerSMDGCode": "UFE",
     "linerName": "Unifeeder Aarhus",
     "carrierType": "VOCC",
-    "parentCompany": "UFE",
+    "parentCompany": "",
     "address": "C/o Unifeeder A/S, Tangen 6, DK-8200 Aarhus N, ",
     "addressLocation": {
       "UnLocode": "AAR",
@@ -14229,7 +14229,7 @@
     "linerSMDGCode": "WEC",
     "linerName": "WEC",
     "carrierType": "VOCC",
-    "parentCompany": "WEC",
+    "parentCompany": "",
     "address": "W.E.C. Lines B.V., Albert Plesmanweg 59, 3088 GB Rotterdam, P.O. Box 59230, 3008 PE Rotterdam, The Netherlands",
     "addressLocation": {
       "UnLocode": "RTM",
@@ -14307,7 +14307,7 @@
     "linerSMDGCode": "WFL",
     "linerName": "Winfast Lines SDN. BHD",
     "carrierType": "NVOCC",
-    "parentCompany": "WFL",
+    "parentCompany": "",
     "address": "52 &52A, LORONG SENTOSA 4A, TAMAN BAYU TINGGI, 41200 KLANG, SELANGOR",
     "addressLocation": {
       "UnLocode": "KLA",
@@ -14385,7 +14385,7 @@
     "linerSMDGCode": "WHL",
     "linerName": "Wan Hai Lines",
     "carrierType": "UNKNOWN",
-    "parentCompany": "WHL",
+    "parentCompany": "",
     "address": "10TH FLOOR, 136, SUNG CHIANG ROAD, TAIPEI, TAIWAN ",
     "addressLocation": {
       "UnLocode": "TPE",
@@ -14512,7 +14512,7 @@
     "linerSMDGCode": "WRN",
     "linerName": "Warisan Shipping Line",
     "carrierType": "VOCC",
-    "parentCompany": "WRN",
+    "parentCompany": "",
     "address": "Unit 1 & 2, 1st & 2nd Floor, Block A, Jerudong Centre, Jerudong, BG3122, Brunei Darussalam",
     "addressLocation": {
       "UnLocode": "MUA",
@@ -14551,7 +14551,7 @@
     "linerSMDGCode": "WSL",
     "linerName": "Wallenius Sol",
     "carrierType": "VOCC",
-    "parentCompany": "Wallenius Sol",
+    "parentCompany": "",
     "address": "Klippan 1D, SE-414 51 Göteborg, Sweden",
     "addressLocation": {
       "UnLocode": "GOT",
@@ -14590,7 +14590,7 @@
     "linerSMDGCode": "WSS",
     "linerName": "WINSPEC Shipping Pte Ltd",
     "carrierType": "NVOCC",
-    "parentCompany": "WINSPEC Shipping",
+    "parentCompany": "",
     "address": "10 TUAS AVENUE 6 SINGAPORE 639298",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -14873,7 +14873,7 @@
     "linerSMDGCode": "ZGL",
     "linerName": "ZHONG GU SHIPPING (SIN) PTE LTD",
     "carrierType": "VOCC",
-    "parentCompany": "SHANGHAI ZHONGGU LOGISTICS CO., LTD.",
+    "parentCompany": "",
     "address": "111 North Bridge Road #21-01, Singapore",
     "addressLocation": {
       "UnLocode": "SIN",
@@ -14912,7 +14912,7 @@
     "linerSMDGCode": "ZIM",
     "linerName": "ZIM Integrated Shipping Services Ltd.",
     "carrierType": "VOCC",
-    "parentCompany": "ZIM",
+    "parentCompany": "",
     "address": "ZIM Integrated Shipping Services Ltd., 9 Andrei Sakharov St. - Floor 3, Haifa 31016 Israel Israel P.O.B. 1723 Haifa Israel",
     "addressLocation": {
       "UnLocode": "HFA",

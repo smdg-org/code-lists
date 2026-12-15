@@ -5,7 +5,7 @@
   "linerSMDGCode": "SSL",
   "linerName": "Samudera Shipping Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "SSL",
+  "parentCompany": "",
   "address": "6 Raffles Quay #25-01 Singapore, 048580 Singapore",
   "addressLocation": {
     "UnLocode": "SIN",

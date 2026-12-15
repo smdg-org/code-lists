@@ -5,7 +5,7 @@
   "linerSMDGCode": "PWL",
   "linerName": "Peter W. Lampke GmbH & Co. KG",
   "carrierType": "NVOCC",
-  "parentCompany": "PWL",
+  "parentCompany": "",
   "address": "Am Sandtorkai 60, 20457 Hamburg",
   "addressLocation": {
     "UnLocode": "HAM",

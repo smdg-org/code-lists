@@ -5,7 +5,7 @@
   "linerSMDGCode": "MAC",
   "linerName": "MACS Maritime Carrier Shipping GmbH & C",
   "carrierType": "UNKNOWN",
-  "parentCompany": "MOC",
+  "parentCompany": "",
   "address": "MACS MARITIME CARRIER SHIPPING GMBH & CO, Address GROSSE ELBSTRASSE 138, Zip Code D_22767, City HAMBURG, State , Country Germany, ",
   "addressLocation": {
     "UnLocode": "HAM",

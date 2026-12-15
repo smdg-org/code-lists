@@ -5,7 +5,7 @@
   "linerSMDGCode": "EMC",
   "linerName": "Evergreen Marine Corporation",
   "carrierType": "VOCC",
-  "parentCompany": "EMC",
+  "parentCompany": "",
   "address": "No 166, sec. 2, Mingsheng E. Road, 104, Taipei, Taiwan, R.O.C.",
   "addressLocation": {
     "UnLocode": "TPE",

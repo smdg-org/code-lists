@@ -5,7 +5,7 @@
   "linerSMDGCode": "PLV",
   "linerName": "Penex Container Lines Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "Penex",
+  "parentCompany": "",
   "address": "237 Alexandra Road, #04-08 The Alexcier, Singapore 159929",
   "addressLocation": {
     "UnLocode": "SIN",

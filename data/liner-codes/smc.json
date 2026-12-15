@@ -5,7 +5,7 @@
   "linerSMDGCode": "SMC",
   "linerName": "SHANDONG MARINE CORPORATION",
   "carrierType": "VOCC",
-  "parentCompany": "SMC",
+  "parentCompany": "",
   "address": "17th Floor, Building A, No. 6 Gangqing Road, Shibei District, Qingdao City, Shandong Province",
   "addressLocation": {
     "UnLocode": "TAO",

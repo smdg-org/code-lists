@@ -5,7 +5,7 @@
   "linerSMDGCode": "PSF",
   "linerName": "PORTS SHIPPING FEEDER",
   "carrierType": "VOCC",
-  "parentCompany": "Ports Shipping LLC, UAE",
+  "parentCompany": "",
   "address": "Zaabeel Business Center, P O Box 47081, Dubai, UAE",
   "addressLocation": {
     "UnLocode": "DXB",

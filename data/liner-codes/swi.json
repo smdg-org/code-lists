@@ -5,7 +5,7 @@
   "linerSMDGCode": "SWI",
   "linerName": "Swire Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "SWI",
+  "parentCompany": "",
   "address": "The China Navigation Co, Pte. Ltd., 300 Beach Road, #27-01, The Concourse, Singapore 199555",
   "addressLocation": {
     "UnLocode": "SIN",

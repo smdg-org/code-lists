@@ -5,7 +5,7 @@
   "linerSMDGCode": "ARK",
   "linerName": "Arkas Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "ARK",
+  "parentCompany": "",
   "address": "ARKAS SHIPPING AND TRANSPORT SA, Address Esentepe Gazeteciler Mahallesi Matbuat Sokak n°5 Sisli, Zip Code , City Istanbul, State , Country Turkey",
   "addressLocation": {
     "UnLocode": "IST",

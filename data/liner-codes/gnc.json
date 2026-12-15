@@ -5,7 +5,7 @@
   "linerSMDGCode": "GNC",
   "linerName": "Grimaldi Lines",
   "carrierType": "VOCC",
-  "parentCompany": "GNC",
+  "parentCompany": "",
   "address": "via Marchese Campodisola, 13  - 80133 NAPOLI",
   "addressLocation": {
     "UnLocode": "NAP",

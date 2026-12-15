@@ -5,7 +5,7 @@
   "linerSMDGCode": "MRT",
   "linerName": "Martrans Shipping LLC",
   "carrierType": "VOCC",
-  "parentCompany": "Martrans",
+  "parentCompany": "",
   "address": "PO Box 112362, Dubai, United Arab Emirates",
   "addressLocation": {
     "UnLocode": "DXB",

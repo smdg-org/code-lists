@@ -5,7 +5,7 @@
   "linerSMDGCode": "MXN",
   "linerName": "Maxicon Shipping Agencies Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "MXN",
+  "parentCompany": "",
   "address": "#14—01A, 200 Cantonment Road, South Point, Singapore 089763, ",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "GWF",
   "linerName": "Great White Fleet / Chiquita Bananas",
   "carrierType": "VOCC",
-  "parentCompany": "CBF",
+  "parentCompany": "",
   "address": "UNITED STATES, Great White Fleet Liner Services Ltd., 1855 Griffin Road, Suite C - 436, Dania Beach, FL",
   "addressLocation": {
     "UnLocode": "FLL",

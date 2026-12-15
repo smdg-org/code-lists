@@ -5,7 +5,7 @@
   "linerSMDGCode": "LMX",
   "linerName": "Logistics Map Express",
   "carrierType": "NVOCC",
-  "parentCompany": "LMX",
+  "parentCompany": "",
   "address": "22 emtdad said zakaria st, sheraton< cairo, Egypt",
   "addressLocation": {
     "UnLocode": "CAI",

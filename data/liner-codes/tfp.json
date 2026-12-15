@@ -5,7 +5,7 @@
   "linerSMDGCode": "TFP",
   "linerName": "Transporte Fluvial Paraguayo SACI",
   "carrierType": "VOCC",
-  "parentCompany": "TFP",
+  "parentCompany": "",
   "address": "Avda. Mcal. López. Edificio Toyotoshi – Nivel 5. Asuncion, Paraguay",
   "addressLocation": {
     "UnLocode": "ASU",

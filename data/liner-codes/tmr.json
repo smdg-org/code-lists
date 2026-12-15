@@ -5,7 +5,7 @@
   "linerSMDGCode": "TMR",
   "linerName": "Transmar International Shipping Company (Transmar)",
   "carrierType": "VOCC",
-  "parentCompany": null,
+  "parentCompany": "",
   "address": "Building No 10A06-5 / 3rd floor, 11385 Cairo, Egypt",
   "addressLocation": {
     "UnLocode": "CAI",

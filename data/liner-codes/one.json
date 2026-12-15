@@ -5,7 +5,7 @@
   "linerSMDGCode": "ONE",
   "linerName": "Ocean Network Express Pte. Ltd.",
   "carrierType": "VOCC",
-  "parentCompany": "ONE",
+  "parentCompany": "",
   "address": "7 Straits View, #16-01 Marina One East Tower, Singapore 018936",
   "addressLocation": {
     "UnLocode": "SIN",

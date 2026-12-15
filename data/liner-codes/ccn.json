@@ -5,7 +5,7 @@
   "linerSMDGCode": "CCN",
   "linerName": "Compania Maritima Chilena",
   "carrierType": "VOCC",
-  "parentCompany": null,
+  "parentCompany": "",
   "address": "14 Norte 976, Viña del Mar, Chile",
   "addressLocation": {
     "UnLocode": "KNA",

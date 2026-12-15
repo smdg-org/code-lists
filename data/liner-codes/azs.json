@@ -5,7 +5,7 @@
   "linerSMDGCode": "AZS",
   "linerName": "AZON SHIPPING PTE LTE",
   "carrierType": "NVOCC",
-  "parentCompany": "AZS",
+  "parentCompany": "",
   "address": "71 Woodlands Industrial Park E9 #05-02 Wave9 S(757048) ",
   "addressLocation": {
     "UnLocode": "SIN",

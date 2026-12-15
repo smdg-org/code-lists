@@ -5,7 +5,7 @@
   "linerSMDGCode": "CAE",
   "linerName": "Caerus Shipping FZCO",
   "carrierType": "VOCC",
-  "parentCompany": "CAE",
+  "parentCompany": "",
   "address": "Office 112, B1, Dubai CommerCity, Dubai, UAE",
   "addressLocation": {
     "UnLocode": "DXB",

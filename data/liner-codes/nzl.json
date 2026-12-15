@@ -5,7 +5,7 @@
   "linerSMDGCode": "NZL",
   "linerName": "NEW ZEALAND SHIPPING",
   "carrierType": "VOCC",
-  "parentCompany": "NZL",
+  "parentCompany": "",
   "address": "Flat/rt 1105 lippo Centre Tower 1 89 Queensway Admiralty Hong Kong",
   "addressLocation": {
     "UnLocode": "HKG",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "SAM",
   "linerName": "Samskip",
   "carrierType": "VOCC",
-  "parentCompany": "SAM",
+  "parentCompany": "",
   "address": "Head office, Samskip Multimodal B.V, Waalhaven Oostzijde 81, 3087 BM Rotterdam - The Netherland",
   "addressLocation": {
     "UnLocode": "RTM",

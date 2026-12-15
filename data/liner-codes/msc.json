@@ -5,7 +5,7 @@
   "linerSMDGCode": "MSC",
   "linerName": "Mediterranean Shipping Company",
   "carrierType": "UNKNOWN",
-  "parentCompany": "MSC",
+  "parentCompany": "",
   "address": "MSC Mediterranean Shipping Company S.A.Chemin Rieu 12-14,1208 Geneva Switzerland",
   "addressLocation": {
     "UnLocode": "GVA",

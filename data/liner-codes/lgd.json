@@ -5,7 +5,7 @@
   "linerSMDGCode": "LGD",
   "linerName": "Legend Container Line",
   "carrierType": "NVOCC",
-  "parentCompany": "LGD",
+  "parentCompany": "",
   "address": "531, Upper Cross Street, #03-71 Hong Lim Complex, Singapore 050531",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "GSN",
   "linerName": "GS Lines",
   "carrierType": "VOCC",
-  "parentCompany": "Grupo Sousa",
+  "parentCompany": "",
   "address": "Rua Tomás Ribeiro, nº 412, 1º – Apartado 2121, 4450-901 Matosinhos, Portugal, ",
   "addressLocation": {
     "UnLocode": "MAT",

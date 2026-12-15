@@ -5,7 +5,7 @@
   "linerSMDGCode": "RHE",
   "linerName": "Rhenus Logistics",
   "carrierType": "NVOCC",
-  "parentCompany": "Rhenus Logistics",
+  "parentCompany": "",
   "address": "Headquarter: Rhenus SE & Co. KG, Rhenus-Platz 1, 59439 Holzwickede, Germany, Asia headquarter: 17 Changi Business Park Central 1, Honeywell Building #06-08, Singapore 486073",
   "addressLocation": {
     "UnLocode": "HZW",

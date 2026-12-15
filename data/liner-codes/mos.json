@@ -5,7 +5,7 @@
   "linerSMDGCode": "MOS",
   "linerName": "MARSA OCEAN SHIPPING LLC",
   "carrierType": "VOCC",
-  "parentCompany": "MOS",
+  "parentCompany": "",
   "address": "Office No. 1810,The Citadel Tower, Business Bay, Dubai, United Arab Emirates",
   "addressLocation": {
     "UnLocode": "DXB",

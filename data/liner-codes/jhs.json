@@ -5,7 +5,7 @@
   "linerSMDGCode": "JHS",
   "linerName": "JOIN HANDS SHIPPING LINE COMPANY LIMITED",
   "carrierType": "NVOCC",
-  "parentCompany": null,
+  "parentCompany": "",
   "address": "WORK SHOP 60 3/F BLOCK A EAST SUN INDUSTRIAL CENTRE NO. 16 SHING YIP STREET KL,HONG KONG",
   "addressLocation": {
     "UnLocode": "HKG",

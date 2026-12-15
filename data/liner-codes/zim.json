@@ -5,7 +5,7 @@
   "linerSMDGCode": "ZIM",
   "linerName": "ZIM Integrated Shipping Services Ltd.",
   "carrierType": "VOCC",
-  "parentCompany": "ZIM",
+  "parentCompany": "",
   "address": "ZIM Integrated Shipping Services Ltd., 9 Andrei Sakharov St. - Floor 3, Haifa 31016 Israel Israel P.O.B. 1723 Haifa Israel",
   "addressLocation": {
     "UnLocode": "HFA",

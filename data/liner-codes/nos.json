@@ -5,7 +5,7 @@
   "linerSMDGCode": "NOS",
   "linerName": "NINGBO OCEAN SHIPPING CO.,LTD",
   "carrierType": "VOCC",
-  "parentCompany": null,
+  "parentCompany": "",
   "address": "Ningdong Road No. 269, Global Shipping Plaza, 38F, Ningbo, Zhejiang, China",
   "addressLocation": {
     "UnLocode": "NBG",
