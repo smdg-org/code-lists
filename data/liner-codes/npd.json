@@ -5,7 +5,7 @@
   "linerSMDGCode": "NPD",
   "linerName": "Neptune Pacific Direct Line",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "NEPTUNE PACIFIC DIRECT LINE  PTE. LTD. 78 Shenton Way, #15-03 Singapore 079120",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "SFN",
   "linerName": "SAFEEN FEEDER COMPANY - SOLE PROPRIETORSHIP L.L.C",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Abu Dhabi Island, The Port, Mina Zayed Building, Abu Dhabi Ports, UAE",
   "addressLocation": {
     "UnLocode": "AUH",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "BSC",
   "linerName": "Bangladesh Shipping Corporation",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BSC Bhaban, CHITTAGONG, Chittagong 4100, BD, ",
   "addressLocation": {
     "UnLocode": "CGP",

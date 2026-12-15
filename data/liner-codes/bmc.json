@@ -5,7 +5,7 @@
   "linerSMDGCode": "BMC",
   "linerName": "BMC Line Shipping Egypt",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BMC LINE SHIPPING SERVICES, Floor : 23rd, Suite : 2306,Churchill Executive Tower - Dubai - United Arab Emirates",
   "addressLocation": {
     "UnLocode": "DXB",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "AAS",
   "linerName": "ANDAMAN ASIA SHIPPING LINE LIMITED",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "R00M 70, 7/F WOON LEE COMMERCIAL  BUILDING 7-9 AUSTIN AVE TST KOWLOON HONG KONG              ",
   "addressLocation": {
     "UnLocode": "HKG",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "DUE",
   "linerName": "DONGBO Logistics Co.Ltd.,",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "136 Mapo-daero, Mapo-gu Seoul, 121803 Korea Rep Of; ",
   "addressLocation": {
     "UnLocode": "SEL",

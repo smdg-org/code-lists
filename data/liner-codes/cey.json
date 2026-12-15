@@ -5,7 +5,7 @@
   "linerSMDGCode": "CEY",
   "linerName": "Ceylon Shipping Corporation",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Ceylon Shipping Corporation Ltd , NO 27, MICH Building , P.O.Box 1718 Fax + 94 11 2449486, Sir Razik Fareed Mawatha (Bristol Street) E-mail: cscl@cscl.lk, Colombo 01 URL: www.cscl.lk, Sri Lanka.",
   "addressLocation": {
     "UnLocode": "CMB",

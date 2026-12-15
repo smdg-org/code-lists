@@ -5,7 +5,7 @@
   "linerSMDGCode": "HYS",
   "linerName": "Hae Yang Shipping Co.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "429-6 Myeongi 1-ro,Daesan-sup, Seosun-si, Chungcheongnem-do , ",
   "addressLocation": {
     "UnLocode": "SSA",

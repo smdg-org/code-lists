@@ -5,7 +5,7 @@
   "linerSMDGCode": "LOG",
   "linerName": "Log-In Logistica Intermodal S.A.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Av. General Justo,375 - 6º andar - Centro, Rio de Janeiro, RJ, Brasil zipcode: 20021-130",
   "addressLocation": {
     "UnLocode": "RIO",

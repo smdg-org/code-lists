@@ -5,7 +5,7 @@
   "linerSMDGCode": "NOR",
   "linerName": "Norasia Container Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Ballindamm 25, D-20095 Hamburg, ",
   "addressLocation": {
     "UnLocode": "HAM",

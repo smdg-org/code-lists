@@ -5,7 +5,7 @@
   "linerSMDGCode": "HTM",
   "linerName": "Evergreen Marine (UK) Ltd. (Hatsu Marine)",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Evergreen House, 160 Euston road, London NW1 2DX, U.K.",
   "addressLocation": {
     "UnLocode": "LON",

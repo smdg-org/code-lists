@@ -5,7 +5,7 @@
   "linerSMDGCode": "CCL",
   "linerName": "Cordelia Container Shipping Line Limited",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "#103, 1st Floor, Building 04, Al Asayel Street, Bay Square, Business Bay, Dubai – UAE",
   "addressLocation": {
     "UnLocode": "DXB",

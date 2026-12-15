@@ -5,7 +5,7 @@
   "linerSMDGCode": "SGB",
   "linerName": "Seatrade Group B.V.",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Graaf Engelbertlaan 75, 4837 DS Breda, Netherlands",
   "addressLocation": {
     "UnLocode": "BRD",

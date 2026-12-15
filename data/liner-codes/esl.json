@@ -5,7 +5,7 @@
   "linerSMDGCode": "ESL",
   "linerName": "Emirates Shipping Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Emirates Shipping Line DMCEST, No.2401-2404, Liwa Heights Building, Jumeirah Lake Towers, P.O.Box 122115, Dubai, United Arab Emirates",
   "addressLocation": {
     "UnLocode": "DXB",

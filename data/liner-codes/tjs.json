@@ -5,7 +5,7 @@
   "linerSMDGCode": "TJS",
   "linerName": "Tong Joo Shipping Pte Ltd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "100 Beach Rd, Singapore 189702",
   "addressLocation": {
     "UnLocode": "SIN",

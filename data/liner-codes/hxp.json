@@ -5,7 +5,7 @@
   "linerSMDGCode": "HXP",
   "linerName": "Horizon Xpress Shipping Limited",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Room D3, 11th Floor, Luk Hop Industrial Building, 8 Luk Hop Street, San Po Kong, Kowloon, Hong Kong China",
   "addressLocation": {
     "UnLocode": "HKG",

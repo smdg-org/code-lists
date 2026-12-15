@@ -5,7 +5,7 @@
   "linerSMDGCode": "MRC",
   "linerName": "Mercosul",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "R. Guaiaó, 66 - 21º Andar - Aparecida, Santos - SP, Brasil zipcode: 11030-000",
   "addressLocation": {
     "UnLocode": "SSZ",

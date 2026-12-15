@@ -5,7 +5,7 @@
   "linerSMDGCode": "MGU",
   "linerName": "Marguisa Shipping Lines, S.L.U",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "",
   "addressLocation": {
     "UnLocode": "MAD",

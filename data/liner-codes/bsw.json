@@ -5,7 +5,7 @@
   "linerSMDGCode": "BSW",
   "linerName": "Batamindo Shipping & Warehousing",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BATAMINDO SHIPPING & WAREHOUSING PTE LTD, (Co. Reg. No. 199002977M), Singapore, Office:, 28 Genting Lane, Platinum 28, #07-08, Singapore 349585, ",
   "addressLocation": {
     "UnLocode": "SIN",

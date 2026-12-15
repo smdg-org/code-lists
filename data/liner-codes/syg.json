@@ -5,7 +5,7 @@
   "linerSMDGCode": "SYG",
   "linerName": "Shin Yang Shipping Malaysia",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Sub Lot 153 (Parent Lot 70), Jalan Kuala Baram, Kuala Baram, 98100 Miri, Sarawak, Malaysia, 98000 Miri, Sarawak, Malaysia",
   "addressLocation": {
     "UnLocode": "MYY",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "XPF",
   "linerName": "X-Press Feeders",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "11 Duxton Hill, Singapore 089595",
   "addressLocation": {
     "UnLocode": "SIN",

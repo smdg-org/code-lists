@@ -5,7 +5,7 @@
   "linerSMDGCode": "ARP",
   "linerName": "ARPEZ",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Martin Lezica 3083,  2º Floor, B1642GJA - San Isidro, Buenos Aires - Argentina",
   "addressLocation": {
     "UnLocode": "SIS",

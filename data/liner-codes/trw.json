@@ -5,7 +5,7 @@
   "linerSMDGCode": "TRW",
   "linerName": "Transworld Feeders FZCO, Dubai",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "P.O. Box 261844, Plot No. S 20119, Jebel Ali Free Zone (South), Dubai, U.A.E.",
   "addressLocation": {
     "UnLocode": "DXB",

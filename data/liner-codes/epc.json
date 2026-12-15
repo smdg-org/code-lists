@@ -5,7 +5,7 @@
   "linerSMDGCode": "EPC",
   "linerName": "EP Carriers",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "EPS SINGAPORE, HEADQUARTERS, 1 Temasek Avenue, #38 – 01 Millenia Tower, Singapore 039192",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "EKT",
   "linerName": "EkTrans Line",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "44-11, Karla Marksa St., Novorossiysk, Krasnodar Krai, 353900, Russian Federation",
   "addressLocation": {
     "UnLocode": "NVS",

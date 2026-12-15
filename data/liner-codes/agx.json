@@ -5,7 +5,7 @@
   "linerSMDGCode": "AGX",
   "linerName": "Agrexco",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "The Israeli Research and Development Company Ltd. I  HEAD-OFFICEBeit Ampa, 1 Sapir St., Herzliya 4685205, Israel.",
   "addressLocation": {
     "UnLocode": "IHA",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "ESG",
   "linerName": "Eshipping Gateway",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "contact: eshipping@pwl.de",
   "addressLocation": {
     "UnLocode": null,

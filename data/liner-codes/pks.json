@@ -5,7 +5,7 @@
   "linerSMDGCode": "PKS",
   "linerName": "Perkins Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Frances Bay Drive, Darwin NT, 0800, Australia",
   "addressLocation": {
     "UnLocode": "DRW",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "BOS",
   "linerName": "Baltic Orient Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BALTIC ORIENTAL LINES, ul. Jerzego Waszyngtona 34/36, 81-306 Gdynia, , ",
   "addressLocation": {
     "UnLocode": "GDY",

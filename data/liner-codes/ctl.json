@@ -5,7 +5,7 @@
   "linerSMDGCode": "CTL",
   "linerName": "Charter Link Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "336 Smith Street, #05-301, New Bridge Centre, Singapore 050336",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "IDL",
   "linerName": "Indrati Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Indrati Lines Pte Ltd, 6001 Beach Rd #13-01 Golden Mile Tower Singapore 199589, ",
   "addressLocation": {
     "UnLocode": "SIN",

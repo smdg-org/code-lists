@@ -5,7 +5,7 @@
   "linerSMDGCode": "EGY",
   "linerName": "Egyptian Navigation Co.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Egyptian Navigation Company S.A.E. Building 2, El Nasr Street, Al Gomrok Area, Egypt, Alexandria, 21511",
   "addressLocation": {
     "UnLocode": "ALY",

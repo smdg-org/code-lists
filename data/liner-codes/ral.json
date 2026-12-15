@@ -5,7 +5,7 @@
   "linerSMDGCode": "RAL",
   "linerName": "Royal Arctic Line A/S",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Royal Arctic Line A/S, Aqqusinersuaq 52, Postboks 1580, 3900 Nuuk",
   "addressLocation": {
     "UnLocode": "GOH",

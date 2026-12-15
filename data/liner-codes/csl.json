@@ -5,7 +5,7 @@
   "linerSMDGCode": "CSL",
   "linerName": "Canada States Africa Line, Montreal",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "CSAL Montreal, 478 McGill Street, Montreal, Quebec H2Y 2H2 Canada, ",
   "addressLocation": {
     "UnLocode": "MTR",

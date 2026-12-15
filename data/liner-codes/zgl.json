@@ -5,7 +5,7 @@
   "linerSMDGCode": "ZGL",
   "linerName": "ZHONG GU SHIPPING (SIN) PTE LTD",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "111 North Bridge Road #21-01, Singapore",
   "addressLocation": {
     "UnLocode": "SIN",

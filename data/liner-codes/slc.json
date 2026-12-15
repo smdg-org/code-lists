@@ -5,7 +5,7 @@
   "linerSMDGCode": "SLC",
   "linerName": "SM Line Corporation, Seoul",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "85, Gwangnaru-ro 56-gil, Gwangjin-gu, Seoul, Republic of Korea (05116)",
   "addressLocation": {
     "UnLocode": "SEL",

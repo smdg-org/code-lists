@@ -5,7 +5,7 @@
   "linerSMDGCode": "DJS",
   "linerName": "Dongjin Shipping Co, Pusan, Korea",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Head office: , 201A,Paiknam Bldg., 16Eulji-Ro, Jung-Gu, Seoul, Korea",
   "addressLocation": {
     "UnLocode": "SEL",

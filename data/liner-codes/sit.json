@@ -5,7 +5,7 @@
   "linerSMDGCode": "SIT",
   "linerName": "SITC Container Lines Co., Ltd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "SITC Hong Kong, SITC Line Hong Kong",
   "addressLocation": {
     "UnLocode": "HKG",

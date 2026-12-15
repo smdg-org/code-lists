@@ -5,7 +5,7 @@
   "linerSMDGCode": "CON",
   "linerName": "Contcharters",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Ajeltake Road, Ajeltake Island, Majure MH96960, Marshall Islands",
   "addressLocation": {
     "UnLocode": "MAJ",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "BSA",
   "linerName": "BSA Transportation",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BSA Logistics Head Office, Jl. Raya Cakung Cilincing Km 3, Jakarta 13910, Indonesia.",
   "addressLocation": {
     "UnLocode": "JKT",

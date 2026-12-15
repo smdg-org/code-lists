@@ -5,7 +5,7 @@
   "linerSMDGCode": "BGF",
   "linerName": "Bg Freight Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Den Hamweg 30, P.O. Box 54022, 3008 JA Rotterdam, The Netherlands",
   "addressLocation": {
     "UnLocode": "RTM",

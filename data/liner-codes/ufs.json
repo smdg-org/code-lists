@@ -5,7 +5,7 @@
   "linerSMDGCode": "UFS",
   "linerName": "Unimed Feeder Services Limassol",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "C/o Unifeeder A/S, Tangen 6, DK-8200 Aarhus N, ",
   "addressLocation": {
     "UnLocode": "AAR",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "SKS",
   "linerName": "Soon Kiat Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "1 commonwealth lane singapore 149544, ",
   "addressLocation": {
     "UnLocode": "SIN",

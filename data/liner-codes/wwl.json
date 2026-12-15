@@ -5,7 +5,7 @@
   "linerSMDGCode": "WWL",
   "linerName": "Wallenius Wilhelmsen Lines AS",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Lysaker, Wallenius Wilhelmsen, Strandveien 20, 1364, Lysaker, Norway",
   "addressLocation": {
     "UnLocode": "LYS",

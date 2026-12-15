@@ -5,7 +5,7 @@
   "linerSMDGCode": "OVP",
   "linerName": "OVP Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Flat/RMD38/F Boton Tech Innovation Tower, 368 Kwun Tong Road, Hong Kong",
   "addressLocation": {
     "UnLocode": "HKG",

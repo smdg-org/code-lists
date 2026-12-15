@@ -5,7 +5,7 @@
   "linerSMDGCode": "HLC",
   "linerName": "Hapag-Lloyd",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Ballindamm 25, D-20095 Hamburg, ",
   "addressLocation": {
     "UnLocode": "HAM",

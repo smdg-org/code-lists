@@ -5,7 +5,7 @@
   "linerSMDGCode": "PCC",
   "linerName": "PACC Container Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "PACC Line, No 1, Kim Seng Promenade, #07-02, Great World City, Singapore 237994",
   "addressLocation": {
     "UnLocode": "SIN",

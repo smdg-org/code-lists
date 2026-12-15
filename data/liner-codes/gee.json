@@ -5,7 +5,7 @@
   "linerSMDGCode": "GEE",
   "linerName": "Geest Line",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Geest Line, Eaglepoint, Little Park Farm Road, Fareham, PO15 5TD, UK",
   "addressLocation": {
     "UnLocode": "FHM",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "WSS",
   "linerName": "WINSPEC Shipping Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "10 TUAS AVENUE 6 SINGAPORE 639298",
   "addressLocation": {
     "UnLocode": "SIN",

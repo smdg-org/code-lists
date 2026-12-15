@@ -5,7 +5,7 @@
   "linerSMDGCode": "SOL",
   "linerName": "Strait Orient Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Straits Orient Lines (Singapore) Pte Ltd, 120 Lower Delta Road #06-07 Cendex Centre Singapore - 169 208.",
   "addressLocation": {
     "UnLocode": "SIN",

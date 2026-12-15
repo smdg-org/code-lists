@@ -5,7 +5,7 @@
   "linerSMDGCode": "YLS",
   "linerName": "Yasuda Logistics SingaporeE Pte. Ltd.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "3 SHENTON WAY #25-01 SHENTON HOUSE SINGAPORE 068805",
   "addressLocation": {
     "UnLocode": "SIN",

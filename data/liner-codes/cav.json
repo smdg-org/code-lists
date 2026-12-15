@@ -5,7 +5,7 @@
   "linerSMDGCode": "CAV",
   "linerName": "Compania Sud Americana De Vapores",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Hendaya 60, Piso 10, Las Condes, City: Santiago",
   "addressLocation": {
     "UnLocode": "SCL",

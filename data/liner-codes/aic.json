@@ -5,7 +5,7 @@
   "linerSMDGCode": "AIC",
   "linerName": "African Independent Coastal Services",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Adj. Petroleum Dennis Hse., Community 1, Tema, GH, ",
   "addressLocation": {
     "UnLocode": "TEM",

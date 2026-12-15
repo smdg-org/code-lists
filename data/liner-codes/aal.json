@@ -5,7 +5,7 @@
   "linerSMDGCode": "AAL",
   "linerName": "Austral Asia Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "9 Temasek Boulevard, #20-01 Suntec Tower 2, Singapore 038989",
   "addressLocation": {
     "UnLocode": "SIN",

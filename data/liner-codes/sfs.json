@@ -5,7 +5,7 @@
   "linerSMDGCode": "SFS",
   "linerName": "SWIFT FLOW SHIPPING SERVICES LLC",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "1805, Churchill Office Towers, Al Abraj Streetm Business Bay, Dubai, UAE",
   "addressLocation": {
     "UnLocode": "DXB",

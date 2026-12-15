@@ -5,7 +5,7 @@
   "linerSMDGCode": "RCL",
   "linerName": "Regional Container Line",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "RCL FEEDER PTE LTD, Code REGU, Address 8TH FLOOR, RCL CENTRE 11 KEPPEL ROAD, Zip Code 089057, City Singapore, State , Country Singapore",
   "addressLocation": {
     "UnLocode": "SIN",

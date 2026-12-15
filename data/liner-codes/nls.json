@@ -5,7 +5,7 @@
   "linerSMDGCode": "NLS",
   "linerName": "Neptune Lines Shipping, Liberia",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Neptune Lines Shipping & Managing Enterprises S.A., 5-9 Iassonos Street, GR - 18537 Piraeus, Hellas",
   "addressLocation": {
     "UnLocode": "PIR",

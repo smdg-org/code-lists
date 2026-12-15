@@ -5,7 +5,7 @@
   "linerSMDGCode": "BEN",
   "linerName": "Ben Line Containers",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "200 Cantonment Road, #13-05 Southpoint 089763, Singapore, ",
   "addressLocation": {
     "UnLocode": "SIN",

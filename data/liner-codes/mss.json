@@ -5,7 +5,7 @@
   "linerSMDGCode": "MSS",
   "linerName": "Maldives International  Shipping Singapore",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "11 International Rd, Singapore 079903, Phone: +65 6224 2095",
   "addressLocation": {
     "UnLocode": "SIN",

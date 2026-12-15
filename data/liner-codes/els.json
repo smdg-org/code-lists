@@ -5,7 +5,7 @@
   "linerSMDGCode": "ELS",
   "linerName": "Eng Lee Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Eng Lee Shipping Co. Pte Ltd, 2 Havelock Road, #05-07 Havelock II",
   "addressLocation": {
     "UnLocode": "SIN",

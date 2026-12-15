@@ -5,7 +5,7 @@
   "linerSMDGCode": "VSS",
   "linerName": "VASI Shipping Pte Ltd.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "91 BENCOOLEN STREET # 10-02 SUNSHINE PLAZA, Zip Code 189652, City Singapore, State , Country Singapore",
   "addressLocation": {
     "UnLocode": "SIN",

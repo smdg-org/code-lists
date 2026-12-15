@@ -5,7 +5,7 @@
   "linerSMDGCode": "MAT",
   "linerName": "Matson Navigation",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "555 12TH STREET-SUITE 700, Zip Code , City OAKLAND, CA 94610, State , Country United States",
   "addressLocation": {
     "UnLocode": "OAK",

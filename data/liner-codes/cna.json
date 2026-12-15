@@ -5,7 +5,7 @@
   "linerSMDGCode": "CNA",
   "linerName": "Compagnie Nationale Algérienne de Navigation S.p.a",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Villa 219  Parc Ben Omar Kouba  Alger  -   ALGERIE",
   "addressLocation": {
     "UnLocode": "ALG",

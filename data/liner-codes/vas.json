@@ -5,7 +5,7 @@
   "linerSMDGCode": "VAS",
   "linerName": "Vasco Maritime Line Singapore",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BLK 511 KAMPONG BAHRU RD #02-05 KEPPEL DISTRIPARK, Zip Code 099 447, City Singapore, ",
   "addressLocation": {
     "UnLocode": "SIN",

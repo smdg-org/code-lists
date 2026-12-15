@@ -5,7 +5,7 @@
   "linerSMDGCode": "GEK",
   "linerName": "Geniki Lines Singapore",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "33 UBI AVENUE 3, #07-36, VERTEX, SINGAPORE (408868)",
   "addressLocation": {
     "UnLocode": "SIN",

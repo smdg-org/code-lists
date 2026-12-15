@@ -5,7 +5,7 @@
   "linerSMDGCode": "CFS",
   "linerName": "Caribbean Feeder Service Ltd., Kingston",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Caribbean Feeder Service, 4765 SW 148th Ave, Suite 503, Davie, FL 33330, info@caribbeanfeeder.com",
   "addressLocation": {
     "UnLocode": "FLL",

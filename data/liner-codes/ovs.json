@@ -5,7 +5,7 @@
   "linerSMDGCode": "OVS",
   "linerName": "OCEAN VOYAGE SHIPPING LINE LLC",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "1204, Fahidi Heights, Khaleed Bin Waleed St., Bur Dubai, Dubai. UAE. ",
   "addressLocation": {
     "UnLocode": "DXB",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "CSF",
   "linerName": "Cathay Shipping & Freight Services",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "CATHAY SHIPPING & FREIGHT SERVICES PTE LTD, Block 211 Henderson Road, #05-02, Henderson Industrial Park, Singapore 159552, ",
   "addressLocation": {
     "UnLocode": "SIN",

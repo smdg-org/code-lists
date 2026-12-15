@@ -5,7 +5,7 @@
   "linerSMDGCode": "HRL",
   "linerName": "HR Lines Limited",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "HR BHABAN, 26/1 KAKRAIL, DHAKA-1000, BANGLADESH",
   "addressLocation": {
     "UnLocode": "DAC",

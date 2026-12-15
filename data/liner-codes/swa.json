@@ -5,7 +5,7 @@
   "linerSMDGCode": "SWA",
   "linerName": "Swan Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "SCL Swan Container Lines GmbH, Alter Wall 55, 20457 Hamburg, Germany",
   "addressLocation": {
     "UnLocode": "HAM",

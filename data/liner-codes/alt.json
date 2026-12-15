@@ -5,7 +5,7 @@
   "linerSMDGCode": "ALT",
   "linerName": "ALTUS ",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "412, Sultan Business Centre, Oud Metha, Dubai - United Arab Emirates",
   "addressLocation": {
     "UnLocode": "DXB",

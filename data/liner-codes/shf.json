@@ -5,7 +5,7 @@
   "linerSMDGCode": "SHF",
   "linerName": "SIAN HENG FEEDER",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "65 UBI ROAD 1, #02-60, OXLEY BIZHUB, SINGAPORE 408729",
   "addressLocation": {
     "UnLocode": "SIN",

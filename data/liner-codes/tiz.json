@@ -5,7 +5,7 @@
   "linerSMDGCode": "TIZ",
   "linerName": "Ti2 logistics pte ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "2 International Business Park, #11-06, The Strategy Tower 1, Singapore 609930",
   "addressLocation": {
     "UnLocode": "SIN",

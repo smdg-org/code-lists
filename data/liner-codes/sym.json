@@ -5,7 +5,7 @@
   "linerSMDGCode": "SYM",
   "linerName": "Shandong Yantai Marine Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "2 Huanhai Rd, Zhifu, Yantai, Shandong, China, ",
   "addressLocation": {
     "UnLocode": "YAT",

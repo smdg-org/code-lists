@@ -5,7 +5,7 @@
   "linerSMDGCode": "FED",
   "linerName": "Fednav",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "1000 de La Gauchetière Street West, Suite 3500, Montreal, Quebec  H3B 4W5  CANADA, ",
   "addressLocation": {
     "UnLocode": "MTR",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "KMT",
   "linerName": "Korea Marine Transport",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "15F Hanjin Building 63 Namdaemun-Ro Jung-Gu Seoul, 04532 Korea, Republic of (South)",
   "addressLocation": {
     "UnLocode": "SEL",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "HST",
   "linerName": "Hugo Stinnes Line (Rostock)",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "HUGO STINNES SCHIFFAHRT GmbH, Strandstraße 87, 18055 Rostock",
   "addressLocation": {
     "UnLocode": "RSK",

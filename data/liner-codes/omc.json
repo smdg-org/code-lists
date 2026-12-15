@@ -5,7 +5,7 @@
   "linerSMDGCode": "OMC",
   "linerName": "Orix Maritime Corp",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "2-4-1, HAMAMATSUCHO. SEKAIBOUEKI CENTER BLDG. MINATO-KU, TOKYO, 105-0013 Japan, ORIX Corporation, Corporate Planning Department",
   "addressLocation": {
     "UnLocode": "TYO",

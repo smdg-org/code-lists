@@ -5,7 +5,7 @@
   "linerSMDGCode": "GLO",
   "linerName": "GLO-SAIL MARINE LIMITED",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Room 1503, 15th Floor, Jiahui Commercial Building, 18 Zhahua Road, Hong Kong",
   "addressLocation": {
     "UnLocode": "HKG",

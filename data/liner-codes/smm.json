@@ -5,7 +5,7 @@
   "linerSMDGCode": "SMM",
   "linerName": "Sinokor Merchant Marine",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "2nd Fl., Haenam Bldg., 21, Bukchang-dong, Chung-Ku, Seoul, Korea",
   "addressLocation": {
     "UnLocode": "SEL",

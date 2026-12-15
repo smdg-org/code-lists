@@ -5,7 +5,7 @@
   "linerSMDGCode": "NSL",
   "linerName": "NAMSUNG Shipping Co.Ltd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "363, Samil-daero, Jung-gu, Seoul, Korea (Janggyo Bldg,17th)",
   "addressLocation": {
     "UnLocode": "SEL",

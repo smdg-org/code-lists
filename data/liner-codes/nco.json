@@ -5,7 +5,7 @@
   "linerSMDGCode": "NCO",
   "linerName": "Northern Coastal Transport LTDA",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "AVENIDA DAS NACOES UNIDAS, 14.261 ALA B - 28 ANDAR - CONJ B 04794-000 SAO PAULO",
   "addressLocation": {
     "UnLocode": "SAO",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "MMC",
   "linerName": "Melfi Marine Corporation, Cuba",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Melfi Marine Corp. Main OfficeCountr, CubaCity, Habana ViejaAddressOficios No.410e / Luz Y Acost, ",
   "addressLocation": {
     "UnLocode": "HAV",

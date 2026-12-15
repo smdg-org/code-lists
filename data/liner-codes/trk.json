@@ -5,7 +5,7 @@
   "linerSMDGCode": "TRK",
   "linerName": "Turkon Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Altunizade Mahallesi, Ord.Prof. Dr Fahrettin Kerim Gökay Caddesi No:33, 34662, Üsküdar / İstanbul",
   "addressLocation": {
     "UnLocode": "IST",

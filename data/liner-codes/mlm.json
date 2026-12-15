@@ -5,7 +5,7 @@
   "linerSMDGCode": "MLM",
   "linerName": "Mann Lines, UK",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "The Naval House, Kings Quay Street, Harwich, Essex CO12 3JJ, UK",
   "addressLocation": {
     "UnLocode": "HRW",

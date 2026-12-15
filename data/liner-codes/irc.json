@@ -5,7 +5,7 @@
   "linerSMDGCode": "IRC",
   "linerName": "I CARRY CONTAINERS PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "NO. 2 HAVELOCK ROAD, HAVELOCK 2 #04-04, SINGAPORE 059763",
   "addressLocation": {
     "UnLocode": "SIN",

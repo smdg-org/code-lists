@@ -5,7 +5,7 @@
   "linerSMDGCode": "FCS",
   "linerName": "Fred-Olsen  Canary Services (FOCS)",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Edif. Fred. Olsen, Polígono Industrial Añaza, s/n, 38111 Santa Cruz de Tenerife, ",
   "addressLocation": {
     "UnLocode": "SCT",

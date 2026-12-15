@@ -5,7 +5,7 @@
   "linerSMDGCode": "IBE",
   "linerName": "i-Be Shipping International Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "2S JALAN PAPAN SINGAPORE 619413",
   "addressLocation": {
     "UnLocode": "SIN",

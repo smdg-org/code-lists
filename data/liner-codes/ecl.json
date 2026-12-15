@@ -5,7 +5,7 @@
   "linerSMDGCode": "ECL",
   "linerName": "Euro Container Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "see Samskip",
   "addressLocation": {
     "UnLocode": "RTM",

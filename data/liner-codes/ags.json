@@ -5,7 +5,7 @@
   "linerSMDGCode": "AGS",
   "linerName": "AGS Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "DVINSKAYA STR 16 2,7TH FLOOR, ST.PETERSBURG, 198035",
   "addressLocation": {
     "UnLocode": "LED",

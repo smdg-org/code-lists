@@ -5,7 +5,7 @@
   "linerSMDGCode": "BUL",
   "linerName": "Bulcon",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Main Office - Varna, Bulgaria, Navibulgar House, 1, Primorski Boulevard, 9000 Varna, Bulgaria, ",
   "addressLocation": {
     "UnLocode": "VAR",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "DLT",
   "linerName": "Delta Shipping Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Delta Shipping & Trading Inc. Erturk sok. No:5 34810 Kavacik - Beykoz - Istanbul ",
   "addressLocation": {
     "UnLocode": "IST",

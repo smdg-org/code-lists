@@ -5,7 +5,7 @@
   "linerSMDGCode": "AWS",
   "linerName": "Andrew Weir Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "AW Ship Management Ltd., 9 Alie Street, London, E1 8DE, United Kingdom",
   "addressLocation": {
     "UnLocode": "LON",

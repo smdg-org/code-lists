@@ -5,7 +5,7 @@
   "linerSMDGCode": "HTN",
   "linerName": "Hastin Container Line Pte Ltd.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "99 DUXTON ROAD, 089543, SINGAPORE",
   "addressLocation": {
     "UnLocode": "SIN",

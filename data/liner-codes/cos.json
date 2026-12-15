@@ -5,7 +5,7 @@
   "linerSMDGCode": "COS",
   "linerName": "COSCO SHIPPING Lines Co. Ltd",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "5299 Binjiang Dadao, Pudong New District, Shanghai,     Postal Code: 200127, ",
   "addressLocation": {
     "UnLocode": "SGH",

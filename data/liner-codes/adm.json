@@ -5,7 +5,7 @@
   "linerSMDGCode": "ADM",
   "linerName": "Admiral Container Lines Inc. Ltd.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "4, Santa Lucia Street, VLT 1188, Valletta - MALTA",
   "addressLocation": {
     "UnLocode": "MLA",

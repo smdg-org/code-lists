@@ -5,7 +5,7 @@
   "linerSMDGCode": "FHF",
   "linerName": "Fjord Havn Feeders",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "30 N Gould St Ste N. Sheridan, WY 82801-6317",
   "addressLocation": {
     "UnLocode": "SHR",

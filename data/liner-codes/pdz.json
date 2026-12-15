@@ -5,7 +5,7 @@
   "linerSMDGCode": "PDZ",
   "linerName": "Perkapalan Dai Zun",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "No.1, Jalan Sungai Aur, 42000 Port Klang, Selangor Darul Ehsan, Malaysia.",
   "addressLocation": {
     "UnLocode": "PKG",

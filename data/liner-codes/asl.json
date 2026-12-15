@@ -5,7 +5,7 @@
   "linerSMDGCode": "ASL",
   "linerName": "A.A.SHIPPING LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "65 Yigal Alon St, Tel Aviv , Israel , ",
   "addressLocation": {
     "UnLocode": "TLV",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "INS",
   "linerName": "INDEPENDENCIA SHIPPING LINES S.A.",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Quesada 4926,5E - Atlas Center - Asunción, Paraguay",
   "addressLocation": {
     "UnLocode": "ASU",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "HIL",
   "linerName": "Head International Logistics Co., LTD.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Shenzhen Unifelix International Logistics Co.,Ltd, Add：Room1305,Cun jin building,No,3005 Dongmen South Road Luohu Districten,Shenzhen Guangdong, ",
   "addressLocation": {
     "UnLocode": "SNZ",

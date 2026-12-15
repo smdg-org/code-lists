@@ -5,7 +5,7 @@
   "linerSMDGCode": "NIS",
   "linerName": "Nisa Maritima, Valencia, Spain",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": " C/Fuente Podrida, 17 · 46011 Valencia · España",
   "addressLocation": {
     "UnLocode": "VLC",

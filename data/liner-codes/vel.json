@@ -5,7 +5,7 @@
   "linerSMDGCode": "VEL",
   "linerName": "Agencia Maritima Velmaren SA",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "25 DE AGOSTO 18 25 OF 301, Montevideo",
   "addressLocation": {
     "UnLocode": "MVD",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "TSH",
   "linerName": "Tailwind Shipping Lines",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Tailwind Shipping Lines GmbH & Co. KG, Trostbrücke 1, D-20457 Hamburg, Germany",
   "addressLocation": {
     "UnLocode": "HAM",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "TMI",
   "linerName": "Transportes Maritimos Insulares, Lisbon",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Transportes Marítimos Insulares, S.A., Edifício Gonçalves Zarco, Doca de Alcântara (lado Norte), 1399-015 LISBOA, Portugal",
   "addressLocation": {
     "UnLocode": "LIS",

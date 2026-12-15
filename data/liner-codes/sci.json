@@ -5,7 +5,7 @@
   "linerSMDGCode": "SCI",
   "linerName": "Shipping Corporation of India",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Shipping House 10th floor, 245, Madam Cama Road, Mumbai 400-021",
   "addressLocation": {
     "UnLocode": "BOM",

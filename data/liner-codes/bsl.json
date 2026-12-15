@@ -5,7 +5,7 @@
   "linerSMDGCode": "BSL",
   "linerName": "Blue Star Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "17/240 Queen Street, Brisbane, QLD, Australia 4000, ",
   "addressLocation": {
     "UnLocode": "BNE",

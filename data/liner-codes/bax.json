@@ -5,7 +5,7 @@
   "linerSMDGCode": "BAX",
   "linerName": "BAY LINES",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "",
   "addressLocation": {
     "UnLocode": "PLU",

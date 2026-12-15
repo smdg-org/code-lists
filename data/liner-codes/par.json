@@ -5,7 +5,7 @@
   "linerSMDGCode": "PAR",
   "linerName": "Paranave, Paraguay, Asuncion",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Avda. Republica Argentina 1412, Asunción, Paraguay, 1885 — P.O. BOX: 27024",
   "addressLocation": {
     "UnLocode": "ASU",

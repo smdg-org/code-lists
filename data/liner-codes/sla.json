@@ -5,7 +5,7 @@
   "linerSMDGCode": "SLA",
   "linerName": "SeaLead Shipping PTE LTD",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "19, Keppel Road, #06-02, Jit Poh Building, Singapore 079058",
   "addressLocation": {
     "UnLocode": "SIN",

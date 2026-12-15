@@ -5,7 +5,7 @@
   "linerSMDGCode": "SWY",
   "linerName": "Seaway Lines PTE. LTD.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "1, NORTH BRIDGE ROAD, #06-27, HIGH STREET CENTRE, SINGAPORE 179094",
   "addressLocation": {
     "UnLocode": "SIN",

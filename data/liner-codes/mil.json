@@ -5,7 +5,7 @@
   "linerSMDGCode": "MIL",
   "linerName": "Milaha (Qatar Navigation QPSC)",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Qatar Navigation, Q.P.S.C., East Industrial Road, Umm Al Saneem Area, Street No. 523, Zone 56, P.O. Box 153, Doha, QATAR",
   "addressLocation": {
     "UnLocode": "DOH",

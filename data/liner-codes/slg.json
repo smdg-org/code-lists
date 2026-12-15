@@ -5,7 +5,7 @@
   "linerSMDGCode": "SLG",
   "linerName": "Sea Legend Line Limited",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Centre street 18, UNIT 3A-8, 12/F, Hong Kong",
   "addressLocation": {
     "UnLocode": "HKG",

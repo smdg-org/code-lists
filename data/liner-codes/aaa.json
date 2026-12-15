@@ -5,7 +5,7 @@
   "linerSMDGCode": "AAA",
   "linerName": "AWATAC  Singapore  Pte  Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "105,CECIL STREET ,#16-01,( SUITE -1614 ),THE  OCTAGON ,SINGAPORE -069534",
   "addressLocation": {
     "UnLocode": "SIN",

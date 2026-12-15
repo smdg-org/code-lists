@@ -5,7 +5,7 @@
   "linerSMDGCode": "LSS",
   "linerName": "Lianyungang Sailing Supply Chain Management Co.,Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "NO.169-1 Qixia Road,Lianyun District, Lianyungang City",
   "addressLocation": {
     "UnLocode": "LYG",

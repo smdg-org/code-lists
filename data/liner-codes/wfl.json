@@ -5,7 +5,7 @@
   "linerSMDGCode": "WFL",
   "linerName": "Winfast Lines SDN. BHD",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "52 &52A, LORONG SENTOSA 4A, TAMAN BAYU TINGGI, 41200 KLANG, SELANGOR",
   "addressLocation": {
     "UnLocode": "KLA",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "WSL",
   "linerName": "Wallenius Sol",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Klippan 1D, SE-414 51 Göteborg, Sweden",
   "addressLocation": {
     "UnLocode": "GOT",

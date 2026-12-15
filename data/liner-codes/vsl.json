@@ -5,7 +5,7 @@
   "linerSMDGCode": "VSL",
   "linerName": "Vistar Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "701 Bay square 12, Business Bay Dubai United Arab Emirates PO. BOX no. 33395",
   "addressLocation": {
     "UnLocode": "DXB",

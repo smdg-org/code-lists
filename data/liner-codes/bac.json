@@ -5,7 +5,7 @@
   "linerSMDGCode": "BAC",
   "linerName": "Bacoliner",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "CN Shipping Ltd, Unit 3, Lakeside Business Village, Fleming Road, Chafford Hundred, Grays, Essex RM16 6EW.",
   "addressLocation": {
     "UnLocode": null,

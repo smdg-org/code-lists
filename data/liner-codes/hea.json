@@ -5,7 +5,7 @@
   "linerSMDGCode": "HEA",
   "linerName": "Heung-A Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "3/F Haenam 2 Bldg. 12 Sejong-daero 12-gil, Jung-gu Seoul, Seoul, 04526 Republic Of Korea",
   "addressLocation": {
     "UnLocode": "SEL",

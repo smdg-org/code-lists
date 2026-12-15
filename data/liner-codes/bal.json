@@ -5,7 +5,7 @@
   "linerSMDGCode": "BAL",
   "linerName": "BAL Container Line Co.Limited",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Unit 503, 5/F,Silvercord Tower 2, 30 Canton Road, , Tsimshatsuil HK",
   "addressLocation": {
     "UnLocode": "HKG",

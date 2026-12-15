@@ -5,7 +5,7 @@
   "linerSMDGCode": "JTK",
   "linerName": "P.T. Jasatama Kemasindo",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Jl. Boulevard Kelapa Gading LA3 1, 14240 Jakarta, Jakarta - Indonesia",
   "addressLocation": {
     "UnLocode": "JKT",
