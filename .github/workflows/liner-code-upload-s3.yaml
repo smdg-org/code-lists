@@ -75,5 +75,5 @@ jobs:
         run: |
           aws s3 cp "$file" "s3://$bucket/$object_key" \
             --content-type application/json \
-            --metadata "git-sha=${{ github.sha }},run-id=${{ github.run_id }}"
+            --metadata "git-ref=${{ inputs.ref || github.ref_name }},git-sha=${{ github.sha }},run-id=${{ github.run_id }}"
           echo "Uploaded $file to s3://$bucket/$object_key"

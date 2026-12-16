@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       ref:
-        description: Tag to publish (e.g. v1.0.42)
+        description: Tag to publish (e.g. 20261216-83)
         required: true
         type: string
 
