@@ -1,10 +1,10 @@
-import { websiteHref } from "./core.js";
+import { validEmail, websiteHref } from "./core.js";
 
 export function linkedValue(container, name, value, request) {
   container.textContent = value || "Not provided";
   let href = "";
   if (name === "website") href = websiteHref(value);
-  if (name === "contactEmail" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value ?? "")) {
+  if (name === "contactEmail" && validEmail(value)) {
     href = `mailto:${encodeURIComponent(value.trim())}`;
     if (request) {
       const subject = `SMDG Liner Code Request - ${request.code} - ${request.linerName}`;

@@ -4,6 +4,12 @@
 
 * [Liner Codes](data/liner-codes/) ([browse the list](https://smdg-org.github.io/code-lists/liner-codes.html))
 
+The [liner code request form](https://smdg-org.github.io/code-lists/) prepares an
+Excel application; it does not submit it online. The optional parent company
+is selected from existing liner codes, and only the code is written to Excel.
+Valid From cannot be in the past, including for updates. The form checks
+website and email address format, not website availability or mailbox ownership.
+
 ## Documentation
 
 * [Data Handling Flows](docs/DATA-HANDLING.md)
