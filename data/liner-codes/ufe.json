@@ -5,7 +5,7 @@
   "linerSMDGCode": "UFE",
   "linerName": "Unifeeder Aarhus",
   "carrierType": "VOCC",
-  "parentCompany": "UFE",
+  "parentCompany": null,
   "address": "C/o Unifeeder A/S, Tangen 6, DK-8200 Aarhus N, ",
   "addressLocation": {
     "UnLocode": "AAR",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "ISC",
   "linerName": "ISCONT",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Tel Aviv, Address: 2 Hashlosha St. Tel-aviv, ",
   "addressLocation": {
     "UnLocode": "TLV",

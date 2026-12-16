@@ -5,7 +5,7 @@
   "linerSMDGCode": "TNC",
   "linerName": "Transmares, Chile",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Av. El Bosque Norte 500, piso 20, Santiago, Chile",
   "addressLocation": {
     "UnLocode": "SCL",

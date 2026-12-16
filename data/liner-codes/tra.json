@@ -5,7 +5,7 @@
   "linerSMDGCode": "TRA",
   "linerName": "Transvoy Logistics Pte. Ltd.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "3, Shenton Way #12-04A, Shenton House Singapore 068805",
   "addressLocation": {
     "UnLocode": "SIN",

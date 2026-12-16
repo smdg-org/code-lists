@@ -5,7 +5,7 @@
   "linerSMDGCode": "SLM",
   "linerName": "Salamis Lines, Cyprus",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Salamis Lines Ltd, Address: Salamis House 1, G Katsounotos Str. P.O.Box 50531, 3607 Limassol - Cyprus",
   "addressLocation": {
     "UnLocode": "LMS",

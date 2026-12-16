@@ -5,7 +5,7 @@
   "linerSMDGCode": "MUO",
   "linerName": "Maritime United Operator (Madrid)",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Paseo de la Castellana, 141 Planta 21-B, 28046 – Madrid, España",
   "addressLocation": {
     "UnLocode": null,

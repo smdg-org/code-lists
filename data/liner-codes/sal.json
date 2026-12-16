@@ -5,7 +5,7 @@
   "linerSMDGCode": "SAL",
   "linerName": "SHAH AZIZ SHIPPING LINES L.L.C (Dubai)",
   "carrierType": "NVOCC",
-  "parentCompany": "SASL",
+  "parentCompany": null,
   "address": "Office #2308, 23rd Floor, Damac Smart Heights Building, Al Barsha Heights (TECOM)",
   "addressLocation": {
     "UnLocode": "DXB",

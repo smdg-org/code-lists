@@ -5,7 +5,7 @@
   "linerSMDGCode": "KOS",
   "linerName": "King Ocean Services",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "HEADQUARTERS, KING OCEAN SERVICES, Ltd, 11000 NW 29 Street Suite 201, Doral, FL. 33172, ",
   "addressLocation": {
     "UnLocode": "FLL",

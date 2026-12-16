@@ -5,7 +5,7 @@
   "linerSMDGCode": "ACS",
   "linerName": "Atlanticargo Service",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Moscow, 18 Andropova Ave., Building 5, ",
   "addressLocation": {
     "UnLocode": "MOW",

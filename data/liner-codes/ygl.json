@@ -5,7 +5,7 @@
   "linerSMDGCode": "YGL",
   "linerName": "Yemen Gulf Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Prince Albert House, 2 Kingsmill Terrace, London NW8 6BN",
   "addressLocation": {
     "UnLocode": "LON",

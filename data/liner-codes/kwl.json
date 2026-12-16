@@ -5,7 +5,7 @@
   "linerSMDGCode": "KWL",
   "linerName": "KAWA SHIPPING (HONGKONG) CO., LIMITED",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "UNIT 702 FOURSEAS BUILDING, 208-212 NATHAN ROAD; 208-212 HONGKONG",
   "addressLocation": {
     "UnLocode": "HKG",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "ISW",
   "linerName": "ISWIFT SHIPPING PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "60 Paya Lebar Road #09-24, Paya Lebar Square Singapore 409051",
   "addressLocation": {
     "UnLocode": "SIN",

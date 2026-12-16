@@ -5,7 +5,7 @@
   "linerSMDGCode": "PHL",
   "linerName": "PHL Containers Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "705 N. Henry Ford Avenue, Wilmington, CA 90744, Anacostia Rail Holdings Company, 224 S. Michigan Ave., Ste. 330, Chicago, IL 60604",
   "addressLocation": {
     "UnLocode": null,

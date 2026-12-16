@@ -5,7 +5,7 @@
   "linerSMDGCode": "BLP",
   "linerName": "BLPL Singapore",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "BLPL SINGAPORE PTE LTD, Address:, 120 Lower Delta Road, #06-11, Cendex Centre, Singapore 169208., ",
   "addressLocation": {
     "UnLocode": "SIN",

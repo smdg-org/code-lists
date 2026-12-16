@@ -5,7 +5,7 @@
   "linerSMDGCode": "PAN",
   "linerName": "Pan Continental Shipping Co., Ltd.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "DONG JU B/D 824-24 YEOK SAM-DONG KANG NAM-KU, Zip Code 135-080, City SEOUL, State , Country Korea, Republic of",
   "addressLocation": {
     "UnLocode": "SEL",

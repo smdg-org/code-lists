@@ -5,7 +5,7 @@
   "linerSMDGCode": "ARC",
   "linerName": "ARC Line",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "PMSL, HARBOUR FRONT BUILDING, PRESIDENT JOHN KENNEDY STREET, PORT LOUIS, MAURITIUS",
   "addressLocation": {
     "UnLocode": "PLU",

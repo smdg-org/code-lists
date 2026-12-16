@@ -5,7 +5,7 @@
   "linerSMDGCode": "IPS",
   "linerName": "INSPIRE SHIPS AND PROJECTS (S) PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "IPS",
+  "parentCompany": null,
   "address": " 1 PAYA LBEAR LINK, #04-01 PAYA LEBAR QUARTERS, , SINGAPORE 408533",
   "addressLocation": {
     "UnLocode": "SIN",

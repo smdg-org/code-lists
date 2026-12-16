@@ -5,7 +5,7 @@
   "linerSMDGCode": "NER",
   "linerName": "Nerida Shipping PVT LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Office No. 416-417, 4th Floor, , Avior Corporate Park Co-op Society Ltd, Nirmal Galaxy, L.B.S Road, Mulund (West), Maharashtra, Mumbai - 400 080, India, ",
   "addressLocation": {
     "UnLocode": "BOM",

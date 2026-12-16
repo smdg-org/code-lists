@@ -5,7 +5,7 @@
   "linerSMDGCode": "SJJ",
   "linerName": "Shanghai Jinjiang Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "SJJ",
+  "parentCompany": null,
   "address": "Floor 15, Golden Bell Plaza, No.98. Huai Hai Road(Middle), Shanghai 200021, China",
   "addressLocation": {
     "UnLocode": "SGH",

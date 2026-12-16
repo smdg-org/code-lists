@@ -5,7 +5,7 @@
   "linerSMDGCode": "SNL",
   "linerName": "Sinotrans Container Lines Co Ltd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Sinotrans Mansion 20F-25F,No.188 Fujian Road(C),Shanghai,China, Postcode：200001",
   "addressLocation": {
     "UnLocode": "SGH",

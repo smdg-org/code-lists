@@ -5,7 +5,7 @@
   "linerSMDGCode": "PLS",
   "linerName": "PNS Logistics",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "CALL US, +1 772 pnsshipping, EMAIL US, support@pnsshipping.info, WORKING HOURS, ",
   "addressLocation": {
     "UnLocode": null,

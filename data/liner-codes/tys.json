@@ -5,7 +5,7 @@
   "linerSMDGCode": "TYS",
   "linerName": "Tai Young Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "RM603, Hanjin BlDG (new), 88 Sogong ro , Jung-Gu, Seoul, Korea ",
   "addressLocation": {
     "UnLocode": "SEL",

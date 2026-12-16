@@ -5,7 +5,7 @@
   "linerSMDGCode": "HXS",
   "linerName": "HUI XIN SHIPPING PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "HXS",
+  "parentCompany": null,
   "address": "22 Malacca Street #14-01A, RB Capital Building Singapore 048980",
   "addressLocation": {
     "UnLocode": "SIN",

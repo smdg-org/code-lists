@@ -5,7 +5,7 @@
   "linerSMDGCode": "KMA",
   "linerName": "Coastal Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "General Manager, Coastal Shipping Ltd, #57 La Plaisance, La Romaine, San Fernando, Trinidad West Indies",
   "addressLocation": {
     "UnLocode": "SFE",

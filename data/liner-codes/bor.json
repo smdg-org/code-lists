@@ -5,7 +5,7 @@
   "linerSMDGCode": "BOR",
   "linerName": "Borchard",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "10 Chiswell Street London, EC1Y 4XY, ",
   "addressLocation": {
     "UnLocode": "LON",

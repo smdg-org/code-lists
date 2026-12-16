@@ -5,7 +5,7 @@
   "linerSMDGCode": "SKT",
   "linerName": "Sembawang Kimtrans",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "21 Jln Buroh, Singapore 619478, ",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "BSH",
   "linerName": "BME Shipping II, S.A. de C.V",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Torre Durandco Carretera Puerto Real Km 14.5, C.P. 24327 Cd. Del Carmen, Campeche",
   "addressLocation": {
     "UnLocode": "CPE",

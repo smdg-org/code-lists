@@ -5,7 +5,7 @@
   "linerSMDGCode": "CUL",
   "linerName": "China United Lines",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Building 12, Lane 706 Wuxing Street, Pudong District, Shanghai 201204，China, ",
   "addressLocation": {
     "UnLocode": "PDG",

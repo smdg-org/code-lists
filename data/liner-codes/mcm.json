@@ -5,7 +5,7 @@
   "linerSMDGCode": "MCM",
   "linerName": "Marfret Compagnie Maritime",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Marfret Fos managed by Marseille, 13 quai de la joliette, 13002 Marseille",
   "addressLocation": {
     "UnLocode": "MRS",

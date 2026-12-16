@@ -5,7 +5,7 @@
   "linerSMDGCode": "SAI",
   "linerName": "Saigon Shipping Company",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Địa chỉ Công ty: Số 9 Nguyễn Công Trứ, P.Nguyễn Thái Bình, Quận 1, TP.HCM",
   "addressLocation": {
     "UnLocode": "SGN",

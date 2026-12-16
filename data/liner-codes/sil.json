@@ -5,7 +5,7 @@
   "linerSMDGCode": "SIL",
   "linerName": "Silmar-Shipping",
   "carrierType": "VOCC",
-  "parentCompany": "SIL",
+  "parentCompany": null,
   "address": "SILMAR SHIPPING FZCO,Dubai CommerCity,Business Cluster - Building BCB1 141,P.O.BOX 124365, Dubai,United Arab Emirates",
   "addressLocation": {
     "UnLocode": "DXB",

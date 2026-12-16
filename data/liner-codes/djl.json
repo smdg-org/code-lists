@@ -5,7 +5,7 @@
   "linerSMDGCode": "DJL",
   "linerName": "PT Jakarta Lloyd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "PT Djakarta LLoyd (Persero), Dlloyd Building, Jl Raden Saleh Raya No. 51, Jakarta Pusat 10330, Indonesia",
   "addressLocation": {
     "UnLocode": "JKT",

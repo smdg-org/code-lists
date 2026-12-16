@@ -5,7 +5,7 @@
   "linerSMDGCode": "FES",
   "linerName": "FESCO Lines Vladivostok Ltd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "15 ALEUTSKAYA STREET, Zip Code 690019, City VLADIVOSTOK, State , Country Russian Federation",
   "addressLocation": {
     "UnLocode": "FIP",

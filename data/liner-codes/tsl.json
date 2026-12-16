@@ -5,7 +5,7 @@
   "linerSMDGCode": "TSL",
   "linerName": "T. S. Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "105 6F, No.167, Tun-Hwa N.Rd., Taipei, Taiwan(R.O.C.)",
   "addressLocation": {
     "UnLocode": "TPE",

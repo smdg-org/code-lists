@@ -5,7 +5,7 @@
   "linerSMDGCode": "MFS",
   "linerName": "Myanmar Five Star Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Bogalay Zay St, Yangon, Myanmar (Burma)",
   "addressLocation": {
     "UnLocode": "RGN",

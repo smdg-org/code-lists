@@ -5,7 +5,7 @@
   "linerSMDGCode": "MBF",
   "linerName": "MBF Carpenter Shipping Kuala Lumpur",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "HEAD OFFICE, KUALA LUMPUR, MBf Carpenters Shipping Ltd, Level 17, Menara MBf, Jalan Sultan Ismail, 50250 Kuala Lumpur, Malaysia",
   "addressLocation": {
     "UnLocode": "KUL",

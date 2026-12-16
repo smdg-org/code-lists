@@ -5,7 +5,7 @@
   "linerSMDGCode": "STX",
   "linerName": "STX Pan Ocean",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": " 7, Jong-ro 5-gil, Jongno-gu, Seoul",
   "addressLocation": {
     "UnLocode": "SEL",

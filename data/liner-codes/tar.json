@@ -5,7 +5,7 @@
   "linerSMDGCode": "TAR",
   "linerName": "Tarros, La Spezia",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "VIA PRIVATA ENEL, Zip Code 19126, City LA SPEZIA SP",
   "addressLocation": {
     "UnLocode": "SPE",

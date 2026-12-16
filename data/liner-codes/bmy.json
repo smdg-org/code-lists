@@ -5,7 +5,7 @@
   "linerSMDGCode": "BMY",
   "linerName": "BMY Shipping Lines (S) PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "3791 JALAN BUKIT MERAH, #09-04, E-CENTRE @ REDHILL, SINGAPORE (159471)",
   "addressLocation": {
     "UnLocode": "SIN",

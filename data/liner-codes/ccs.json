@@ -5,7 +5,7 @@
   "linerSMDGCode": "CCS",
   "linerName": "Chief Container Services",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Lvl 3 8 Spring St, Sydney NSW 2000, ",
   "addressLocation": {
     "UnLocode": "SYD",

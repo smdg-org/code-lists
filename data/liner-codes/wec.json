@@ -5,7 +5,7 @@
   "linerSMDGCode": "WEC",
   "linerName": "WEC",
   "carrierType": "VOCC",
-  "parentCompany": "WEC",
+  "parentCompany": null,
   "address": "W.E.C. Lines B.V., Albert Plesmanweg 59, 3088 GB Rotterdam, P.O. Box 59230, 3008 PE Rotterdam, The Netherlands",
   "addressLocation": {
     "UnLocode": "RTM",

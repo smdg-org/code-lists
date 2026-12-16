@@ -5,7 +5,7 @@
   "linerSMDGCode": "BFE",
   "linerName": "Baja Ferries SAPI DE C.V.",
   "carrierType": "VOCC",
-  "parentCompany": "n/a",
+  "parentCompany": null,
   "address": "IGNACIO ALLENDE 1025, COLONIA CENTRO, C.P. 23000  LA PAZ, BAJA CALIFORNIA SUR, MEXICO.",
   "addressLocation": {
     "UnLocode": "LAP",

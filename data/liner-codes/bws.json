@@ -5,7 +5,7 @@
   "linerSMDGCode": "BWS",
   "linerName": "Blue Wave Shipping & Logistic Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "BWS",
+  "parentCompany": null,
   "address": "33 UBI Avenue 3, #08-68, Vertex Tower A,Singapore\u00A0408868",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "CMB",
   "linerName": "Company Maritim Belgique",
   "carrierType": "UNKNOWN",
-  "parentCompany": "CMB",
+  "parentCompany": null,
   "address": "De Gerlachekaai 20, BE 2000 Antwerpen, Belgium",
   "addressLocation": {
     "UnLocode": "ANR",

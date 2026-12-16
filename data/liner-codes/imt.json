@@ -5,7 +5,7 @@
   "linerSMDGCode": "IMT",
   "linerName": "IMOTO Lines",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Kobe Asahi Bldg , 59 Naniwamachi, Chuo-ku, Kobe 650-0035, Japan, ",
   "addressLocation": {
     "UnLocode": "UKB",

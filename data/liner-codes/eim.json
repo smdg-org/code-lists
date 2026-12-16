@@ -5,7 +5,7 @@
   "linerSMDGCode": "EIM",
   "linerName": "Eimskip",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Eimskip Iceland, Korngardar 2, 104 Reykjavik, Tel: +354 525-7000",
   "addressLocation": {
     "UnLocode": "REY",

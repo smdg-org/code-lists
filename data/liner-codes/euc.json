@@ -5,7 +5,7 @@
   "linerSMDGCode": "EUC",
   "linerName": "Eucon",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Eucon Dublin, Breakwater Road South, Ferryport, Dublin 1, Ireland, ",
   "addressLocation": {
     "UnLocode": "DUB",

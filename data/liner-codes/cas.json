@@ -5,7 +5,7 @@
   "linerSMDGCode": "CAS",
   "linerName": "Caucedo Services Inc.",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Level 1 Palm Grove House, Wickhams Cay 1, Road Town, Tortola BVI.",
   "addressLocation": {
     "UnLocode": "TOV",

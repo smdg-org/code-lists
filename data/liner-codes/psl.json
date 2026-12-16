@@ -5,7 +5,7 @@
   "linerSMDGCode": "PSL",
   "linerName": "PSL Navegacao, S.A.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Av. D. Carlos I, 44-8º, 1200-649 Lisboa, ",
   "addressLocation": {
     "UnLocode": "LIS",

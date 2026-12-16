@@ -5,7 +5,7 @@
   "linerSMDGCode": "HLM",
   "linerName": "Hai Leck Marine Containers",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Hai Leck Holdings Limited, 47 Tuas View Circuit, Singapore 637357",
   "addressLocation": {
     "UnLocode": "SIN",

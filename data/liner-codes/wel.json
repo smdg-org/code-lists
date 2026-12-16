@@ -5,7 +5,7 @@
   "linerSMDGCode": "WEL",
   "linerName": "Worldgate Express Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Singapore (Worldgate Group Head Office), Worldgate Express Lines Pte Ltd, 180, Telok Ayer Street, The Worldgate, Singapore 068628",
   "addressLocation": {
     "UnLocode": "SIN",

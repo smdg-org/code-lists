@@ -5,7 +5,7 @@
   "linerSMDGCode": "RLS",
   "linerName": "Routes Logistics (S) Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "RLS",
+  "parentCompany": null,
   "address": "77,High Street,#08-06,High Street Plaza, Singapore 179433",
   "addressLocation": {
     "UnLocode": "SIN",

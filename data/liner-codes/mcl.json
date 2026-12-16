@@ -5,7 +5,7 @@
   "linerSMDGCode": "MCL",
   "linerName": "MAG CONTAINER LINES (L.L.C)",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Mag Container Lines, PO Box: 29783, Dubai, UAE",
   "addressLocation": {
     "UnLocode": "DXB",

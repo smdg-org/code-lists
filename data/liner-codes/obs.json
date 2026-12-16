@@ -5,7 +5,7 @@
   "linerSMDGCode": "OBS",
   "linerName": "Ocean Bridge Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "25 Anzac Street, Takapuna 0622, P.O. Box 33-1439, Auckland, Phone: 09 489 6070",
   "addressLocation": {
     "UnLocode": "AKL",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "STA",
   "linerName": "Star Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "2 Bukit Merah Central, #04-03, Singapore 159835",
   "addressLocation": {
     "UnLocode": "SIN",

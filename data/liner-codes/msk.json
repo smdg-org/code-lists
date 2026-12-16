@@ -5,7 +5,7 @@
   "linerSMDGCode": "MSK",
   "linerName": "Maersk",
   "carrierType": "VOCC",
-  "parentCompany": "MSK",
+  "parentCompany": null,
   "address": "Esplanaden 50, 1098 København K, Denmark",
   "addressLocation": {
     "UnLocode": "CPH",

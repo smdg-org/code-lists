@@ -5,7 +5,7 @@
   "linerSMDGCode": "BBL",
   "linerName": "Barber Wilhelmsen",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Wilh. Wilhelmsen Holding ASA, PO Box 33 NO-1324, Lysaker, Norway, Visiting Address, Strandveien 20 NO-1366, Lysaker, Norway",
   "addressLocation": {
     "UnLocode": "LYS",

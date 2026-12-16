@@ -5,7 +5,7 @@
   "linerSMDGCode": "CES",
   "linerName": "Crosseast Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Office #803, 8th Floor, MM Tower, Maktoum Road, Near Emirates Concorde Hotel Deira, Dubai, UAE, Dubai",
   "addressLocation": {
     "UnLocode": "DXB",

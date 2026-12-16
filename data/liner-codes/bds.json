@@ -5,7 +5,7 @@
   "linerSMDGCode": "BDS",
   "linerName": "Bien Dong Shipping Co, Ha Noi City",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "No1, Thuy Khue, Tay Ho, Ha Noi",
   "addressLocation": {
     "UnLocode": "HAN",

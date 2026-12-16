@@ -5,7 +5,7 @@
   "linerSMDGCode": "YQN",
   "linerName": "YQN LINK International Logistics (SG) \nPte. Ltd.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "390 HAVELOCK ROAD, #07-01 KING'S CENTRE, SINGAPORE (169662)",
   "addressLocation": {
     "UnLocode": "SIN",

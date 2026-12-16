@@ -5,7 +5,7 @@
   "linerSMDGCode": "ETL",
   "linerName": "Eastrans Lines (S) Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "ETL",
+  "parentCompany": null,
   "address": "100D Pasir Panjang Road #02-01 Singapore 118520",
   "addressLocation": {
     "UnLocode": "SIN",

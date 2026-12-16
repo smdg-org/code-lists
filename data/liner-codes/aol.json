@@ -5,7 +5,7 @@
   "linerSMDGCode": "AOL",
   "linerName": "Apollo Line",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Apollo Shipping GmbH & Co. KG, Sachsenbergstraße 5, D-21614 Buxtehude",
   "addressLocation": {
     "UnLocode": "BUX",

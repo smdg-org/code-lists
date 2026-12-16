@@ -5,7 +5,7 @@
   "linerSMDGCode": "SSC",
   "linerName": "SSC Shipping Agencies Pte Ltd",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "200 Cantonment Road, #09-01 Southpoint, Singapore 089763",
   "addressLocation": {
     "UnLocode": "SIN",

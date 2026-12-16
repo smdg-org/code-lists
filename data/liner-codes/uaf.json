@@ -5,7 +5,7 @@
   "linerSMDGCode": "UAF",
   "linerName": "United Africa Feeder Line (Mauritius)",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "HEAD OFFICE, UAFL HOUSE, Domaine de Labourdonnais, Mapou 31803, Mauritius",
   "addressLocation": {
     "UnLocode": "MAP",

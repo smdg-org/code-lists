@@ -5,7 +5,7 @@
   "linerSMDGCode": "ECN",
   "linerName": "Econship Marine Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "81, Anson Road Level 8, Suite 8-25, M Hotel Singapore Singapore 079908",
   "addressLocation": {
     "UnLocode": "SIN",

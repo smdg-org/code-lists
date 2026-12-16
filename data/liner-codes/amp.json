@@ -5,7 +5,7 @@
   "linerSMDGCode": "AMP",
   "linerName": "AVISA Maritime Pte.Ltd.",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Avisa Maritime Pte Ltd, 6 Raffles Quay #14-06 Singapore (048580), contact:avisa@pwl.de ",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "LRA",
   "linerName": "Lüddeke Reedereiagentur GmbH\n",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Gotenstrasse 10, 20097 Hamburg, Germany",
   "addressLocation": {
     "UnLocode": "HAM",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "SPS",
   "linerName": "South Pacific Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Auckland Office, (Sales, Shipping, Commercial), Level 6, 35 High St, Auckland, New Zealand, PO Box 597, Shortland St, Auckland, New Zealand",
   "addressLocation": {
     "UnLocode": "AKL",

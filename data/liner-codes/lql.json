@@ -5,7 +5,7 @@
   "linerSMDGCode": "LQL",
   "linerName": "Liquid line",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Head Quarters, Sharjah Media City, Sharja, UAE, ",
   "addressLocation": {
     "UnLocode": "SHJ",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "AKN",
   "linerName": "AKKON Lines",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "AKKON Denizcilik Nakliyat ve Ticaret A.Ş./AKKON Maritime Transport and Trade S.A., Kısıklı Mah. Alemdağ Cad. No:17/1, Üsküdar / İSTANBUL",
   "addressLocation": {
     "UnLocode": "IST",

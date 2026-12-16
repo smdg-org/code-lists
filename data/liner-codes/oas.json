@@ -5,7 +5,7 @@
   "linerSMDGCode": "OAS",
   "linerName": "OCEAN AXIS SHIPPING SERVICES LLC",
   "carrierType": "NVOCC",
-  "parentCompany": "OAS",
+  "parentCompany": null,
   "address": "AL ATTAR GRAND BLDG, M18, KHALID BIN WALEED STREET, BUR DUBAI, P O BOX 121636, DUBAI",
   "addressLocation": {
     "UnLocode": "DXB",

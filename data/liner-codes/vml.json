@@ -5,7 +5,7 @@
   "linerSMDGCode": "VML",
   "linerName": "VM Liner Felixstowe",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "R J J House, Haven Exchange, South, Felixstowe IP11 2QE, United Kingdom",
   "addressLocation": {
     "UnLocode": "FXT",

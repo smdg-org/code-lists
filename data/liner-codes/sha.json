@@ -5,7 +5,7 @@
   "linerSMDGCode": "SHA",
   "linerName": "SHARVAA SHIPPING LINES PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "SHARVAA SHIPPING",
+  "parentCompany": null,
   "address": "10 ANSON ROAD , # 26-17 INTERNATIONAL PLAZA , SINGAPORE - 079903",
   "addressLocation": {
     "UnLocode": "SIN",

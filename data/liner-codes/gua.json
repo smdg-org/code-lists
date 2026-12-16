@@ -5,7 +5,7 @@
   "linerSMDGCode": "GUA",
   "linerName": "Guaran Feeder",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Asuncion",
   "addressLocation": {
     "UnLocode": "ASU",

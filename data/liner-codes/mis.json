@@ -5,7 +5,7 @@
   "linerSMDGCode": "MIS",
   "linerName": "Malaysian International Shipping Company",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "LNG Business Unit MISC Berhad, Level 30, Menara Dayabumi, Jalan Sultan Hishamuddin, 50050 Kuala Lumpur, Malaysia",
   "addressLocation": {
     "UnLocode": "KUL",

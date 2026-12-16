@@ -5,7 +5,7 @@
   "linerSMDGCode": "MAR",
   "linerName": "Maruba Line",
   "carrierType": "VOCC",
-  "parentCompany": "MAR",
+  "parentCompany": null,
   "address": "MAIPU 535 1P [C1006ACE] CABA",
   "addressLocation": {
     "UnLocode": "BUE",

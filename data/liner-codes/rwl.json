@@ -5,7 +5,7 @@
   "linerSMDGCode": "RWL",
   "linerName": "Rways Container Line Sdn Bhd",
   "carrierType": "VOCC",
-  "parentCompany": "Rways Group",
+  "parentCompany": null,
   "address": "Suite # 707-709, 7th Floor Caesars Towers, Main Shahrah E Faisal Oppo. Ayesha Bawani College, Karachi – Pakistan",
   "addressLocation": {
     "UnLocode": "KHI",

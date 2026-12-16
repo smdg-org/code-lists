@@ -5,7 +5,7 @@
   "linerSMDGCode": "TTR",
   "linerName": "Tru-Trans Malaysia",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Pandamaran, 42000 Port Klang, Selangor, Malaysia",
   "addressLocation": {
     "UnLocode": "PKG",

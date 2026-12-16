@@ -5,7 +5,7 @@
   "linerSMDGCode": "BTL",
   "linerName": "Bengal Tiger Line Singapore",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Bengal Tiger Line Pte Ltd, 200 Cantonment Road, #13-01, Southpoint, Singapore 089763",
   "addressLocation": {
     "UnLocode": "SIN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "SHL",
   "linerName": "Seahawk Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Manila Office, No. 1 Multinational Avenue corner Kaingin Road, Multinational Village, Paranaque City, Philippines, ",
   "addressLocation": {
     "UnLocode": "MNL",

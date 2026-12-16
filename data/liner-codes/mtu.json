@@ -5,7 +5,7 @@
   "linerSMDGCode": "MTU",
   "linerName": "Maritime Tunisian Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Calle Consell de cent, 106 - 108 PLT 5 OF 4 Y 5, Barcelona, 08015 ",
   "addressLocation": {
     "UnLocode": null,

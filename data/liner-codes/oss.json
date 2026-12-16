@@ -5,7 +5,7 @@
   "linerSMDGCode": "OSS",
   "linerName": "Orient Shipping Services",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Sharaf Building, P.O.BOX :21886, Dubai, UAE",
   "addressLocation": {
     "UnLocode": "DXB",

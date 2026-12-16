@@ -5,7 +5,7 @@
   "linerSMDGCode": "HML",
   "linerName": "Hub Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Wisma Hubline, Lease No.3815 (Lot 10914), Section 64, KTLD, Jln Datuk Abang Abdul Rahim, 93450 Kuching, Sarawak, Malaysia.",
   "addressLocation": {
     "UnLocode": "KCH",

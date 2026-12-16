@@ -5,7 +5,7 @@
   "linerSMDGCode": "CNC",
   "linerName": "DONGSUE Shipping Co.Ltd.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "#72, 10FL,. 1445-3, KUKJE ELECTRONIC CENTER, SEOCHO-GU, SECHO-DONG, SEOUL, KOREA",
   "addressLocation": {
     "UnLocode": "SEL",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "IVT",
   "linerName": "InviCont OU",
   "carrierType": "VOCC",
-  "parentCompany": "IVT",
+  "parentCompany": null,
   "address": "Pärnu mnt 102-15, Tallinn, 11312, ",
   "addressLocation": {
     "UnLocode": "TLL",

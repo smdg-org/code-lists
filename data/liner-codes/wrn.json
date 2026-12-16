@@ -5,7 +5,7 @@
   "linerSMDGCode": "WRN",
   "linerName": "Warisan Shipping Line",
   "carrierType": "VOCC",
-  "parentCompany": "WRN",
+  "parentCompany": null,
   "address": "Unit 1 & 2, 1st & 2nd Floor, Block A, Jerudong Centre, Jerudong, BG3122, Brunei Darussalam",
   "addressLocation": {
     "UnLocode": "MUA",

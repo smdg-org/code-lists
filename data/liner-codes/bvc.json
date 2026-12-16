@@ -5,7 +5,7 @@
   "linerSMDGCode": "BVC",
   "linerName": "Bon Voyage Container Trans Lines Pte Ltd",
   "carrierType": "NVOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "8B ADMIRALTY STREET, #02-03, 8B@ADMIRALTY, SINGAPORE 757440",
   "addressLocation": {
     "UnLocode": "SIN",

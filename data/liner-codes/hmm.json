@@ -5,7 +5,7 @@
   "linerSMDGCode": "HMM",
   "linerName": "HMM (Hyundai Merchant Marine)",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "194, YULGOK-RO, SEOUL 03127, KOREA ",
   "addressLocation": {
     "UnLocode": "SEL",

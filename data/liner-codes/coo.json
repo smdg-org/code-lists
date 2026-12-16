@@ -5,7 +5,7 @@
   "linerSMDGCode": "COO",
   "linerName": "Cool Carriers",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Cool Carriers AB, Repslagargatan 15B, SE-118 46 Stockholm, Sweden",
   "addressLocation": {
     "UnLocode": "STO",

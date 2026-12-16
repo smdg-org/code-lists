@@ -5,7 +5,7 @@
   "linerSMDGCode": "KWS",
   "linerName": "Kyowa Shipping Co., Tokyo",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Hibiya Building, 4th Floor, 1-1, Shimbashi 1-Chome, Minato-Ku, Tokyo 105-0004, Japan, ",
   "addressLocation": {
     "UnLocode": "TYO",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "HKS",
   "linerName": "OY Hacklin Seatrans Ltd.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Mäntyluoto (Port of Pori) Mäntyluoto, FI-28880 PORI",
   "addressLocation": {
     "UnLocode": "MTY",

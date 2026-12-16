@@ -5,7 +5,7 @@
   "linerSMDGCode": "MFI",
   "linerName": "Med Feeder Italia",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Viale delle Querce, 12, 84134 Salerno SA, Italy",
   "addressLocation": {
     "UnLocode": "SAL",

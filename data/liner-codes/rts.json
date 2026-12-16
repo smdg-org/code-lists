@@ -5,7 +5,7 @@
   "linerSMDGCode": "RTS",
   "linerName": "RTSB Line",
   "carrierType": "NVOCC",
-  "parentCompany": "RTSB",
+  "parentCompany": null,
   "address": "Industriestraße 24, 61381 Friedrichsdorf ",
   "addressLocation": {
     "UnLocode": "FRF",

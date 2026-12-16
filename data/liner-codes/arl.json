@@ -5,7 +5,7 @@
   "linerSMDGCode": "ARL",
   "linerName": "Arctic Container Line AS",
   "carrierType": "VOCC",
-  "parentCompany": "ARL",
+  "parentCompany": null,
   "address": "Fonnes 50, 5953 Fonnes",
   "addressLocation": {
     "UnLocode": "FNN",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "DBD",
   "linerName": "Turkish Cargo Lines (Deniz Nakiyata A.S.)",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Fahrettin Kerim Gökay Cad., Denizciler İş Merkezi No:18 / 1 A Blok Kat:1 34662 Altunizade - Üsküdar / İSTANBUL",
   "addressLocation": {
     "UnLocode": "IST",

@@ -5,7 +5,7 @@
   "linerSMDGCode": "WGL",
   "linerName": "Welgrow Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "HEAD OFFICE, Welgrow Line (India) Pvt. Ltd., 520, Maraton Max, 5th Floor,  LBS Road, Mulund (W), Mumbai – 400 080.",
   "addressLocation": {
     "UnLocode": "BOM",

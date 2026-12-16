@@ -5,7 +5,7 @@
   "linerSMDGCode": "KJC",
   "linerName": "Kuk Jae Transportation Co.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Kuk Jae Express , 12407 E Slauson Ave # A & B, Whittier, CA 90606",
   "addressLocation": {
     "UnLocode": "WHR",

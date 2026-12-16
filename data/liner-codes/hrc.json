@@ -5,7 +5,7 @@
   "linerSMDGCode": "HRC",
   "linerName": "HRC Shipping Limited, Dhaka",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Corporate Head Quarters, HRC Bhaban, 46, Kawran Bazar Commercial Area, Dhaka - 1215, Bangladesh.",
   "addressLocation": {
     "UnLocode": "DAC",

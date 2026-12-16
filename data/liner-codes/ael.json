@@ -5,7 +5,7 @@
   "linerSMDGCode": "AEL",
   "linerName": "Africa Express Line",
   "carrierType": "VOCC",
-  "parentCompany": "AEL",
+  "parentCompany": null,
   "address": "30 Tower View, Kings Hill, West Malling, Kent, ME19 4UY, England",
   "addressLocation": {
     "UnLocode": null,

@@ -5,7 +5,7 @@
   "linerSMDGCode": "PAS",
   "linerName": "Pasha Lines, Hawaii",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "",
   "addressLocation": {
     "UnLocode": "HNL",

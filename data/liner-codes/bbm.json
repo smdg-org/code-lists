@@ -5,7 +5,7 @@
   "linerSMDGCode": "BBM",
   "linerName": "Blue Bird Marine Services LLC",
   "carrierType": "NVOCC",
-  "parentCompany": "BBM",
+  "parentCompany": null,
   "address": "Al Nokhitha Building, Office No. 232, Al Hamriyah Port, Dubai",
   "addressLocation": {
     "UnLocode": "DXB",

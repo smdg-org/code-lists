@@ -5,7 +5,7 @@
   "linerSMDGCode": "SEA",
   "linerName": "Sea Connect Klaipeda, Lithuania",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": " SEA CONNECT UAB, J.Zauerveino 21,LT 92122, Klaipeda, Lithuania",
   "addressLocation": {
     "UnLocode": "KLJ",

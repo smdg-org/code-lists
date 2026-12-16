@@ -5,7 +5,7 @@
   "linerSMDGCode": "CMC",
   "linerName": "Crowley Maritime Corp., Jacksonville, Fl.",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Crowley Maritime Corporation, 9487 Regency Square Blvd., Jacksonville, FL 32225",
   "addressLocation": {
     "UnLocode": "JAX",

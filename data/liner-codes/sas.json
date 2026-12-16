@@ -5,7 +5,7 @@
   "linerSMDGCode": "SAS",
   "linerName": "Shahaziz Shipping (SASL) Private Limited",
   "carrierType": "NVOCC",
-  "parentCompany": "SAS",
+  "parentCompany": null,
   "address": "120 Robinson Road, #15-01, Singapore (068913)",
   "addressLocation": {
     "UnLocode": "SIN",

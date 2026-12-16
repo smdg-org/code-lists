@@ -5,7 +5,7 @@
   "linerSMDGCode": "BCN",
   "linerName": "Bermuda Container Line",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Suite 1140, 48 Par-La-Ville  Road, Hamilton HM 11, Bermuda",
   "addressLocation": {
     "UnLocode": "BDA",

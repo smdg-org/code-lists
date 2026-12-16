@@ -5,7 +5,7 @@
   "linerSMDGCode": "WHL",
   "linerName": "Wan Hai Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "WHL",
+  "parentCompany": null,
   "address": "10TH FLOOR, 136, SUNG CHIANG ROAD, TAIPEI, TAIWAN ",
   "addressLocation": {
     "UnLocode": "TPE",

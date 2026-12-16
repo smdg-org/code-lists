@@ -5,7 +5,7 @@
   "linerSMDGCode": "VEN",
   "linerName": "Venavega Venezuela",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Avenida Caroní, Caracas 1080, Miranda, Venezuela, Avenida Caroní entre calle París y Londres, edificio Luisiana, piso 3, Urb. Las Mercedes Caracas-1060",
   "addressLocation": {
     "UnLocode": "CCS",

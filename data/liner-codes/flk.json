@@ -5,7 +5,7 @@
   "linerSMDGCode": "FLK",
   "linerName": "Folk Maritime",
   "carrierType": "VOCC",
-  "parentCompany": "Folk Maritime Services Company",
+  "parentCompany": null,
   "address": "Building No. 2217, Abdulwahid Bin Ahmad, Al Nakheel Dist. Riyadh 12385, Kingdom of Saudi Arabia",
   "addressLocation": {
     "UnLocode": "RUH",

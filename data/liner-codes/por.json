@@ -5,7 +5,7 @@
   "linerSMDGCode": "POR",
   "linerName": "Portlink",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "152 Beach Road #14-04, Gateway East, Singapore",
   "addressLocation": {
     "UnLocode": "SIN",

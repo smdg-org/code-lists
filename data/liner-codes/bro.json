@@ -5,7 +5,7 @@
   "linerSMDGCode": "BRO",
   "linerName": "Brointermed Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Brointermed Lines Ltd, Quayside Court, The Quay, Harwich, Essex CO12 3HH., Phn. +44 (0) 1255 551 553, Fax +44 (0) 1255 508 652, brointermed@btconnect.com",
   "addressLocation": {
     "UnLocode": "HRW",

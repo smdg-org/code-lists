@@ -5,7 +5,7 @@
   "linerSMDGCode": "KLX",
   "linerName": "KARTEN INTERNATIONAL LOGISTICS PTE LTD",
   "carrierType": "NVOCC",
-  "parentCompany": "KARTEN",
+  "parentCompany": null,
   "address": "Room 1149, Guangfa Building, South Dongmen Road, Luohu District, Shenzhen (China)",
   "addressLocation": {
     "UnLocode": "SNZ",

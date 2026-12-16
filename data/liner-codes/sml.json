@@ -5,7 +5,7 @@
   "linerSMDGCode": "SML",
   "linerName": "Seaboard Marine Ltd,",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Seaboard Marine, 8001 NW 79th Avenue, Miami, Florida, 33166, USA",
   "addressLocation": {
     "UnLocode": null,

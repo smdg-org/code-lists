@@ -5,7 +5,7 @@
   "linerSMDGCode": "ECG",
   "linerName": "Ellerman City Liner",
   "carrierType": "VOCC",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Upminster Court, 133 Hall Lane, Essex, RM14 1AL",
   "addressLocation": {
     "UnLocode": "UPM",

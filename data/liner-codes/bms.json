@@ -5,7 +5,7 @@
   "linerSMDGCode": "BMS",
   "linerName": "Bintang Mas Shipping",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Bintang Mas Shipping Pte. Ltd., 2 Boon Leat Terrace, #08-02 HarbourSide Building 2, Singapore 119844",
   "addressLocation": {
     "UnLocode": "SIN",

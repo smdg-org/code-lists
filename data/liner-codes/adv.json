@@ -5,7 +5,7 @@
   "linerSMDGCode": "ADV",
   "linerName": "Advance Container Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "ADVANCE CONTAINER LINES (PTE) LTD, 140 CECIL STREET #01-00 PIL BUILDING, SINGAPORE 069540, , TEL : (65) 6221 2621 FAX : (65) 6221 7780, BOOKING HOTLINE : 6221 3222",
   "addressLocation": {
     "UnLocode": "SIN",

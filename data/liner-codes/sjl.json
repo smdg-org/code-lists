@@ -5,7 +5,7 @@
   "linerSMDGCode": "SJL",
   "linerName": "Sarjak Container Lines",
   "carrierType": "UNKNOWN",
-  "parentCompany": "",
+  "parentCompany": null,
   "address": "Sarjak Container Lines Pvt. Ltd., 8th Floor, DLH Plaza,Cosmos Building, Opp. Shoppers Stop, S V Road, Andheri West, Mumbai - 400058, India.",
   "addressLocation": {
     "UnLocode": "BOM",
