@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="SMDG liner-code request form and browser-local workflow demonstration. No official submissions.">
-  <title>Liner code request preview | SMDG</title>
+  <meta name="description" content="Prepare an SMDG liner-code request and download the Excel application form.">
+  <title>Liner code request form | SMDG</title>
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
 </head>
@@ -20,7 +20,6 @@
         <a href="liner-codes.html">Liner code list</a>
       </nav>
       <div class="header-end">
-        <span class="preview-tag">FORM PREVIEW</span>
         <a class="header-cta" href="https://smdg.org/">smdg.org</a>
       </div>
     </div>
@@ -104,7 +103,6 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
       </div>
     </details>
     <p id="data-status" role="status">Loading the public code-list snapshot...</p>
-    <button id="refresh-demo-list" type="button" class="secondary" hidden>Refresh demo list without clearing entries</button>
     <button id="retry" type="button" hidden>Retry loading code list</button>
     <noscript><p class="notice">JavaScript is required for code lookup and validation. There is no submission fallback.</p></noscript>
     <form id="request-form" novalidate autocomplete="off">
@@ -145,15 +143,20 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
               <div class="field"><label for="code">Liner Code</label><input id="code" name="code" maxlength="3" minlength="3" required spellcheck="false" aria-describedby="new-code-error"><span id="new-code-error" class="error" aria-live="polite"></span></div>
               <div class="field"><label for="linerName">Liner Name</label><input id="linerName" name="linerName" maxlength="100" required></div>
               <div class="field"><label for="carrierType">Carrier Type</label><select id="carrierType" name="carrierType" required><option value="">----- Select a carrier type -----</option><option value="NVOCC">NVOCC</option><option value="VOCC">VOCC</option></select></div>
-              <div class="field"><label for="parentCompany">Parent Company</label><input id="parentCompany" name="parentCompany" maxlength="100"></div>
+              <div class="field">
+                <label for="parentCompany">Parent Company</label>
+                <select id="parentCompany" name="parentCompany">
+                  <option value="">----- Select a parent company -----</option>
+                </select>
+              </div>
               <div class="field full"><label for="website">Website</label><input id="website" name="website" type="text" inputmode="url" placeholder="www.example.com" required></div>
             </div>
           </section>
           <section id="address-section" class="panel">
             <h2>Head-office address</h2>
             <div class="grid">
-              <div class="field"><label for="unCountryCode">UN Country Code</label><input id="unCountryCode" name="unCountryCode" minlength="2" maxlength="2" placeholder="US" required aria-describedby="country-code-help"><p id="country-code-help" class="hint">2 letters; must match the selected country.</p></div>
-              <div class="field"><label for="unLocode">UN/LOCODE location part</label><input id="unLocode" name="unLocode" minlength="3" maxlength="3" placeholder="NYC" required aria-describedby="locode-help"><p id="locode-help" class="hint">3 characters only; enter the country code separately.</p></div>
+              <div class="field"><label for="unCountryCode">UN Country Code</label><input id="unCountryCode" name="unCountryCode" minlength="2" maxlength="2" pattern="[A-Za-z]{2}" placeholder="US" required aria-describedby="country-code-help"><p id="country-code-help" class="hint">2 letters; must match the selected country.</p></div>
+              <div class="field"><label for="unLocode">UN/LOCODE location part</label><input id="unLocode" name="unLocode" minlength="3" maxlength="3" pattern="[A-Za-z2-9]{3}" placeholder="NYC" required aria-describedby="locode-help"><p id="locode-help" class="hint">Use 3 letters or digits 2-9. Enter the country code separately.</p></div>
               <div class="field"><label for="street">Street</label><input id="street" name="street"></div>
               <div class="field"><label for="streetNumber">Street Number</label><input id="streetNumber" name="streetNumber"></div>
               <div class="field"><label for="floor">Building / Floor</label><input id="floor" name="floor"></div>
@@ -165,7 +168,7 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
           </section>
           <section id="additional-section" class="panel">
             <h2>Validity and additional information</h2>
-            <p class="hint">Validity dates are separate from processing dates. Existing values are prefilled for updates.</p>
+            <p class="hint">Valid From must be today or later, including for updates. Valid To cannot be earlier than Valid From.</p>
             <div class="grid">
               <div class="field"><label id="valid-from-label" for="validFrom">Valid From</label><input id="validFrom" name="validFrom" type="date" required></div>
               <div class="field"><label for="validTo">Valid To</label><input id="validTo" name="validTo" type="date"></div>
@@ -175,7 +178,7 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
           <section id="delete-summary" class="panel" hidden>
             <h2>Selected liner</h2>
             <p id="selected-liner"></p>
-            <p id="delete-help">This is a deletion-request preview only. No record will be removed or marked for deletion.</p>
+            <p>Downloading the application form does not remove or mark any official record for deletion.</p>
           </section>
           <section id="reason-section" class="panel" hidden>
             <h2>About this request</h2>
@@ -184,7 +187,7 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
           </section>
           <section id="contact-section" class="panel">
             <h2>Contact information</h2>
-            <p id="contact-help" class="hint">Information will not be saved and will be used only for contact purposes. This preview does not send it.</p>
+            <p id="contact-help" class="hint">Your name and email will be used to contact you about your request and will not be stored in a database. No email is sent automatically.</p>
             <div class="grid">
               <div class="field"><label for="contactName">Name</label><input id="contactName" name="contactName" required></div>
               <div class="field"><label for="contactEmail">Email</label><input id="contactEmail" name="contactEmail" type="email" required></div>
@@ -194,28 +197,25 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
         <div id="actions" class="actions">
           <button type="submit">Review request</button>
           <button id="clear" type="button" class="secondary">Clear form</button>
-          <span id="submission-help">No submission or saving</span>
         </div>
         </div>
         <section id="review-step" class="panel" aria-labelledby="review-title" tabindex="-1" hidden>
           <h2 id="review-title">Review your request</h2>
-          <p id="summary-help" class="hint">Check the details below. Submitting this preview will not send or save anything.</p>
+          <p class="hint">Check the details below. Download the Excel application form and send it to <a href="mailto:linercodes@smdg.org">linercodes@smdg.org</a>.</p>
           <dl id="review-summary" class="review-summary"></dl>
           <div class="actions">
-            <button id="summary-submit" type="button">Submit</button>
+            <button id="summary-submit" type="button">Download application form</button>
             <button id="back-to-form" type="button" class="secondary">Back</button>
           </div>
           <p id="submit-result" class="notice" role="status" hidden></p>
         </section>
       </fieldset>
     </form>
-    <section id="demo-confirmation" class="panel" tabindex="-1" aria-labelledby="confirmation-title" hidden>
-      <h2 id="confirmation-title">Test request saved</h2>
-      <p id="confirmation-reference"></p>
+    <section id="request-confirmation" class="panel" tabindex="-1" aria-labelledby="confirmation-title" hidden>
+      <h2 id="confirmation-title">Application form downloaded</h2>
       <p>The application form (Excel) for this request was downloaded. Send it to <a href="mailto:linercodes@smdg.org">linercodes@smdg.org</a>.</p>
-      <p>Status: Pending review. Unassigned. No email was sent and no official data changed.
-        The request and fictional contact details are saved in this browser only.</p>
-      <div class="actions"><button id="submit-another" type="button">Submit another test request</button></div>
+      <p>No email was sent and no official data changed.</p>
+      <div class="actions"><button id="submit-another" type="button">Prepare another request</button></div>
     </section>
     <section id="validation-result" class="notice" role="status" tabindex="-1" hidden></section>
   </main>
@@ -241,7 +241,7 @@ TDT+20+022E+1++HLC:LIN:306+++9525857::54:UMM SALAL' (versions before D.00B)</pre
         </ul>
       </div>
     </div>
-    <div class="container footer-bottom"><p>SMDG liner-code form prototype &middot; Read-only public data &middot; No submission service</p></div>
+    <div class="container footer-bottom"><p>SMDG liner-code request form &middot; No online submission</p></div>
   </footer>
 </body>
 </html>
