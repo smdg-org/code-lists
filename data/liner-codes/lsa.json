@@ -1,0 +1,39 @@
+{
+  "isActive": true,
+  "codeStatus": "Active",
+  "linerCodeVersion": "V1",
+  "linerSMDGCode": "LSA",
+  "linerName": "LSAG SHIPPING AGENCIES LLC.",
+  "carrierType": "VOCC",
+  "parentCompany": null,
+  "address": "Airport Road, #704, AL MASAOOD TOWER - 2, Dubai, United Arab Emirates",
+  "addressLocation": {
+    "UnLocode": "DXB",
+    "UnCountryCode": "AE",
+    "address": {
+      "street": "Airport Road",
+      "streetNumber": null,
+      "floor": "#704, AL MASAOOD TOWER - 2",
+      "postCode": null,
+      "city": "Dubai",
+      "state": null,
+      "country": "United Arab Emirates"
+    }
+  },
+  "website": "https://www.lsagshipping.com/",
+  "remarks": "",
+  "validFrom": "2026-12-23",
+  "validTo": null,
+  "changeLogs": [
+    {
+      "actionCode": "Added",
+      "linerCodeVersion": "V1",
+      "lastUpdateDate": "2026-12-23",
+      "updateRequestedBy": "LSAG SHIPPING AGENCIES LLC.",
+      "reason": "initial request via application form",
+      "changedFields": [],
+      "linkedLinerCode": null,
+      "comments": null
+    }
+  ]
+}
