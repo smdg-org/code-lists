@@ -40,6 +40,8 @@ jobs:
     runs-on: ubuntu-latest
     concurrency: release-job
     needs: verify
+    outputs:
+      tag: ${{ steps.release-tag.outputs.tag }}
 
     steps:
       - name: checkout
@@ -58,3 +60,30 @@ jobs:
             -t "${{ github.token }}" \
             -r "${{ github.repository }}" \
             -o "${{ env.output_dir }}"
+
+      - name: resolve release tag
+        id: release-tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release list --repo "${{ github.repository }}" --limit 20 --json tagName \
+            --jq '[.[].tagName | select(test("^[0-9]{8}-${{ github.run_number }}(-beta)?$"))][0] // empty')
+          if [ -z "$tag" ]; then
+            echo "::error::No release found for run number ${{ github.run_number }}"
+            exit 1
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "Release tag: $tag"
+
+  # Releases are created with GITHUB_TOKEN, which does not fire the
+  # `release: published` trigger on the prod upload workflow, so call it here.
+  upload-prod:
+    needs: release-dataset
+    if: github.ref_name == 'main'
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/liner-code-upload-s3.yaml
+    with:
+      environment: production
+      ref: ${{ needs.release-dataset.outputs.tag }}
